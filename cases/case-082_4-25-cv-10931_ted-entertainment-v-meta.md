@@ -1,6 +1,6 @@
 # Case 82 — Fisher v. Meta Platforms, Inc.
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:38 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:52 UTC
 
 ---
 
@@ -13,7 +13,7 @@
 | Court | District Court, N.D. California (`cand`) |
 | Judge Assigned | Jon S. Tigar |
 | Date Filed | 2025-12-23 |
-| Date Last Filing | 2026-10-30 |
+| Date Last Filing | 2026-11-19 |
 | Cause | 17:101 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -33,11 +33,17 @@
 
 - ✅ Court 一致：dashboard 寫「N.D. Cal.」，CourtListener 為「N.D. California」
 - ✅ Judge 一致：dashboard 寫「Jon S. Tigar」，CourtListener 為「Jon S. Tigar」
-- ℹ️ Dashboard progress 略落後 1 天：dashboard 最新日期 2026-10-29，CourtListener 最後 entry 2026-10-30
+- ℹ️ Dashboard progress 略落後 21 天：dashboard 最新日期 2026-10-29，CourtListener 最後 entry 2026-11-19
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：52 筆／**已過濾程序性 entries**：19 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：53 筆／**已過濾程序性 entries**：19 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #59 — 2026-11-19
+
+Supplemental Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72074891/59/fisher-v-meta-platforms-inc/)
 
 ### 📄 Doc #58 — 2026-10-30
 
@@ -352,4 +358,4 @@ Proposed Summons. (Bar-Nissim, Rom) (Filed on 12/23/2025) (Entered: 12/23/2025)
 
 ---
 
-*產生時間：2026-11-01 01:38 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:52 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

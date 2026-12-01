@@ -1,6 +1,6 @@
 # Case 37 — Justice v. Uncharted Labs, Inc.
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:20 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:28 UTC
 
 ---
 
@@ -13,7 +13,7 @@
 | Court | District Court, S.D. New York (`nysd`) |
 | Judge Assigned | Alvin K. Hellerstein |
 | Date Filed | 2025-06-16 |
-| Date Last Filing | 2026-10-15 |
+| Date Last Filing | 2026-11-30 |
 | Cause | 17:101 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -33,41 +33,63 @@
 
 - ✅ Court 一致：dashboard 寫「S.D.N.Y.」，CourtListener 為「S.D. New York」
 - ✅ Judge 一致：dashboard 寫「Alvin K. Hellerstein」，CourtListener 為「Alvin K. Hellerstein」
-- ⚠️ Dashboard progress **落後 59 天**：dashboard 最新日期 2026-08-17，CourtListener 最後 entry 2026-10-15——建議查看新近 entries 並補充 progress
+- ⚠️ Dashboard progress **落後 105 天**：dashboard 最新日期 2026-08-17，CourtListener 最後 entry 2026-11-30——建議查看新近 entries 並補充 progress
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：91 筆／**已過濾程序性 entries**：48 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：96 筆／**已過濾程序性 entries**：48 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
 
-### 📄 Doc #87 — 2026-10-15
+### 📄 Doc #88 — 2026-11-30
 
-Stipulation and Order AND ~Util - Set Deadlines/Hearings
+Order on Motion to Adjourn Conference
 
-[CourtListener 連結](https://www.courtlistener.com/docket/70549282/87/justice-v-uncharted-labs-inc/)
+[CourtListener 連結](https://www.courtlistener.com/docket/70549282/88/justice-v-uncharted-labs-inc/)
+
+### 📄 Doc #— — 2026-11-24
+
+Notice of Case Assignment/Reassignment
+
+### 📄 Doc #— — 2026-11-05
+
+NOTICE: A Notice of Case Reassignment to another judge will soon be entered in this case. All conferences with the Court are adjourned until further notice. Parties may continue to file in this case as needed. For emergency matters, filers should review ECF Rule 13.19, How do I file an application for emergency relief. (tro)
+
+### 📄 Doc #— — 2026-11-05
+
+A Notice of Case Reassignment to another judge will soon be entered in this case. All conferences with the Court are adjourned until further notice. Parties may continue to file in this case as needed. For emergency matters, filers should review ECF Rule 13.19, How do I file an application for emergency relief. (laq)
+
+### 📄 Doc #— — 2026-11-05
+
+Notice (Other)
 
 ### 📄 Doc #86 — 2026-10-15
 
-Adjourn Conference
+LETTER MOTION to Adjourn Conference addressed to Judge Alvin K. Hellerstein from Krystle M. Delgado dated October 15, 2026. Document filed by 5th Wheel Records, Inc., Anthony Justice, My Heartland Publishing, LLC. (Attachments: # 1 Proposed Order Proposed Order).(Delgado, Krystle) (Entered: 10/15/2026)
 
-[CourtListener 連結](https://www.courtlistener.com/docket/70549282/86/justice-v-uncharted-labs-inc/)
+[CourtListener 連結](https://www.courtlistener.com/docket/70549282/86/1/justice-v-uncharted-labs-inc/)
+
+### 📄 Doc #87 — 2026-10-15
+
+STIPULATION AND ORDER: IT IS HEREBY STIPULATED AND AGREED as follows: 1. The Court has currently scheduled a status conference in this matter for October 16, 2026. 2. Additionally, pursuant to the Court's August 17, 2026 Order and Opinion [Dkt. 81], as modified by the deadline for Plaintiffs, Anthony Justice, 5th Wheel Records, Inc., My Heartland Publishing, LLC ("Plaintiffs") to file a motion for leave to amend Count 4 of Plaintiff's First Amended Complaint ("Count 4") is currently set for October 16, 2026. 3. The parties represent that they are currently engaged in discussions that may narrow or resolve the issues in this action. In light of which, the parties believe that a brief extension would promote judicial economy and potentially avoid unnecessary motion practice while the parties continue to explore a resolution of this action. Therefore, the Parties believe that good cause exists to extend the deadline for seeking leave to amend Count 4 by thirty (30) days, to November 16, 2 …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/70549282/87/justice-v-uncharted-labs-inc/)
 
 ### 📄 Doc #85 — 2026-10-14
 
-Scheduling Order
+SCHEDULING ORDER: The parties are hereby ordered to appear for a status conference on October 16, 2026 at 10:00 a.m., which will be held via the following call-in number: Call-in number: 646-453-4442 Conference ID: 434 289 979# To ensure that the call proceeds smoothly and to avoid disruption, the Court directs those calling in (other than counsel) to mute their telephones. Additionally, all participants are directed to call in 5 minutes prior to the start of the conference. Finally, no later than October 15, 2026, at 12:00 p.m., the parties shall jointly submit to the court (via the email address HellersteinNYSDChambers@nysd.uscourts.gov) a list of all counsel expected to appear on the record, along with their contact information. SO ORDERED. (Signed by Judge Alvin K. Hellerstein on 10/14/2026) Status Conference set for 10/16/2026 at 10:00 AM before Judge Alvin K. Hellerstein. (ar) (Entered: 10/14/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/70549282/85/justice-v-uncharted-labs-inc/)
+
+### 📄 Doc #83 — 2026-09-17
+
+NOTICE of Errata re: 82 Proposed Stipulation and Order. Document filed by 5th Wheel Records, Inc., Anthony Justice, My Heartland Publishing, LLC. (Attachments: # 1 Exhibit A).(Delgado, Krystle) (Entered: 09/17/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/70549282/83/1/justice-v-uncharted-labs-inc/)
 
 ### 📄 Doc #84 — 2026-09-17
 
 STIPULATION AND ORDER: IT IS HEREBY STIPULATED AND AGREED as follows: 1. Pursuant to the Court's August 17, 2026 Order and Opinion [Dkt. 81], the deadline for Plaintiffs, Anthony Justice, 5th Wheel Records, Inc., My Heartland Publishing, LLC ("Plaintiffs") to file a motion for leave to amend Count 4 of Plaintiffs Second Amended Complaint ("Count 4"), together with a proposed amended complaint, is currently set for September 16, 2026. 2. The parties are currently engaged in discussions that may narrow or resolve the issues in this action. In light of which, the parties believe that a brief extension would promote judicial economy and potentially avoid unnecessary motion practice while the parties continue to explore a resolution of this action. Therefore, the Parties believe that good cause exists to extend the deadline for seeking leave to amend Count 4 by thirty (30) days, to October 16, 2026. 3. If Plaintiffs elect not to seek leave to amend Count 4, Plaintiffs shall inform Defendant …(truncated)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/70549282/84/justice-v-uncharted-labs-inc/)
-
-### 📄 Doc #83 — 2026-09-17
-
-NOTICE of Errata re: 82 Proposed Stipulation and Order. Document filed by 5th Wheel Records, Inc., Anthony Justice, My Heartland Publishing, LLC. (Attachments: # 1 Exhibit A).(Delgado, Krystle) (Entered: 09/17/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/70549282/83/justice-v-uncharted-labs-inc/)
 
 ### 📄 Doc #82 — 2026-09-16
 
@@ -567,4 +589,4 @@ FILING ERROR - DEFICIENT PLEADING - SUMMONS REQUEST PDF ERROR - REQUEST FOR ISSU
 
 ---
 
-*產生時間：2026-11-01 01:20 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:28 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

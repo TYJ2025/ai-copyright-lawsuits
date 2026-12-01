@@ -1,6 +1,6 @@
-# Case 79 — Ted Entertainment, Inc. v. Snap Inc.
+# Case 79 — Matt Fisher v. Snap Inc.
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:38 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:51 UTC
 
 ---
 
@@ -8,18 +8,18 @@
 
 | 欄位 | 值 |
 |---|---|
-| Case Name | Ted Entertainment, Inc. v. Snap Inc. |
+| Case Name | Matt Fisher v. Snap Inc. |
 | Docket Number | `2:26-cv-00754` |
 | Court | District Court, C.D. California (`cacd`) |
 | Judge Assigned | Andre Birotte Jr. |
 | Judge Referred | Michael B. Kaufman |
 | Date Filed | 2026-01-23 |
-| Date Last Filing | 2026-10-23 |
+| Date Last Filing | 2026-11-21 |
 | Cause | 17:101 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
 | CourtListener ID | `72185144` |
-| CourtListener URL | <https://www.courtlistener.com/docket/72185144/ted-entertainment-inc-v-snap-inc/> |
+| CourtListener URL | <https://www.courtlistener.com/docket/72185144/matt-fisher-v-snap-inc/> |
 
 ## 2. Dashboard 卡片 vs CourtListener 比對
 
@@ -34,17 +34,95 @@
 
 - ✅ Court 一致：dashboard 寫「C.D. Cal.」，CourtListener 為「C.D. California」
 - ✅ Judge 一致：dashboard 寫「Andre Birotte Jr.」，CourtListener 為「Andre Birotte Jr.」
-- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-10-23
+- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-11-21
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：49 筆／**已過濾程序性 entries**：36 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：63 筆／**已過濾程序性 entries**：36 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #89 — 2026-11-21
+
+Order
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72185144/89/matt-fisher-v-snap-inc/)
+
+### 📄 Doc #— — 2026-11-21
+
+Order
+
+### 📄 Doc #87 — 2026-11-16
+
+Withdrawal (Document or Motion)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72185144/87/ted-entertainment-inc-v-snap-inc/)
+
+### 📄 Doc #88 — 2026-11-16
+
+Amend/Correct
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72185144/88/ted-entertainment-inc-v-snap-inc/)
+
+### 📄 Doc #85 — 2026-11-13
+
+Dismiss Party
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72185144/85/ted-entertainment-inc-v-snap-inc/)
+
+### 📄 Doc #86 — 2026-11-13
+
+Amend/Correct
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72185144/86/ted-entertainment-inc-v-snap-inc/)
+
+### 📄 Doc #84 — 2026-11-12
+
+Order/Referral to ADR (No 3) (Private Mediator) (ADR-12)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72185144/84/ted-entertainment-inc-v-snap-inc/)
+
+### 📄 Doc #83 — 2026-11-11
+
+Order
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72185144/83/ted-entertainment-inc-v-snap-inc/)
+
+### 📄 Doc #82 — 2026-11-10
+
+Scheduling Order AND ~Util - Set/Reset Deadlines/Hearings
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72185144/82/ted-entertainment-inc-v-snap-inc/)
+
+### 📄 Doc #80 — 2026-11-09
+
+Certificate of Good Standing - NY
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72185144/80/2/ted-entertainment-inc-v-snap-inc/)
+
+### 📄 Doc #— — 2026-11-09
+
+Appear Pro Hac Vice
+
+### 📄 Doc #79 — 2026-11-05
+
+Proposed Order
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72185144/79/1/ted-entertainment-inc-v-snap-inc/)
+
+### 📄 Doc #— — 2026-11-05
+
+Text Only Scheduling Notice
+
+### 📄 Doc #77 — 2026-11-05
+
+Response By Court to Notice of Deficiencies (G-112B) - optional html form
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72185144/77/ted-entertainment-inc-v-snap-inc/)
 
 ### 📄 Doc #76 — 2026-10-23
 
-Joint Report Rule 26(f) Discovery Plan
+Exhibit C
 
-[CourtListener 連結](https://www.courtlistener.com/docket/72185144/76/ted-entertainment-inc-v-snap-inc/)
+[CourtListener 連結](https://www.courtlistener.com/docket/72185144/76/3/ted-entertainment-inc-v-snap-inc/)
 
 ### 📄 Doc #75 — 2026-10-07
 
@@ -360,4 +438,4 @@ Request for Clerk to Issue Summons on Complaint (Attorney Civil Case Opening), 1
 
 ---
 
-*產生時間：2026-11-01 01:38 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:51 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

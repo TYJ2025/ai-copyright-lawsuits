@@ -1,6 +1,6 @@
 # Case 163 — Round Hill Music LP v. Anthropic PBC
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:52 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 02:13 UTC
 
 ---
 
@@ -13,7 +13,7 @@
 | Court | District Court, N.D. California (`cand`) |
 | Judge Assigned | Eumi K. Lee |
 | Date Filed | 2026-08-17 |
-| Date Last Filing | 2026-10-23 |
+| Date Last Filing | 2026-11-30 |
 | Cause | 17:101 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -33,11 +33,35 @@
 
 - ⚠️ Court 可能不一致：dashboard 寫「N.D. Cal. 5:26-cv-08505」，CourtListener 為「N.D. California」
 - ⚠️ Judge 可能不一致：dashboard 寫「Nathanael M. Cousins」，CourtListener 為「Eumi K. Lee」
-- ⚠️ Dashboard progress **落後 67 天**：dashboard 最新日期 2026-08-17，CourtListener 最後 entry 2026-10-23——建議查看新近 entries 並補充 progress
+- ⚠️ Dashboard progress **落後 105 天**：dashboard 最新日期 2026-08-17，CourtListener 最後 entry 2026-11-30——建議查看新近 entries 並補充 progress
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：33 筆／**已過濾程序性 entries**：18 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：37 筆／**已過濾程序性 entries**：18 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #46 — 2026-11-30
+
+Notice of Change of Address
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74658311/46/round-hill-music-lp-v-anthropic-pbc/)
+
+### 📄 Doc #45 — 2026-11-24
+
+Order on Stipulation AND Order on Stipulation AND Order on Stipulation
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74658311/45/round-hill-music-lp-v-anthropic-pbc/)
+
+### 📄 Doc #44 — 2026-11-24
+
+Stipulation and Proposed Order
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74658311/44/round-hill-music-lp-v-anthropic-pbc/)
+
+### 📄 Doc #43 — 2026-11-03
+
+Exhibit A - Administrative Motion to Consider Whether Cases Should Be Related Pu
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74658311/43/1/round-hill-music-lp-v-anthropic-pbc/)
 
 ### 📄 Doc #42 — 2026-10-23
 
@@ -243,4 +267,4 @@ COMPLAINT For Direct Copyright Infringement, Circumvention of Protection Measure
 
 ---
 
-*產生時間：2026-11-01 01:52 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 02:13 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

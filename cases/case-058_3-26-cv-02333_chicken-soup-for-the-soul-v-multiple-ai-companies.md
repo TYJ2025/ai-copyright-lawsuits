@@ -1,6 +1,6 @@
 # Case 58 — Chicken Soup for the Soul, LLC v. Meta Platforms Inc.
 
-> 最後更新（CourtListener fetch）：2026-10-01 01:28 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:41 UTC
 
 ---
 
@@ -14,7 +14,7 @@
 | Judge Assigned | Vince Chhabria |
 | Judge Referred | Thomas S. Hixson |
 | Date Filed | 2026-03-17 |
-| Date Last Filing | 2026-09-30 |
+| Date Last Filing | 2026-11-20 |
 | Cause | 17:501 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -34,11 +34,131 @@
 
 - ✅ Court 一致：dashboard 寫「N.D. Cal.」，CourtListener 為「N.D. California」
 - ✅ Judge 一致：dashboard 寫「Vince Chhabria」，CourtListener 為「Vince Chhabria」
-- ⚠️ Dashboard progress **落後 197 天**：dashboard 最新日期 2026-03-17，CourtListener 最後 entry 2026-09-30——建議查看新近 entries 並補充 progress
+- ⚠️ Dashboard progress **落後 248 天**：dashboard 最新日期 2026-03-17，CourtListener 最後 entry 2026-11-20——建議查看新近 entries 並補充 progress
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：139 筆／**已過濾程序性 entries**：49 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：148 筆／**已過濾程序性 entries**：52 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #180 — 2026-11-20
+
+Order on Stipulation
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505713/180/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/)
+
+### 📄 Doc #179 — 2026-11-19
+
+STIPULATION WITH PROPOSED ORDER Concerning Expert Deposition Dates filed by Meta Platforms Inc.. (Phillips, Jessica) (Filed on 11/19/2026) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505713/179/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/)
+
+### 📄 Doc #178 — 2026-11-19
+
+STIPULATION to Extend Meta Platforms, Inc.'s Deadline to Respond to Amended Complaint filed by Meta Platforms Inc.. (Phillips, Jessica) (Filed on 11/19/2026) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505713/178/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/)
+
+### 📄 Doc #177 — 2026-11-19
+
+Order by Judge Vince Chhabria granting (165) Stipulation Regarding Expert Discovery in cases 3:26-cv-02333-VC, 3:26-cv-03725-VC, 3:26-cv-04053-VC. (bxs, COURT STAFF) (Filed on 11/19/2026) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505713/177/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/)
+
+### 📄 Doc #176 — 2026-11-13
+
+Order by Judge Vince Chhabria granting (191) Stipulation EXTENDING TIME TO PRESENT PRIVILEGE LOG DISPUTES in case 3:25-cv-09579-VC. Associated Cases: 3:25-cv-09579-VC, 3:26-cv-02333-VC, 3:26-cv-03725-VC, 3:26-cv-04053-VC. (bxs, COURT STAFF) (Filed on 11/13/2026) (Entered: 11/13/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505713/176/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/)
+
+### 📄 Doc #172 — 2026-11-10
+
+STIPULATION WITH PROPOSED ORDER EXTENDING TIME TO PRESENT PRIVILEGE LOG DISPUTES filed by Meta Platforms Inc.. (Stameshkin, Elizabeth) (Filed on 11/10/2026) (Entered: 11/10/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505713/172/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/)
+
+### 📄 Doc #171 — 2026-11-06
+
+AMENDED COMPLAINT (Second Amended Complaint) against Meta Platforms Inc.. Filed by Chicken Soup for the Soul, LLC. (Attachments: # 1 Exhibit A)(Brannen, Elizabeth) (Filed on 11/6/2026) (Entered: 11/06/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505713/171/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/)
+
+### 📄 Doc #— — 2026-11-02
+
+Case Management Conference - Further AND Case Management Conference - Initial AND ~Util - Set Deadlines/Hearings AND ~Util - Teleconference Zoom
+
+### 📄 Doc #167 — 2026-10-29
+
+Minute Entry for proceedings held before Judge Vince Chhabria: Further Case Management Conference held via Zoom on 10/29/2026 in case 3:23-cv-03417-VC; 3:25-cv-09579-VC; 3:26-cv-02333-VC; 3:26-cv-03725-VC; :26-cv-04053-VC; 3:26-cv-06793-VC. Initial Case Management Conference held via Zoom on 10/29/2026 in case 3:26-cv-11415-VC; 3:26-cv-11420-VC; 3:26-cv-12126-VC; 3:26-cv-12115-VC. Court denies without prejudice Sullivan plaintiffs' motion to appoint interim lead counsel. Court revokes Boies Schiller's status as interim class counsel in the Kadrey case. Court will revisit appointment of interim class counsel. Court deems the parties to have requested that the cases be related: 3:26-cv-12100-LJC Winspear et al. v. Meta Platforms, Inc., 3:26-cv-12131-CRB Reno et al v. Meta Platforms, Inc., and 5:26-cv-12137-BLF Levine et al v. Meta Platforms, Inc. Court orders the cases related. Court issues an Order to Show Cause as to why the five recently filed individual cases should not be dismissed  …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505713/167/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/)
+
+### 📄 Doc #166 — 2026-10-27
+
+JOINT CASE MANAGEMENT STATEMENT filed by Chicken Soup for the Soul, LLC. (Linderman, Lee) (Filed on 10/27/2026) (Entered: 10/27/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505713/166/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/)
+
+### 📄 Doc #165 — 2026-10-27
+
+STIPULATION WITH PROPOSED ORDER Regarding Expert Discovery filed by Meta Platforms Inc.. (Smith, Kyle) (Filed on 10/27/2026) (Entered: 10/27/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505713/165/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/)
+
+### 📄 Doc #164 — 2026-10-21
+
+NOTICE by Jeff Hobbs, THOMAS DOOLEY, Alfred Douglas Stone Copy of Administrative Motion to Consider Whether Cases Should Be Related, filed in Kadrey v. Meta Platforms, Inc., No. 3:23-cv-03417-VC (Dkt. No. 875), filed pursuant to Civil L.R. 3-12(b) by Plaintiffs in Hobbs v. Meta Platforms, Inc., No. 3:26-cv-11420-PHK (Attachments: # 1 Declaration, # 2 Exhibit, # 3 Proposed Order)(Inscore, Daniel) (Filed on 10/21/2026) (Entered: 10/21/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505713/164/3/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/)
+
+### 📄 Doc #163 — 2026-10-19
+
+Discovery Order by Magistrate Judge Thomas S. Hixson re: ECF Nos. 847, 852, 856, 858 in 3:23-cv-03417-VCECF Nos. 154, 155, 170, 172 in 3:25-cv-09579-VCECF Nos. 138, 159 in 3:26-cv-02333-VCECF Nos. 279 in 3:26-cv-03725-VC ECF Nos. 139 in 3:26-cv-04053-VC (tshlc1, COURT STAFF) (Filed on 10/19/2026)Any non-CM/ECF Participants have been served by First Class Mail to the addresses of record listed on the Notice of Electronic Filing (NEF) (Entered: 10/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505713/163/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/)
+
+### 📄 Doc #162 — 2026-10-14
+
+ORDER. The Court has considered the concerns expressed by Meta's lead trial counsel about a potential trial conflict in the Western District of Washington, where she will be representing Amazon in a class action trial scheduled for June 2027. In an effort to alleviate the conflict, the trial date for the Entrepreneur Media case (and for any of the other individual cases, if Entrepreneur Media settles) will now be May 3, 2027 (rather than May 24, 2027). The pretrial conference will take place on April 20, 2027 at 1pm. The hearing on dispositive motions remains February 25. If Meta's lead trial counsel is concerned that this is still not enough time between the two trials, she should ask the Western District of Washington for a continuance of the June class action trial. If that request is denied, the Court apologizes, but this case is going to trial on May 3. Signed by Judge Vince Chhabria on 10/14/2026. (This is a text-only entry generated by the court. There is no document associated  …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505713/162/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/)
+
+### 📄 Doc #— — 2026-10-14
+
+Order
+
+### 📄 Doc #159 — 2026-10-07
+
+Joint Discovery Letter Brief Re: Non-Party Fox Corp.'s Motion for Protective Order filed by Fox Corporation. (Attachments: # 1 Declaration of Susan Shelton Vigon, # 2 Exhibit A)(Yee, Juliana) (Filed on 10/7/2026) (Entered: 10/07/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505713/159/2/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/)
+
+### 📄 Doc #— — 2026-10-07
+
+Notice of Appearance/Substitution/Change/Withdrawal of Attorney
+
+### 📄 Doc #156 — 2026-10-06
+
+EXHIBITS re 154 Order, 138 Joint Discovery Letter Brief Re: Plaintiffs' Motion to Compel Defendant's Interrogatory Responses filed byChicken Soup for the Soul, LLC. (Attachments: # 1 Declaration, # 2 Exhibit Q, # 3 Exhibit R, # 4 Exhibit S)(Related document(s) 154, 138 ) (Brannen, Elizabeth) (Filed on 10/6/2026) (Entered: 10/06/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505713/156/4/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/)
+
+### 📄 Doc #157 — 2026-10-06
+
+NOTICE by Meta Platforms Inc. of Transfer Order (Attachments: # 1 Exhibit A - Transfer Stipulation)(Phillips, Jessica) (Filed on 10/6/2026) (Entered: 10/06/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505713/157/1/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/)
+
+### 📄 Doc #155 — 2026-10-02
+
+Discovery Order re: (136 in 3:26-cv-02333-VC) Joint Discovery Letter Brief (263 in 3:26-cv-03725-VC) Joint Discovery Letter Brief, (112 in 3:26-cv-04053-VC) Joint Discovery Letter Brief. Signed by Judge Thomas S. Hixson on 10/2/2026. (tshlc1, COURT STAFF) (Filed on 10/2/2026) (Entered: 10/02/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505713/155/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/)
+
+### 📄 Doc #154 — 2026-10-01
+
+ORDER re 138, 140 . The Court ORDERS the parties to file rogs 13 and 15 (and Meta's responses to them) by October 6, 2026, or if they are on file, to file a notice identifying where in the record they may be found. Signed by Judge Thomas S. Hixson on 10/1/2026. (tshlc1, COURT STAFF) (Filed on 10/1/2026) (Entered: 10/01/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505713/154/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/)
 
 ### 📄 Doc #153 — 2026-09-30
 
@@ -740,73 +860,18 @@ ORDER REASSIGNING CASE IT IS ORDERED that this case is reassigned using a propor
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72505713/15/chicken-soup-for-the-soul-llc-v-anthropic-pbc/)
 
-### 📄 Doc #14 — 2026-04-02
-
-CLERK'S NOTICE OF IMPENDING REASSIGNMENT TO A U.S. DISTRICT COURT JUDGE: The Clerk of this Court will now randomly reassign this case to a District Judge because either (1) a party has not consented to the jurisdiction of a Magistrate Judge, or (2) time is of the essence in deciding a pending judicial action for which the necessary consents to Magistrate Judge jurisdiction have not been secured. You will be informed by separate notice of the district judge to whom this case is reassigned. ALL HEARING DATES PRESENTLY SCHEDULED BEFORE THE CURRENT MAGISTRATE JUDGE ARE VACATED AND SHOULD BE RE-NOTICED FOR HEARING BEFORE THE JUDGE TO WHOM THIS CASE IS REASSIGNED. This is a text only docket entry; there is no document associated with this notice. (bns, COURT STAFF) (Filed on 4/2/2026) (Entered: 04/02/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/72505713/14/chicken-soup-for-the-soul-llc-v-anthropic-pbc/)
-
-### 📄 Doc #— — 2026-04-02
-
-Clerk's Notice AND ~Util - Teleconference Zoom
-
-### 📄 Doc #— — 2026-04-02
-
-Case Assigned/Reassigned
-
-### 📄 Doc #— — 2026-04-02
-
-Clerk's Notice of Impending Reassignment - Text Only
-
-### 📄 Doc #13 — 2026-04-01
-
-CONSENT/DECLINATION to Proceed Before a US Magistrate Judge by Chicken Soup for the Soul, LLC.. (Brannen, Elizabeth) (Filed on 4/1/2026) (Entered: 04/01/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/72505713/13/chicken-soup-for-the-soul-llc-v-anthropic-pbc/)
-
-### 📄 Doc #7 — 2026-03-24
-
-REPORT on the filing or determination of an action regarding Copyrights (AO-121) (cc: form mailed to register). (Brannen, Elizabeth) (Filed on 3/24/2026) (Entered: 03/24/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/72505713/7/chicken-soup-for-the-soul-llc-v-anthropic-pbc/)
-
-### 📄 Doc #5 — 2026-03-19
-
-Initial Case Management Scheduling Order with ADR Deadlines: Case Management Statement due by 6/11/2026. Initial Case Management Conference set for 6/18/2026 01:30 PM in San Francisco, - Videoconference Only. (kxo, COURT STAFF) (Filed on 3/19/2026) (Entered: 03/19/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/72505713/5/chicken-soup-for-the-soul-llc-v-anthropic-pbc/)
-
-### 📄 Doc #4 — 2026-03-18
-
-NOTICE by Chicken Soup for the Soul, LLC Notice of Administrative Motion to Consider Whether Cases Should be Related (L.R. 3-12(b)) (Attachments: # 1 Exhibit A)(Brannen, Elizabeth) (Filed on 3/18/2026) (Entered: 03/18/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/72505713/4/1/chicken-soup-for-the-soul-llc-v-anthropic-pbc/)
-
-### 📄 Doc #3 — 2026-03-18
-
-Case assigned to Magistrate Judge Lisa J. Cisneros. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing orders and all other new case documents upon the opposing parties. For information, visit E-Filing A New Civil Case at http://cand.uscourts.gov/ecf/caseopening.Standing orders can be downloaded from the court's web page at www.cand.uscourts.gov/judges. Upon receipt, the summons will be issued and returned electronically. A scheduling order will be sent by Notice of Electronic Filing (NEF) within two business days. Consent/Declination due by 4/1/2026. (jnk, COURT STAFF) (Filed on 3/18/2026) (Entered: 03/18/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/72505713/3/chicken-soup-for-the-soul-llc-v-anthropic-pbc/)
-
-### 📄 Doc #— — 2026-03-18
-
-~Util - Case Assigned by Intake
-
-### 📄 Doc #2 — 2026-03-17
-
-Proposed Summons. (Brannen, Elizabeth) (Filed on 3/17/2026) (Entered: 03/17/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/72505713/2/chicken-soup-for-the-soul-llc-v-anthropic-pbc/)
-
-### 📄 Doc #1 — 2026-03-17
-
-COMPLAINT against All Defendants ( Filing fee $ 405, receipt number ACANDC-21766395.). Filed by Chicken Soup for the Soul, LLC. (Attachments: # 1 Exhibit A)(Brannen, Elizabeth) (Filed on 3/17/2026) (Entered: 03/17/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/72505713/1/1/chicken-soup-for-the-soul-llc-v-anthropic-pbc/)
-
 <details>
-<summary>已過濾的 49 筆程序性 entries（點擊展開）</summary>
+<summary>已過濾的 52 筆程序性 entries（點擊展開）</summary>
 
+- **Doc #173** (2026-11-13): Order by Judge Vince Chhabria granting 168 Motion for Pro Hac Vice as to William Isaacson. (bxs, COURT STAFF) (Filed on 11/13/2026) (Entered: 11/13/2026)
+- **Doc #174** (2026-11-13): Order by Judge Vince Chhabria granting 169 Motion for Pro Hac Vice as to Jeannie Rhee. (bxs, COURT STAFF) (Filed on 11/13/2026) (Entered: 11/13/2026)
+- **Doc #175** (2026-11-13): Order by Judge Vince Chhabria granting 170 Motion for Pro Hac Vice as to Velvel (Devin) Freedman. (bxs, COURT STAFF) (Filed on 11/13/2026) (Entered: 11/13/2026)
+- **Doc #170** (2026-11-05): MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22686831.) filed by Chicken Soup for the Soul, LLC. (Attachments: # 1 Certificate of Good Standing)(Freedman, Velve…
+- **Doc #168** (2026-11-04): MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22681924.) filed by Meta Platforms Inc.. (Attachments: # 1 Certificate/Proof of Service Certificate of Good Standin…
+- **Doc #169** (2026-11-04): MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22682023.) filed by Meta Platforms Inc.. (Attachments: # 1 Certificate/Proof of Service Certificate of Good Standin…
+- **Doc #161** (2026-10-07): NOTICE of Appearance filed by Connor Hoge on behalf of Fox Corporation (Hoge, Connor) (Filed on 10/7/2026) (Entered: 10/07/2026)
+- **Doc #160** (2026-10-07): NOTICE of Appearance filed by Malcolm A. Heinicke on behalf of Fox Corporation (Heinicke, Malcolm) (Filed on 10/7/2026) (Entered: 10/07/2026)
+- **Doc #158** (2026-10-07): NOTICE of Appearance filed by Juliana Mariko Yee on behalf of Fox Corporation (Yee, Juliana) (Filed on 10/7/2026) (Entered: 10/07/2026)
 - **Doc #128** (2026-09-08): NOTICE of Appearance filed by Elizabeth Lee Stameshkin on behalf of Meta Platforms Inc. (Stameshkin, Elizabeth) (Filed on 9/8/2026) (Entered: 09/08/2026)
 - **Doc #123** (2026-09-01): NOTICE of Appearance filed by Amir Jabbari on behalf of Anthropic PBC (Jabbari, Amir) (Filed on 9/1/2026) (Entered: 09/01/2026)
 - **Doc #122** (2026-09-01): NOTICE of Appearance filed by Paven Malhotra on behalf of OpenAI OpCo, LLC (Malhotra, Paven) (Filed on 9/1/2026) (Entered: 09/01/2026)
@@ -850,15 +915,9 @@ COMPLAINT against All Defendants ( Filing fee $ 405, receipt number ACANDC-21766
 - **Doc #27** (2026-04-08): SUMMONS Returned Executed by Chicken Soup for the Soul, LLC. Perplexity AI, Inc. served on 3/24/2026, answer due 4/14/2026. (Brannen, Elizabeth) (Filed on 4/8/2026) (Entered: 04/08/2026)
 - **Doc #28** (2026-04-08): SUMMONS Returned Executed by Chicken Soup for the Soul, LLC. Apple, Inc. served on 3/24/2026, answer due 4/14/2026. (Brannen, Elizabeth) (Filed on 4/8/2026) (Entered: 04/08/2026)
 - **Doc #29** (2026-04-08): SUMMONS Returned Executed by Chicken Soup for the Soul, LLC. NVIDIA Corporation served on 3/25/2026, answer due 4/15/2026. (Brannen, Elizabeth) (Filed on 4/8/2026) (Entered: 04/08/2026)
-- **Doc #10** (2026-03-25): MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21795481.) filed by Chicken Soup for the Soul, LLC. (Attachments: # 1 Certificate of Good Standing)(Sahlberg, Jacqu…
-- **Doc #9** (2026-03-25): MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21795125.) filed by Chicken Soup for the Soul, LLC. (Attachments: # 1 Certificate of Good Standing)(Rigali, Christo…
-- **Doc #11** (2026-03-25): Order by Magistrate Judge Lisa J. Cisneros granting 9 Motion for Pro Hac Vice for Christopher M. Rigali. (bns, COURT STAFF) (Filed on 3/25/2026) (Entered: 03/25/2026)
-- **Doc #12** (2026-03-25): Order by Magistrate Judge Lisa J. Cisneros granting 10 Motion for Pro Hac Vice for Jacqueline K. Sahlberg.(bns, COURT STAFF) (Filed on 3/25/2026) (Entered: 03/25/2026)
-- **Doc #8** (2026-03-24): Certificate of Interested Entities by Chicken Soup for the Soul, LLC identifying Corporate Parent Chicken Soup for the Soul Holdings LLC, Other Affiliate E Brands LLC, Other Affiliate Trema LLC for Ch…
-- **Doc #6** (2026-03-20): Summons Issued as to Anthropic PBC, Apple, Inc., Google LLC, Meta Platforms Inc., NVIDIA Corporation, OAI Corporation LLC, OpenAI GP LLC, OpenAI Global LLC, OpenAI Holdings LLC, OpenAI OPCO LLC, OpenA…
 
 </details>
 
 ---
 
-*產生時間：2026-10-01 01:28 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:41 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

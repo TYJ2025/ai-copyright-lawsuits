@@ -1,6 +1,6 @@
 # Case 24 — James v. Snowflake Inc
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:16 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:21 UTC
 
 ---
 
@@ -13,7 +13,7 @@
 | Court | District Court, D. Montana (`mtd`) |
 | Judge Assigned | Brian Morris |
 | Date Filed | 2025-11-21 |
-| Date Last Filing | 2026-10-27 |
+| Date Last Filing | 2026-11-10 |
 | Cause | 17:501 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Both |
@@ -33,11 +33,17 @@
 
 - ✅ Court 一致：dashboard 寫「D. Mont.」，CourtListener 為「D. Montana」
 - ✅ Judge 一致：dashboard 寫「Brian Morris」，CourtListener 為「Brian Morris」
-- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-10-27
+- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-11-10
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：16 筆／**已過濾程序性 entries**：20 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：17 筆／**已過濾程序性 entries**：20 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #35 — 2026-11-10
+
+REPLY to Response to Motion re 32 MOTION for Leave to File First Amended Complaint filed by Darius H James. (Heenan, John) (Entered: 11/10/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71946179/35/james-v-snowflake-inc/)
 
 ### 📄 Doc #34 — 2026-10-27
 
@@ -142,9 +148,9 @@ Filing Fee Received
 - **Doc #21** (2026-02-06): NOTICE of Acknowledgment of Pro Hac Vice Order by Snowflake Inc re 18 Order on Motion to Appear Pro Hac Vice,,,,,,, (Lui, Catherine) (Entered: 02/06/2026)
 - **Doc #22** (2026-02-06): NOTICE of Acknowledgment of Pro Hac Vice Order by Snowflake Inc re 18 Order on Motion to Appear Pro Hac Vice,,,,,,, (Cariello, Christopher) (Entered: 02/06/2026)
 - **Doc #18** (2026-01-28): ORDER granting 12 Motion to Appear Pro Hac Vice for Attorney Annette L. Hurst, Esq. Catherine Y. Lui, Esq., Christopher J. Cariello, Esq, and Kristopher R. Wood, Esq., NOTE: Instructions to request Mo…
-- **Doc #12** (2026-01-23): Unopposed MOTION Annette L. Hurst to Appear Pro Hac Vice ( Filing fee $ 273 receipt number AMTDC-3620615.). Brianne C. McClafferty appearing for Defendant Snowflake Inc. (Attachments: # 1 Affidavit De…
-- **Doc #13** (2026-01-23): Unopposed MOTION Catherine Y. Lui to Appear Pro Hac Vice ( Filing fee $ 273 receipt number AMTDC-3620632.). Brianne C. McClafferty appearing for Defendant Snowflake Inc. (Attachments: # 1 Affidavit De…
 - **Doc #14** (2026-01-23): Unopposed MOTION Christopher J. Cariello to Appear Pro Hac Vice ( Filing fee $ 273 receipt number AMTDC-3620633.). Brianne C. McClafferty appearing for Defendant Snowflake Inc. (Attachments: # 1 Affid…
+- **Doc #13** (2026-01-23): Unopposed MOTION Catherine Y. Lui to Appear Pro Hac Vice ( Filing fee $ 273 receipt number AMTDC-3620632.). Brianne C. McClafferty appearing for Defendant Snowflake Inc. (Attachments: # 1 Affidavit De…
+- **Doc #12** (2026-01-23): Unopposed MOTION Annette L. Hurst to Appear Pro Hac Vice ( Filing fee $ 273 receipt number AMTDC-3620615.). Brianne C. McClafferty appearing for Defendant Snowflake Inc. (Attachments: # 1 Affidavit De…
 - **Doc #15** (2026-01-23): Unopposed MOTION Kristopher R. Wood to Appear Pro Hac Vice ( Filing fee $ 273 receipt number AMTDC-3620634.). Brianne C. McClafferty appearing for Defendant Snowflake Inc. (Attachments: # 1 Affidavit …
 - **Doc #8** (2025-12-18): NOTICE of Acknowledgment of Pro Hac Vice Order by Darius H James re 7 Order on Motion to Appear Pro Hac Vice,,,,,,,,,,, (Cuba, Donald) (Entered: 12/18/2025)
 - **Doc #9** (2025-12-18): NOTICE of Acknowledgment of Pro Hac Vice Order by Darius H James re 7 Order on Motion to Appear Pro Hac Vice,,,,,,,,,,, ACKNOWLEDGMENT AND ACCEPTANCE OF PRO HAC VICE ADMISSION (Gerbie, David) (Entered…
@@ -159,4 +165,4 @@ Filing Fee Received
 
 ---
 
-*產生時間：2026-11-01 01:16 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:21 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

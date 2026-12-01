@@ -1,6 +1,6 @@
 # Case 41 — Daily News LP v. Microsoft Corporation
 
-> 最後更新（CourtListener fetch）：2026-10-01 01:23 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:31 UTC
 
 ---
 
@@ -14,7 +14,7 @@
 | Judge Assigned | Sidney H. Stein |
 | Judge Referred | Ona T. Wang |
 | Date Filed | 2024-04-30 |
-| Date Last Filing | 2026-09-24 |
+| Date Last Filing | 2026-11-30 |
 | Cause | 17:501 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Both |
@@ -34,1087 +34,1131 @@
 
 - ✅ Court 一致：dashboard 寫「S.D.N.Y.」，CourtListener 為「S.D. New York」
 - ✅ Judge 一致：dashboard 寫「Sidney H. Stein」，CourtListener 為「Sidney H. Stein」
-- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-09-24
+- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-11-30
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：177 筆／**已過濾程序性 entries**：23 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：185 筆／**已過濾程序性 entries**：15 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
 
-### 📄 Doc #— — 2026-09-24
+### 📄 Doc #1099 — 2026-11-30
 
-Set/Reset Deadlines: Brief due by 10/30/2026. Responses due by 10/23/2026 Replies due by 11/20/2026. Associated Cases: 1:25-md-03143-SHS-OTW et al.(jca)
+Redacted Document
 
-### 📄 Doc #899 — 2026-09-24
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1099/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Paven Malhotra in Support re: (2050 in 1:25-md-03143-SHS-OTW) JOINT MOTION to Exclude Expert Testimony Pursuant to Rule 702 .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Holdings, LLC, OpenAI Inc., OpenAI LLC, OpenAI OpCo LLC(a Delaware limited liability corporation). (Attachments: # 1 Exhibit 1, # 2 Exhibit 2, # 3 Exhibit 3, # 4 Exhibit 4, # 5 Exhibit 5, # 6 Exhibit 6, # 7 Exhibit 7, # 8 Exhibit 8, # 9 Exhibit 9, # 10 Exhibit 10, # 11 Exhibit 11, # 12 Exhibit 12, # 13 Exhibit 13, # 14 Exhibit 14, # 15 Exhibit 15, # 16 Exhibit 16, # 17 Exhibit 17, # 18 Exhibit 18, # 19 Exhibit 19, # 20 Exhibit 20, # 21 Exhibit 21, # 22 Exhibit 22, # 23 Exhibit 23, # 24 Exhibit 24, # 25 Exhibit 25, # 26 Exhibit 26, # 27 Exhibit 27, # 28 Exhibit 28, # 29 Exhibit 29, # 30 Exhibit 30, # 31 Exhibit 31, # 32 Exhibit 32, # 33 Exhibit 33, # 34 Exhibit 34, # 35 Exhibit 35, # 36 Exhibit 36, # 37 Exhibit 37, # 38 Exhibit 38, # 39 Exhibit 39, # 40 Exhibit 40,  …(truncated)
+### 📄 Doc #1100 — 2026-11-30
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/899/58/daily-news-lp-v-microsoft-corporation/)
+Redacted Document
 
-### 📄 Doc #898 — 2026-09-24
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1100/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of On Amir in Support re: (585 in 1:24-cv-01515-SHS-OTW, 1345 in 1:23-cv-08292-SHS-OTW, 840 in 1:23-cv-10211-SHS-OTW, 893 in 1:24-cv-03285-SHS-OTW, 757 in 1:24-cv-04872-SHS-OTW, 2050 in 1:25-md-03143-SHS-OTW, 671 in 1:25-cv-04315-SHS-OTW, 1620 in 1:23-cv-11195-SHS-OTW) JOINT MOTION to Exclude Expert Testimony Pursuant to Rule 702 .. Document filed by Microsoft Corporation. (Attachments: # 1 Exhibit A - Filed Under Seal, # 2 Exhibit B - Filed Under Seal, # 3 Exhibit C - Filed Under Seal, # 4 Exhibit D - Filed Under Seal, # 5 Exhibit E - Filed Under Seal, # 6 Exhibit F - Filed Under Seal, # 7 Exhibit G - Filed Under Seal, # 8 Exhibit H - Filed Under Seal, # 9 Exhibit I - Filed Under Seal, # 10 Exhibit J - Filed Under Seal, # 11 Exhibit K - Filed Under Seal, # 12 Exhibit L - Filed Under Seal, # 13 Exhibit M - Filed Under Seal, # 14 Exhibit N - Filed Under Seal)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Simpson, Lisa) (Entered: 09/24/2026)
+### 📄 Doc #1101 — 2026-11-30
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/898/14/daily-news-lp-v-microsoft-corporation/)
+Reply to Response to Motion
 
-### 📄 Doc #897 — 2026-09-24
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1101/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Padma Gaggara in Support re: (585 in 1:24-cv-01515-SHS-OTW, 1345 in 1:23-cv-08292-SHS-OTW, 840 in 1:23-cv-10211-SHS-OTW, 893 in 1:24-cv-03285-SHS-OTW, 757 in 1:24-cv-04872-SHS-OTW, 2050 in 1:25-md-03143-SHS-OTW, 671 in 1:25-cv-04315-SHS-OTW, 1620 in 1:23-cv-11195-SHS-OTW) JOINT MOTION to Exclude Expert Testimony Pursuant to Rule 702 .. Document filed by Microsoft Corporation. (Attachments: # 1 Appendix A - Analysis of Daily News Plaintiffs URL Crawl Dates)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Simpson, Lisa) (Entered: 09/24/2026)
+### 📄 Doc #1083 — 2026-11-25
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/897/1/daily-news-lp-v-microsoft-corporation/)
+Exhibit 4
 
-### 📄 Doc #893 — 2026-09-24
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1083/4/daily-news-lp-v-microsoft-corporation/)
 
-JOINT MOTION to Exclude Expert Testimony Pursuant to Rule 702 . Document filed by Microsoft Corporation.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Simpson, Lisa) (Entered: 09/24/2026)
+### 📄 Doc #1094 — 2026-11-25
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/893/daily-news-lp-v-microsoft-corporation/)
+Exhibit O - OpenAI ChatGPT Output Logs R1006 Summary - Redacted
 
-### 📄 Doc #894 — 2026-09-24
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1094/1/daily-news-lp-v-microsoft-corporation/)
 
-MEMORANDUM OF LAW in Support re: (2050 in 1:25-md-03143-SHS-OTW, 757 in 1:24-cv-04872-SHS-OTW, 1345 in 1:23-cv-08292-SHS-OTW, 840 in 1:23-cv-10211-SHS-OTW, 1620 in 1:23-cv-11195-SHS-OTW, 671 in 1:25-cv-04315-SHS-OTW, 585 in 1:24-cv-01515-SHS-OTW, 893 in 1:24-cv-03285-SHS-OTW) JOINT MOTION to Exclude Expert Testimony Pursuant to Rule 702 . . Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Simpson, Lisa) (Entered: 09/24/2026)
+### 📄 Doc #1093 — 2026-11-25
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/894/daily-news-lp-v-microsoft-corporation/)
+Declaration in Support of Motion
 
-### 📄 Doc #895 — 2026-09-24
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1093/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED*** MEMORANDUM OF LAW in Support re: (585 in 1:24-cv-01515-SHS-OTW, 1345 in 1:23-cv-08292-SHS-OTW, 840 in 1:23-cv-10211-SHS-OTW, 893 in 1:24-cv-03285-SHS-OTW, 757 in 1:24-cv-04872-SHS-OTW, 2050 in 1:25-md-03143-SHS-OTW, 671 in 1:25-cv-04315-SHS-OTW, 1620 in 1:23-cv-11195-SHS-OTW) JOINT MOTION to Exclude Expert Testimony Pursuant to Rule 702 . . Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1685 .(Simpson, Lisa) (Entered: 09/24/2026)
+### 📄 Doc #1095 — 2026-11-25
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/895/daily-news-lp-v-microsoft-corporation/)
+Declaration in Support of Motion
 
-### 📄 Doc #896 — 2026-09-24
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1095/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Fabrice Canel in Support re: (585 in 1:24-cv-01515-SHS-OTW, 1345 in 1:23-cv-08292-SHS-OTW, 840 in 1:23-cv-10211-SHS-OTW, 893 in 1:24-cv-03285-SHS-OTW, 757 in 1:24-cv-04872-SHS-OTW, 2050 in 1:25-md-03143-SHS-OTW, 671 in 1:25-cv-04315-SHS-OTW, 1620 in 1:23-cv-11195-SHS-OTW) JOINT MOTION to Exclude Expert Testimony Pursuant to Rule 702 .. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Simpson, Lisa) (Entered: 09/24/2026)
+### 📄 Doc #1096 — 2026-11-25
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/896/daily-news-lp-v-microsoft-corporation/)
+Notice (Other)
 
-### 📄 Doc #900 — 2026-09-24
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1096/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of On Amir in Support re: (585 in 1:24-cv-01515-SHS-OTW, 1345 in 1:23-cv-08292-SHS-OTW, 840 in 1:23-cv-10211-SHS-OTW, 893 in 1:24-cv-03285-SHS-OTW, 757 in 1:24-cv-04872-SHS-OTW, 2050 in 1:25-md-03143-SHS-OTW, 671 in 1:25-cv-04315-SHS-OTW, 1620 in 1:23-cv-11195-SHS-OTW) JOINT MOTION to Exclude Expert Testimony Pursuant to Rule 702 .. Document filed by Microsoft Corporation. (Attachments: # 1 Exhibit A - Filed Under Seal, # 2 Exhibit B - Filed Under Seal, # 3 Exhibit C - Filed Under Seal, # 4 Exhibit D - Filed Under Seal, # 5 Exhibit E - Filed Under Seal, # 6 Exhibit F - Filed Under Seal, # 7 Exhibit G - Filed Under Seal, # 8 Exhibit H - Filed Under Seal, # 9 Exhibit I - Filed Under Seal, # 10 Exhibit J - Filed Under Seal, # 11 Exhibit K - Filed Under Seal, # 12 Exhibit L - Filed Under Seal, # 13 Exhibit M - Filed Under Seal, # 14 Exhibit N - Filed Under Seal)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1685 .(Simpson, …(truncated)
+### 📄 Doc #1097 — 2026-11-25
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/900/daily-news-lp-v-microsoft-corporation/)
+Certificate of Service Other
 
-### 📄 Doc #901 — 2026-09-24
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1097/daily-news-lp-v-microsoft-corporation/)
 
-JOINT LETTER MOTION for Oral Argument addressed to Judge Sidney H. Stein from Annette L. Hurst and Robert A. Van Nest dated September 24, 2026. Document filed by Microsoft Corporation.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Hurst, Annette) (Entered: 09/24/2026)
+### 📄 Doc #1098 — 2026-11-25
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/901/daily-news-lp-v-microsoft-corporation/)
+Certificate of Service Other
 
-### 📄 Doc #902 — 2026-09-24
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1098/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Paven Malhotra in Support re: (2050 in 1:25-md-03143-SHS-OTW) JOINT MOTION to Exclude Expert Testimony Pursuant to Rule 702 .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Holdings, LLC, OpenAI Inc., OpenAI LLC, OpenAI OpCo, LLC. (Attachments: # 1 Exhibit 1, # 2 Exhibit 2, # 3 Exhibit 3, # 4 Exhibit 4, # 5 Exhibit 5, # 6 Exhibit 6, # 7 Exhibit 7, # 8 Exhibit 8, # 9 Exhibit 9, # 10 Exhibit 11, # 11 Exhibit 12, # 12 Exhibit 13, # 13 Exhibit 14, # 14 Exhibit 15, # 15 Exhibit 18, # 16 Exhibit 19, # 17 Exhibit 21, # 18 Exhibit 22, # 19 Exhibit 23, # 20 Exhibit 25, # 21 Exhibit 26, # 22 Exhibit 27, # 23 Exhibit 28, # 24 Exhibit 30, # 25 Exhibit 33, # 26 Exhibit 34, # 27 Exhibit 35, # 28 Exhibit 36, # 29 Exhibit 37, # 30 Exhibit 38, # 31 Exhibit 39, # 32 Exhibit 41, # 33 Exhibit 42, # 34 Exhibit 43, # 35 Exhibit 44, # 36 Exhibit 45, # 37 Exhibit 47, # 38 Exhibit 48, # 39 Exhibit 49, # 40 Exhibit 52, # 41 Exhibit 53, # 42 Exhibit …(truncated)
+### 📄 Doc #1092 — 2026-11-25
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/902/daily-news-lp-v-microsoft-corporation/)
+Exhibit Z22 - OPCO_OAI_OUTPUT007229 - Redacted
 
-### 📄 Doc #892 — 2026-09-24
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1092/23/daily-news-lp-v-microsoft-corporation/)
 
-ORDER in case 1:23-cv-08292-SHS-OTW; granting (2041) Letter Motion for Extension of Time to File in case 1:25-md-03143-SHS-OTW.The schedule as set forth above is granted. SO ORDERED.. (Signed by Judge Sidney H. Stein on 9/24/2026) Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al. (jca) (Entered: 09/24/2026)
+### 📄 Doc #1090 — 2026-11-25
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/892/daily-news-lp-v-microsoft-corporation/)
+Exhibit 113 - Ziff Davis, Inc. 2025 Form 10-K
 
-### 📄 Doc #891 — 2026-09-23
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1090/7/daily-news-lp-v-microsoft-corporation/)
 
-MOTION for Ana Mendez-Villamil to Withdraw as Attorney . Document filed by Microsoft Corporation, Microsoft Corporation, Microsoft Corporation.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Mendez-Villamil, Ana) (Entered: 09/23/2026)
+### 📄 Doc #1086 — 2026-11-25
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/891/daily-news-lp-v-microsoft-corporation/)
+Reply to Response to Motion
 
-### 📄 Doc #890 — 2026-09-21
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1086/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Annette L. Hurst in Support re: (889 in 1:24-cv-03285-SHS-OTW, 582 in 1:24-cv-01515-SHS-OTW, 668 in 1:25-cv-04315-SHS-OTW, 1615 in 1:23-cv-11195-SHS-OTW, 2041 in 1:25-md-03143-SHS-OTW, 753 in 1:24-cv-04872-SHS-OTW) JOINT LETTER MOTION for Extension of Time to File Opposition to News Plaintiffs' Motion for Partial Summary Judgment addressed to Judge Sidney H. Stein from Annette L. Hurst and Robert A. Van Nest dated September 21, 2026.. Document filed by Microsoft Corporation. (Attachments: # 1 Exhibit A - September 13, 2026 Email from Microsoft's counsel to News Plaintiffs' counsel, # 2 Exhibit B - September 18, 2026 Email among lead counsel regarding Defendants' requested extention)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Hurst, Annette) (Entered: 09/21/2026)
+### 📄 Doc #1087 — 2026-11-25
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/890/2/daily-news-lp-v-microsoft-corporation/)
+Certificate of Service Other
 
-### 📄 Doc #889 — 2026-09-21
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1087/daily-news-lp-v-microsoft-corporation/)
 
-JOINT LETTER MOTION for Extension of Time to File Opposition to News Plaintiffs' Motion for Partial Summary Judgment addressed to Judge Sidney H. Stein from Annette L. Hurst and Robert A. Van Nest dated September 21, 2026. Document filed by Microsoft Corporation.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Hurst, Annette) (Entered: 09/21/2026)
+### 📄 Doc #1088 — 2026-11-25
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/889/daily-news-lp-v-microsoft-corporation/)
+Reply to Response to Motion
 
-### 📄 Doc #888 — 2026-09-18
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1088/daily-news-lp-v-microsoft-corporation/)
 
-RULE 56.1 STATEMENT. Document filed by Daily News LP, The Center for Investigative Reporting, Inc., The Intercept Media, Inc., The New York Times Company, Ziff Davis Inc.. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Topic, Matthew) (Entered: 09/18/2026)
+### 📄 Doc #1089 — 2026-11-25
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/888/daily-news-lp-v-microsoft-corporation/)
+Declaration in Support (non-motion)
 
-### 📄 Doc #887 — 2026-09-18
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1089/daily-news-lp-v-microsoft-corporation/)
 
-RULE 56.1 STATEMENT. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Hurst, Annette) (Entered: 09/18/2026)
+### 📄 Doc #1091 — 2026-11-25
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/887/daily-news-lp-v-microsoft-corporation/)
+Declaration in Support (non-motion)
 
-### 📄 Doc #883 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1091/daily-news-lp-v-microsoft-corporation/)
 
-LETTER MOTION to Seal ECF 1935 and [1932-1] addressed to Magistrate Judge Ona T. Wang from Caitlin Sinclaire Blythe, Thomas E. Gorman, Herman H. Yue dated September 17, 2026. Document filed by OAI Corporation, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI LLC, OpenAI OpCo, LLC, OpenAI Startup Fund GP I LLC, OpenAI Startup Fund I LP, OpenAI Startup Fund Management LLC(a Delaware limited liability company). (Attachments: # 1 Proposed Order )Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Blythe, Caitlin) (Entered: 09/17/2026)
+### 📄 Doc #1082 — 2026-11-25
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/883/1/daily-news-lp-v-microsoft-corporation/)
+Reply Memorandum of Law (non-motion)
 
-### 📄 Doc #885 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1082/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Maile Yeats-Rowe in Support re: (663 in 1:25-cv-04315-SHS-OTW, 883 in 1:24-cv-03285-SHS-OTW, 577 in 1:24-cv-01515-SHS-OTW, 2008 in 1:25-md-03143-SHS-OTW, 1608 in 1:23-cv-11195-SHS-OTW, 747 in 1:24-cv-04872-SHS-OTW) LETTER MOTION to Seal ECF (1935) and [1932-1] addressed to Magistrate Judge Ona T. Wang from Caitlin Sinclaire Blythe, Thomas E. Gorman, Herman H. Yue dated September 17, 2026.. Document filed by OAI Corporation, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI LLC, OpenAI OpCo, LLC, OpenAI Startup Fund GP I LLC, OpenAI Startup Fund I LP, OpenAI Startup Fund Management LLC(a Delaware limited liability company). (Attachments: # 1 Exhibit A, # 2 Exhibit B)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Blythe, Caitlin) (Entered: 09/17/2026)
+### 📄 Doc #1084 — 2026-11-25
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/885/2/daily-news-lp-v-microsoft-corporation/)
+Declaration in Support (non-motion)
 
-### 📄 Doc #884 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1084/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Maile Yeats-Rowe in Support re: (663 in 1:25-cv-04315-SHS-OTW, 883 in 1:24-cv-03285-SHS-OTW, 577 in 1:24-cv-01515-SHS-OTW, 2008 in 1:25-md-03143-SHS-OTW, 1608 in 1:23-cv-11195-SHS-OTW, 747 in 1:24-cv-04872-SHS-OTW) LETTER MOTION to Seal ECF (1935) and [1932-1] addressed to Magistrate Judge Ona T. Wang from Caitlin Sinclaire Blythe, Thomas E. Gorman, Herman H. Yue dated September 17, 2026.. Document filed by OAI Corporation, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI LLC, OpenAI OpCo, LLC, OpenAI Startup Fund GP I LLC, OpenAI Startup Fund I LP, OpenAI Startup Fund Management LLC(a Delaware limited liability company). (Attachments: # 1 Exhibit A, # 2 Exhibit B)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2008 .(Blythe, Caitlin) (Entered: 09/17/2026)
+### 📄 Doc #1085 — 2026-11-25
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/884/daily-news-lp-v-microsoft-corporation/)
+Seal
 
-### 📄 Doc #873 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1085/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Davida Brook re: (1728 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment ., (1688 in 1:25-md-03143-SHS-OTW) MOTION to Seal and Redact Portions of News Plaintiffs' Combined Summary Judgment Brief and Rule 56.1 Statement of Material Undisputed Facts. . Document filed by The New York Times Company. (Attachments: # 1 Exhibit 0324.7 - DNP Copyright Registrations, # 2 Exhibit 0324.8 - DNP Copyright Registrations, # 3 Exhibit 0324.9 - DNP Copyright Registrations, # 4 Exhibit 0324.10 - DNP Copyright Registrations, # 5 Exhibit 0324.11 - DNP Copyright Registrations, # 6 Exhibit 0324.12 - DNP Copyright Registrations)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1688 .(Brook, Davida) (Entered: 09/17/2026)
+### 📄 Doc #1080 — 2026-11-25
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/873/daily-news-lp-v-microsoft-corporation/)
+Miscellaneous Relief
 
-### 📄 Doc #874 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1080/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Davida Brook re: (1728 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment ., (1688 in 1:25-md-03143-SHS-OTW) MOTION to Seal and Redact Portions of News Plaintiffs' Combined Summary Judgment Brief and Rule 56.1 Statement of Material Undisputed Facts. . Document filed by The New York Times Company. (Attachments: # 1 Exhibit 0324.13 - DNP Copyright Registrations, # 2 Exhibit 0324.14 - DNP Copyright Registrations, # 3 Exhibit 0324.15 - DNP Copyright Registrations, # 4 Exhibit 0324.16 - DNP Copyright Registrations, # 5 Exhibit 0371 - Yang, Hannah 022726 Condensed (30b6), # 6 Exhibit 0426 - DNP-00636034, # 7 Exhibit 0433 - DNP-00364973, # 8 Exhibit 0445 NYT_00815634)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1688 .(Brook, Davida) (Entered: 09/17/2026)
+### 📄 Doc #1081 — 2026-11-25
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/874/daily-news-lp-v-microsoft-corporation/)
+Reply Memorandum of Law (non-motion)
 
-### 📄 Doc #875 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1081/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Davida Brook re: (1728 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment ., (1688 in 1:25-md-03143-SHS-OTW) MOTION to Seal and Redact Portions of News Plaintiffs' Combined Summary Judgment Brief and Rule 56.1 Statement of Material Undisputed Facts. . Document filed by The New York Times Company. (Attachments: # 1 Exhibit 0456.1 - Radford depo transcript, # 2 Exhibit 0456.1 - Radford depo transcript, # 3 Exhibit 0456.1 - Radford depo transcript, # 4 Exhibit 0456.1 - Radford depo transcript, # 5 Exhibit 0462 - OpenAI's Supp Resp to NYT Rogs (Nos. 7 and 21), # 6 Exhibit 0491 - 2026-03-23 CIR OAI Second Supplemental ROs to Rog No. 14, # 7 Exhibit 0537 - OPCO_MDL_001005468, # 8 Exhibit 0544 - NYT_01017922, # 9 Exhibit 0546 - NYT_01017936, # 10 Exhibit 0604 - MSFT AI_MDL_002758532 native slipsheet, # 11 Exhibit 0608 - MSFT_AI_MDL_000169501, # 12 Errata 0627 - Sohl, Ian 121025 Condensed - 30(b)(1), # 13 Exhibit 0657 - Abib, Elbio 111825 Condensed (30b6), # 14 Ex …(truncated)
+### 📄 Doc #1079 — 2026-11-25
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/875/daily-news-lp-v-microsoft-corporation/)
+Seal
 
-### 📄 Doc #876 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1079/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Davida Brook re: (1728 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment ., (1688 in 1:25-md-03143-SHS-OTW) MOTION to Seal and Redact Portions of News Plaintiffs' Combined Summary Judgment Brief and Rule 56.1 Statement of Material Undisputed Facts. . Document filed by The New York Times Company. (Attachments: # 1 Exhibit 0745 - OPCO_MDL_0002207731, # 2 Exhibit 0771 - OPCO_MDL_000480333, # 3 Exhibit 0782 - OPCO_MDL_004619015, # 4 Exhibit 0787 - OPCO_MDL_000207987, # 5 Exhibit 0799 - OPCO_MDL_001682605, # 6 Exhibit 0801 - OPCO_MDL_004754577, # 7 Exhibit 0803 - OPCO_MDL_004760465, # 8 Exhibit 0805.1 - OPCO_MDL_001705863, # 9 Exhibit 0805.2 - OPCO_MDL_001705863, # 10 Exhibit 0805.3 - OPCO_MDL_001705863, # 11 Exhibit 0806.1 - MSFT_AI_MDL_002882532, # 12 Exhibit 0806.2 - MSFT_AI_MDL_002882532, # 13 Exhibit 0806.3 - MSFT_AI_MDL_002882532, # 14 Exhibit 0806.4 - MSFT_AI_MDL_002882532, # 15 Exhibit 0806.5 - MSFT_AI_MDL_002882532)Filed In Associated Cases: 1:25-md-0 …(truncated)
+### 📄 Doc #1078 — 2026-11-23
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/876/daily-news-lp-v-microsoft-corporation/)
+Stipulation and Order
 
-### 📄 Doc #877 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1078/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Davida Brook re: (1728 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment ., (1688 in 1:25-md-03143-SHS-OTW) MOTION to Seal and Redact Portions of News Plaintiffs' Combined Summary Judgment Brief and Rule 56.1 Statement of Material Undisputed Facts. . Document filed by The New York Times Company. (Attachments: # 1 Exhibit 0807 - OPCO_MDL_001700392, # 2 Exhibit 0809 - OPCO_MDL_004771719, # 3 Exhibit 0815 - OPCO_OAI_OUTPUT00007151, # 4 Exhibit 0817 - OPCO_MDL_000157541, # 5 Exhibit 0819 - OPCO_OAI_OUTPUT00009143, # 6 Exhibit 0821 - OPCO_OAI_OUTPUT00009131, # 7 Exhibit 0823 - OPCO_OAI_OUTPUT00009183, # 8 Exhibit 0825 - OPCO_OAI_OUTPUT00006440, # 9 Exhibit 0827 - OPCO_OAI_OUTPUT00006740, # 10 Exhibit 0831 - OPCO_OAI_OUTPUT00006563, # 11 Exhibit 0833 - OPCO_OAI_OUTPUT00006515, # 12 Exhibit 0835 - OPCO_OAI_OUTPUT00006565, # 13 Exhibit 0837 - OPCO_OAI_OUTPUT00006651, # 14 Exhibit 0839 - OPCO_OAI_OUTPUT00004962, # 15 Exhibit 0839 - OPCO_OAI_OUTPUT00004962 F, # 16  …(truncated)
+### 📄 Doc #1076 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/877/daily-news-lp-v-microsoft-corporation/)
+Exhibit  // OpenAI's Reply in Support of its Statement of Undisputed Materi
 
-### 📄 Doc #878 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1076/1/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Davida Brook re: (1728 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment ., (1688 in 1:25-md-03143-SHS-OTW) MOTION to Seal and Redact Portions of News Plaintiffs' Combined Summary Judgment Brief and Rule 56.1 Statement of Material Undisputed Facts. . Document filed by The New York Times Company. (Attachments: # 1 Exhibit 0871 - OPCO_OAI_OUTPUT00004276, # 2 Exhibit 0873 - OPCO_OAI_OUTPUT00009137, # 3 Exhibit 0874.1, # 4 Exhibit 0874.2, # 5 Exhibit 0874.3, # 6 Exhibit 0876, # 7 Exhibit 0878, # 8 Exhibit 0879 - OPCO_OAI_OUTPUT00009090, # 9 Exhibit 0880, # 10 Exhibit 0882.1, # 11 Exhibit 0882.2)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1668 .(Brook, Davida) (Entered: 09/17/2026)
+### 📄 Doc #1074 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/878/daily-news-lp-v-microsoft-corporation/)
+Reply (non-motion)
 
-### 📄 Doc #879 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1074/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Davida Brook re: (1728 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment ., (1688 in 1:25-md-03143-SHS-OTW) MOTION to Seal and Redact Portions of News Plaintiffs' Combined Summary Judgment Brief and Rule 56.1 Statement of Material Undisputed Facts. . Document filed by The New York Times Company. (Attachments: # 1 Exhibit 0884.1, # 2 Exhibit 0884.2, # 3 Exhibit 0886.1, # 4 Exhibit 0886.2, # 5 Exhibit 0886.3, # 6 Exhibit 0886.4, # 7 Exhibit 0886.5)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1688 .(Brook, Davida) (Entered: 09/17/2026)
+### 📄 Doc #1075 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/879/daily-news-lp-v-microsoft-corporation/)
+Certificate of Service Other
 
-### 📄 Doc #880 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1075/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Davida Brook re: (1728 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment ., (1688 in 1:25-md-03143-SHS-OTW) MOTION to Seal and Redact Portions of News Plaintiffs' Combined Summary Judgment Brief and Rule 56.1 Statement of Material Undisputed Facts. . Document filed by The New York Times Company. (Attachments: # 1 Exhibit 0888.1, # 2 Exhibit 0888.2, # 3 Exhibit 0888.3, # 4 Exhibit 0890, # 5 Exhibit 0891 - OPCO_MDL_001899968, # 6 Exhibit 0896.1 - DNP-00001187 - DNP-00001331, # 7 Exhibit 0896.2 - DNP-00001187 - DNP-00001331, # 8 Exhibit 0898, # 9 Exhibit 0911 - OPCO_MDL_004820692 PDFA, # 10 Exhibit 1045 - OPCO_MDL_004401106 PDFA)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1668 .(Brook, Davida) (Entered: 09/17/2026)
+### 📄 Doc #1077 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/880/daily-news-lp-v-microsoft-corporation/)
+Certificate of Service Other
 
-### 📄 Doc #881 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1077/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Davida Brook re: (1728 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment ., (1688 in 1:25-md-03143-SHS-OTW) MOTION to Seal and Redact Portions of News Plaintiffs' Combined Summary Judgment Brief and Rule 56.1 Statement of Material Undisputed Facts. . Document filed by The New York Times Company. (Attachments: # 1 Exhibit 1053 - OPCO_MDL_000158237, # 2 Exhibit 1054 - OPCO_MDL_004591496, # 3 Exhibit 1055 - OPCO_MDL_002118849, # 4 Exhibit 1057 - OPCO_MDL_004591556, # 5 Exhibit 1119 - Poferl Ex. 10 - slipsheet, # 6 Exhibit 1126, # 7 Exhibit 1149, # 8 Exhibit 1154, # 9 Exhibit 1157 WENGER APPENDIX 29 - HC AEO intercept_cc_overlaps_deciles, # 10 Exhibit 1158 WENGER APPENDIX 31 - HC AEO mj_cc_overlaps_deciles, # 11 Exhibit 1159 WENGER APPENDIX 33 - HC AEO reveal_cc_overlaps_deciles, # 12 Exhibit 1167 Krishnan Response to Delorey, # 13 Exhibit 1168 Lafferty Sur-Reply, # 14 Exhibit 1214 NYT_01018244 - Slipsheet, # 15 Exhibit 1250 - DNP-00597371, # 16 Exhibit 1253  …(truncated)
+### 📄 Doc #1052 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/881/daily-news-lp-v-microsoft-corporation/)
+Exhibit A - Filed Under Seal
 
-### 📄 Doc #882 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1052/1/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Davida Brook re: (1728 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment ., (1688 in 1:25-md-03143-SHS-OTW) MOTION to Seal and Redact Portions of News Plaintiffs' Combined Summary Judgment Brief and Rule 56.1 Statement of Material Undisputed Facts. . Document filed by The New York Times Company. (Attachments: # 1 Exhibit 1254.1 - Yang 13, # 2 Exhibit 1254.1 - Yang 13, # 3 Exhibit 1255 Yang 30b1, # 4 Exhibit 1256 - Gaffney 10, # 5 Exhibit 1258 MSFT_AI_MDL_000211987, # 6 Exhibit 1259 OPCO_MDL_004602292, # 7 Exhibit 1260 LDC-NYT_000046, # 8 Exhibit 1261 OPCO_OAI_OUTPUT00006728, # 9 Exhibit 1263 DNP-00534490, # 10 Exhibit 1265 Cromwell 06, # 11 Exhibit 1269 - 30(b)(6) Depo Tr. of Karen Oh VOLUME 2, # 12 Exhibit 1270 - Depo Tr. of Lindsey Turrentine)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1688 .(Brook, Davida) (Entered: 09/17/2026)
+### 📄 Doc #1054 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/882/daily-news-lp-v-microsoft-corporation/)
+Exhibit A - Declaration of Lucky Vidmar in Support
 
-### 📄 Doc #871 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1054/1/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Davida Brook re: (1728 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment ., (1688 in 1:25-md-03143-SHS-OTW) MOTION to Seal and Redact Portions of News Plaintiffs' Combined Summary Judgment Brief and Rule 56.1 Statement of Material Undisputed Facts. . Document filed by The New York Times Company. (Attachments: # 1 Exhibit 0048.1 ZD0534639 (FY 2024), # 2 Exhibit 0048.2 ZD0534639 (FY 2024), # 3 Exhibit 0073 - Jacobs, CJ 021326 Condensed 615719 (30b6), # 4 Exhibit 0144 - OPCO_MDL_004590266, # 5 Exhibit 0181 - OPCO_MDL_004591302, # 6 Exhibit 0216 - MSFT_AI_MDL_001286869, # 7 Exhibit 0231 - Lightcap 17, # 8 Exhibit 0334 - DNP-00636447, DNP-00636773, DNP-00636829, # 9 Exhibit 0335.1 - DNP Certificates, # 10 Exhibit 0335.2 - DNP Certificates, # 11 Exhibit 0335.3 - DNP Certificates)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1688 .(Brook, Davida) (Entered: 09/17/2026)
+### 📄 Doc #1069 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/871/daily-news-lp-v-microsoft-corporation/)
+Exhibit 418
 
-### 📄 Doc #872 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1069/60/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Davida Brook re: (1728 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment ., (1688 in 1:25-md-03143-SHS-OTW) MOTION to Seal and Redact Portions of News Plaintiffs' Combined Summary Judgment Brief and Rule 56.1 Statement of Material Undisputed Facts. . Document filed by The New York Times Company. (Attachments: # 1 Exhibit 0324.1 - DNP Copyright Registrations, # 2 Exhibit 0324.2 - DNP Copyright Registrations, # 3 Exhibit 0324.3 - DNP Copyright Registrations, # 4 Exhibit 0324.4 - DNP Copyright Registrations, # 5 Exhibit 0324.5 - DNP Copyright Registrations, # 6 Exhibit 0324.6 - DNP Copyright Registrations)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1688 .(Brook, Davida) (Entered: 09/17/2026)
+### 📄 Doc #1066 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/872/daily-news-lp-v-microsoft-corporation/)
+Exhibit 1381
 
-### 📄 Doc #870 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1066/3/daily-news-lp-v-microsoft-corporation/)
 
-JOINT LETTER addressed to Judge Sidney H. Stein from Davida Brook dated 09/17/2026 re: Updated Rule 56.1 Statement. Document filed by Daily News LP, The Center for Investigative Reporting, Inc., The Intercept Media, Inc., The New York Times Company, Ziff Davis, LLC. (Attachments: # 1 Exhibit A - News Plaintiffs' Corrected Rule 56.1 Statement - redacted)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Brook, Davida) Modified on 9/18/2026 (db). As per ECF-ERROR Email Correspondence Received on 9/18/2026 @ 7:58am. (Entered: 09/17/2026)
+### 📄 Doc #1070 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/870/1/daily-news-lp-v-microsoft-corporation/)
+Certificate of Service Other
 
-### 📄 Doc #868 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1070/daily-news-lp-v-microsoft-corporation/)
 
-REDACTION to (1738 in 1:25-md-03143-SHS-OTW) Rule 56.1 Statement, (1735 in 1:25-md-03143-SHS-OTW) Rule 56.1 Statement, Revised Redacted Rule 56.1 Statement filed pursuant to Order 1685 by OAI Corporation, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI LLC, OpenAI OpCo, LLC, OpenAI Startup Fund GP I LLC, OpenAI Startup Fund I LP, OpenAI Startup Fund Management LLC(a Delaware limited liability company)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Gratz, Joseph) (Entered: 09/17/2026)
+### 📄 Doc #1071 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/868/daily-news-lp-v-microsoft-corporation/)
+Declaration in Support of Motion
 
-### 📄 Doc #869 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1071/daily-news-lp-v-microsoft-corporation/)
 
-REDACTION to (1749 in 1:25-md-03143-SHS-OTW) Memorandum of Law in Support of Motion,,, (1753 in 1:25-md-03143-SHS-OTW) Memorandum of Law in Support of Motion, Revised Redacted version of Defendants' MPA in Support of Motion for Summary Judgment (News Plaintiffs) filed pursuant to Order 1685 by OAI Corporation, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI LLC, OpenAI OpCo, LLC, OpenAI Startup Fund GP I LLC, OpenAI Startup Fund I LP, OpenAI Startup Fund Management LLCFiled In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Gratz, Joseph) (Entered: 09/17/2026)
+### 📄 Doc #1072 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/869/daily-news-lp-v-microsoft-corporation/)
+Response (non-motion)
 
-### 📄 Doc #867 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1072/daily-news-lp-v-microsoft-corporation/)
 
-LETTER addressed to Judge Sidney H. Stein from Davida Brook dated September 17, 2026 re: Public, Redacted Version of News' Plaintiffs' Memorandum of Law. Document filed by Daily News LP, The Center for Investigative Reporting, Inc., The Intercept Media, Inc., The New York Times Company, Ziff Davis, LLC. (Attachments: # 1 Exhibit Public Redacted Memorandum of Law)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Brook, Davida) (Entered: 09/17/2026)
+### 📄 Doc #1073 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/867/1/daily-news-lp-v-microsoft-corporation/)
+Response (non-motion)
 
-### 📄 Doc #865 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1073/daily-news-lp-v-microsoft-corporation/)
 
-MEMORANDUM OF LAW in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases. Re-filed pursuant to ECF 1685. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Hurst, Annette) (Entered: 09/17/2026)
+### 📄 Doc #1062 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/865/daily-news-lp-v-microsoft-corporation/)
+Exhibit - C
 
-### 📄 Doc #866 — 2026-09-17
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1062/4/daily-news-lp-v-microsoft-corporation/)
 
-RULE 56.1 STATEMENT. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Hurst, Annette) Modified on 9/18/2026 (db). As per ECF-ERROR Email Correspondence Received on 9/18/2026 @ 8:17am. (Entered: 09/17/2026)
+### 📄 Doc #1057 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/866/daily-news-lp-v-microsoft-corporation/)
+Reply Memorandum of Law in Support of Motion
 
-### 📄 Doc #864 — 2026-09-16
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1057/daily-news-lp-v-microsoft-corporation/)
 
-RESPONSE to Motion re: (1931 in 1:25-md-03143-SHS-OTW, 1566 in 1:23-cv-11195-SHS-OTW) MOTION to Seal News Plaintiffs' Reply to Microsoft Corporations Opposition to News Plaintiffs Motion for Sanctions. . Document filed by Microsoft Corporation, Microsoft Corporation, Microsoft Corporation. (Attachments: # 1 Exhibit A (Declaration of Lucky Vidmar))Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Briant, Jared) (Entered: 09/16/2026)
+### 📄 Doc #1058 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/864/1/daily-news-lp-v-microsoft-corporation/)
+Declaration in Support of Motion
 
-### 📄 Doc #863 — 2026-09-16
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1058/daily-news-lp-v-microsoft-corporation/)
 
-ORDER: The following discovery motions are DENIED as moot: Case No. 23-CV-8292: ECF Nos. 866, 889, 896, 897, 899, 900, 901, 902, 977, and 980; Case No. 23-CV-10211: ECF Nos. 650 and 651; Case No. 23-CV-11195: ECF Nos. 1090, 1094, 1099, 1104, 1179, 1180, 1187, 1192; and Case No. 24-CV-3285: ECF Nos. 561, 566, 615, 616. For the reasons discussed in 25-MD-3143, ECF 1926, the following sealing motions are GRANTED: Case No. 23-CV-10211: ECF Nos. 599, 600, 610, and 618; Case No. 23-CV-11195: ECF Nos. 1141, 1152, 1159, 1216, 1248, and 1256; Case No. 24-CV-1515: ECF Nos. 350 and 399; Case No. 24-CV-3285: ECF Nos. 671; and Case No. 25-CV-3482: ECF Nos. 689, 696, 700, 722, 740, 756. The Clerk of Court is respectfully directed to close the following ECF Nos. in each respective case: Case No. 23-CV-8292: ECF Nos. 866, 889, 896, 897, 899, 900, 901, 902, 977, and 980; Case No. 23-CV-10211: ECF Nos. 599, 600, 610, 618, 650, 651; Case No. 23-CV-11195: ECF Nos. 1090, 1094, 1099, 1104, 1141, 1152, 1159, …(truncated)
+### 📄 Doc #1059 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/863/daily-news-lp-v-microsoft-corporation/)
+Reply Memorandum of Law in Support of Motion
 
-### 📄 Doc #859 — 2026-09-14
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1059/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Maile Yeats-Rowe in Support re: (1301 in 1:23-cv-08292-SHS-OTW, 857 in 1:24-cv-03285-SHS-OTW, 1577 in 1:23-cv-11195-SHS-OTW, 1951 in 1:25-md-03143-SHS-OTW, 553 in 1:24-cv-01515-SHS-OTW, 722 in 1:24-cv-04872-SHS-OTW, 639 in 1:25-cv-04315-SHS-OTW) LETTER MOTION to Seal ECF 1728, 1742, 1848, 1868, 1702, 1694 addressed to Judge Sidney H. Stein from Caitlin Sinclaire Blythe, Thomas E. Gorman, Allison S. Blanco dated September 14, 2026.. Document filed by OAI Corporation, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI LLC, OpenAI OpCo, LLC, OpenAI Startup Fund GP I LLC, OpenAI Startup Fund I LP, OpenAI Startup Fund Management LLC(a Delaware limited liability company). (Attachments: # 1 Exhibit A, # 2 Exhibit B, # 3 Exhibit C, # 4 Exhibit D, # 5 Exhibit E, # 6 Exhibit F)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Blythe, Caitlin) (Entered: 09/14/2026)
+### 📄 Doc #1060 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/859/6/daily-news-lp-v-microsoft-corporation/)
+Reply (non-motion)
 
-### 📄 Doc #857 — 2026-09-14
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1060/daily-news-lp-v-microsoft-corporation/)
 
-LETTER MOTION to Seal ECF 1728, 1742, 1848, 1868, 1702, 1694 addressed to Judge Sidney H. Stein from Caitlin Sinclaire Blythe, Thomas E. Gorman, Allison S. Blanco dated September 14, 2026. Document filed by OAI Corporation, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI LLC, OpenAI OpCo, LLC, OpenAI Startup Fund GP I LLC, OpenAI Startup Fund I LP, OpenAI Startup Fund Management LLC(a Delaware limited liability company). (Attachments: # 1 Proposed Order )Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Blythe, Caitlin) (Entered: 09/14/2026)
+### 📄 Doc #1061 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/857/1/daily-news-lp-v-microsoft-corporation/)
+Reply Memorandum of Law in Support of Motion
 
-### 📄 Doc #856 — 2026-09-14
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1061/daily-news-lp-v-microsoft-corporation/)
 
-RESPONSE to Motion re: (1688 in 1:25-md-03143-SHS-OTW, 784 in 1:24-cv-03285-SHS-OTW, 1469 in 1:23-cv-11195-SHS-OTW) MOTION to Seal and Redact Portions of News Plaintiffs' Combined Summary Judgment Brief and Rule 56.1 Statement of Material Undisputed Facts., (1468 in 1:23-cv-11195-SHS-OTW, 783 in 1:24-cv-03285-SHS-OTW, 1687 in 1:25-md-03143-SHS-OTW) MOTION to Seal and Redact Portions of News Plaintiffs' Combined Summary Judgment Brief and Rule 56.1 Statement of Material Undisputed Facts., (1267 in 1:23-cv-08292-SHS-OTW, 1835 in 1:25-md-03143-SHS-OTW) MOTION to Seal . . Document filed by Microsoft Corporation, Microsoft Corporation, Microsoft Corporation. (Attachments: # 1 Exhibit (Declaration of Lucky Vidmar))Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Briant, Jared) (Entered: 09/14/2026)
+### 📄 Doc #1063 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/856/1/daily-news-lp-v-microsoft-corporation/)
+Reply (non-motion)
 
-### 📄 Doc #858 — 2026-09-14
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1063/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Maile Yeats-Rowe in Support re: (1301 in 1:23-cv-08292-SHS-OTW, 857 in 1:24-cv-03285-SHS-OTW, 1577 in 1:23-cv-11195-SHS-OTW, 1951 in 1:25-md-03143-SHS-OTW, 553 in 1:24-cv-01515-SHS-OTW, 722 in 1:24-cv-04872-SHS-OTW, 639 in 1:25-cv-04315-SHS-OTW) LETTER MOTION to Seal ECF 1728, 1742, 1848, 1868, 1702, 1694 addressed to Judge Sidney H. Stein from Caitlin Sinclaire Blythe, Thomas E. Gorman, Allison S. Blanco dated September 14, 2026.. Document filed by OAI Corporation, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI LLC, OpenAI OpCo, LLC, OpenAI Startup Fund GP I LLC, OpenAI Startup Fund I LP, OpenAI Startup Fund Management LLC(a Delaware limited liability company). (Attachments: # 1 Exhibit A, # 2 Exhibit B, # 3 Exhibit C, # 4 Exhibit D, # 5 Exhibit E, # 6 Exhibit F)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1951 .(Blythe, Caitlin) (Entered: 09/14/2026)
+### 📄 Doc #1064 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/858/daily-news-lp-v-microsoft-corporation/)
+Reply (non-motion)
 
-### 📄 Doc #855 — 2026-09-14
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1064/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Robyn Morris in Support re: (1689 in 1:25-md-03143-SHS-OTW, 785 in 1:24-cv-03285-SHS-OTW) MOTION to Seal ., (1703 in 1:25-md-03143-SHS-OTW) LETTER MOTION to Seal re: Summary Judgment and Daubert Briefing addressed to Judge Sidney H. Stein from Caitlin Sinclaire Blythe, Robert A. Van Nest, Sarang V. Damle dated September 4, 2026.. Document filed by Chicago Tribune Company, LLC, DP Media Network, LLC, Daily News LP, Northwest Publications, LLC, ORB Publishing, LLC, Orlando Sentinel Communications Company, LLC, San Jose Mercury-News, LLC, Sun-sentinel Company, LLC. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:24-cv-03285-SHS-OTW.(Colgate, Jenny) (Entered: 09/14/2026)
+### 📄 Doc #1065 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/855/daily-news-lp-v-microsoft-corporation/)
+Reply (non-motion)
 
-### 📄 Doc #854 — 2026-09-14
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1065/daily-news-lp-v-microsoft-corporation/)
 
-RESPONSE to Motion re: (1689 in 1:25-md-03143-SHS-OTW, 1470 in 1:23-cv-11195-SHS-OTW, 785 in 1:24-cv-03285-SHS-OTW, 645 in 1:24-cv-04872-SHS-OTW) MOTION to Seal ., (675 in 1:24-cv-04872-SHS-OTW) LETTER MOTION to Seal re: Summary Judgment and Daubert Briefing addressed to Judge Sidney H. Stein from Caitlin Sinclaire Blythe, Robert A. Van Nest, Sarang V. Damle dated September 4, 2026., (1703 in 1:25-md-03143-SHS-OTW, 1478 in 1:23-cv-11195-SHS-OTW, 588 in 1:25-cv-04315-SHS-OTW) LETTER MOTION to Seal re: Summary Judgment and Daubert Briefing addressed to Judge Sidney H. Stein from Caitlin Sinclaire Blythe, Robert A. Van Nest, Sarang V. Damle dated September 4, 2026., (816 in 1:24-cv-03285-SHS-OTW) LETTER MOTION to Seal re: Summary Judgment and Daubert Briefing addressed to Judge Sidney H. Stein from Caitlin Sinclaire Blythe, Robert A. Van Nest, Sarang V. Damle dated September 4, 2026. // NEWS PLAINTIFFS' STATEMENT IN SUPPORT OF MAINTAINING UNDER SEAL PORTIONS OF DEFENDANTS SUMMARY JUDGMENT …(truncated)
+### 📄 Doc #1067 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/854/daily-news-lp-v-microsoft-corporation/)
+Declaration in Support of Motion
 
-### 📄 Doc #853 — 2026-09-11
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1067/daily-news-lp-v-microsoft-corporation/)
 
-NOTICE TO THE PARTIES: It has come to my attention that I own stock in Microsoft Corporation. My ownership of this stock has not affected or impacted any decision in this case. Although my ownership of this stock would ordinarily require recusal, Canon 3C(4) of the Code of Conduct for United States Judges states that a magistrate judge is not disqualified because of "a financial interest in a party" if the magistrate judge "divests the interest that provides the grounds for disqualification," unless the interest could be substantially affected by the outcome of the proceeding. Advisory Opinion No. 69 from the Judicial Conference's Committee on Codes of Conduct explains that a magistrate judge may divest the disqualifying interest under Canon 3C(4) at the beginning of the case, after the judge has spent substantial time on the case, or anytime in between. Based on the issues presented in this case, I have concluded that my interest in Microsoft Corporation could not be substantially aff …(truncated)
+### 📄 Doc #1068 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/853/daily-news-lp-v-microsoft-corporation/)
+Declaration in Support (non-motion)
 
-### 📄 Doc #851 — 2026-09-09
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1068/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Annette L. Hurst in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases., (777 in 1:23-cv-10211-SHS-OTW) MOTION for Summary Judgment in Books Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. (Attachments: # 1 Exhibit 9.A)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1685 .(Hurst, Annette) (Entered: 09/09/2026)
+### 📄 Doc #1055 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/851/daily-news-lp-v-microsoft-corporation/)
+Memorandum of Law in Support of Motion
 
-### 📄 Doc #847 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1055/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Robert Taylor (redacted) in Support re: (1700 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by CNET MEDIA, INC., Everyday Health Media LLC, IGN Entertainment Inc., Mashable, Inc., Ziff Davis Inc., Ziff Davis, LLC, Mashable, Inc.. (Attachments: # 1 Exhibit A - Filed Under Seal, # 2 Exhibit B - Filed Under Seal, # 3 Exhibit C - Filed Under Seal, # 4 Exhibit D - Filed Under Seal, # 5 Exhibit E, # 6 Exhibit F, # 7 Exhibit G, # 8 Exhibit H, # 9 Exhibit I, # 10 Exhibit J, # 11 Exhibit K, # 12 Exhibit L, # 13 Exhibit M, # 14 Exhibit N, # 15 Exhibit O, # 16 Exhibit P, # 17 Exhibit Q, # 18 Exhibit R, # 19 Exhibit S)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Koonce, Lacy) (Entered: 09/04/2026)
+### 📄 Doc #1056 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/847/19/daily-news-lp-v-microsoft-corporation/)
+Reply Memorandum of Law in Support of Motion
 
-### 📄 Doc #828 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1056/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Defendants' Expert Nick Feamster (Redacted) in Support re: (1712 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (646 in 1:24-cv-04872-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (587 in 1:25-cv-04315-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (1471 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (511 in 1:24-cv-01515-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (786 in 1:24-cv-03285-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims.. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI OpCo, L.L.C., OpenAI, Inc., OpenAI, LLC. (Attachments: # 1 Exhibit 1 - Browse Conversation Log Examples, # 2 Exhibit 2 - Feamster Opening Appendix F, # 3 Exhibit 3 - Feamster Opening Appendix D)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Blanco, Allison) (Entered: 09/04/2026)
+### 📄 Doc #1053 — 2026-11-20
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/828/3/daily-news-lp-v-microsoft-corporation/)
+Declaration in Support of Motion
 
-### 📄 Doc #844 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1053/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Annette L. Hurst (Part 6) in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases., (777 in 1:23-cv-10211-SHS-OTW) MOTION for Summary Judgment in Books Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. (Attachments: # 1 Exhibit 252, # 2 Exhibit 253, # 3 Exhibit 254, # 4 Exhibit 255, # 5 Exhibit 256, # 6 Exhibit 257, # 7 Exhibit 258, # 8 Exhibit 259, # 9 Exhibit 260, # 10 Exhibit 261, # 11 Exhibit 262, # 12 Exhibit 263, # 13 Exhibit 264, # 14 Exhibit 265, # 15 Exhibit 266, # 16 Exhibit 267, # 17 Exhibit 268, # 18 Exhibit 269, # 19 Exhibit 270, # 20 Exhibit 271, # 21 Exhibit 272, # 22 Exhibit 273, # 23 Exhibit 274, # 24 Exhibit 275, # 25 Exhibit 276, # 26 Exhibit 277, # 27 Exhibit 278, # 28 Exhibit 279, # 29 Exhibit 280, # 30 Exhibit 281, # 31 Exhibit 283, # 32 Exhibit 289, # 33 Exhibit 291, # 34 Exhibit 292, # 35 Exhibit 293, # 36 Exhibit 294, # 37 Exhibit 295)Filed In Associated Cases: 1:25 …(truncated)
+### 📄 Doc #1051 — 2026-11-19
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/844/37/daily-news-lp-v-microsoft-corporation/)
+Seal
 
-### 📄 Doc #840 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1051/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Annette L. Hurst (Part 5) in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases., (777 in 1:23-cv-10211-SHS-OTW) MOTION for Summary Judgment in Books Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. (Attachments: # 1 Exhibit 180, # 2 Exhibit 182, # 3 Exhibit 183, # 4 Exhibit 184, # 5 Exhibit 185, # 6 Exhibit 186, # 7 Exhibit 193, # 8 Exhibit 196, # 9 Exhibit 198, # 10 Exhibit 199, # 11 Exhibit 200, # 12 Exhibit 202, # 13 Exhibit 203, # 14 Exhibit 206, # 15 Exhibit 207, # 16 Exhibit 208, # 17 Exhibit 209, # 18 Exhibit 210, # 19 Exhibit 211, # 20 Exhibit 212, # 21 Exhibit 213, # 22 Exhibit 214, # 23 Exhibit 215, # 24 Exhibit 220, # 25 Exhibit 221, # 26 Exhibit 226, # 27 Exhibit 227, # 28 Exhibit 228, # 29 Exhibit 229, # 30 Exhibit 230, # 31 Exhibit 231, # 32 Exhibit 232, # 33 Exhibit 233, # 34 Exhibit 234, # 35 Exhibit 235, # 36 Exhibit 236, # 37 Exhibit 238, # 38 Exhibit 239, # 39 Exhibit …(truncated)
+### 📄 Doc #1050 — 2026-11-19
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/840/50/daily-news-lp-v-microsoft-corporation/)
+Memorandum of Law in Opposition (non-motion)
 
-### 📄 Doc #836 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1050/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Annette L. Hurst (Part 4) in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases., (777 in 1:23-cv-10211-SHS-OTW) MOTION for Summary Judgment in Books Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. (Attachments: # 1 Exhibit 123, # 2 Exhibit 124, # 3 Exhibit 125, # 4 Exhibit 126, # 5 Exhibit 127, # 6 Exhibit 128, # 7 Exhibit 129, # 8 Exhibit 130, # 9 Exhibit 131, # 10 Exhibit 132, # 11 Exhibit 133, # 12 Exhibit 134, # 13 Exhibit 135, # 14 Exhibit 136, # 15 Exhibit 137, # 16 Exhibit 138, # 17 Exhibit 139, # 18 Exhibit 140, # 19 Exhibit 141, # 20 Exhibit 142, # 21 Exhibit 143, # 22 Exhibit 144, # 23 Exhibit 145, # 24 Exhibit 146, # 25 Exhibit 147, # 26 Exhibit 148, # 27 Exhibit 149, # 28 Exhibit 150, # 29 Exhibit 151, # 30 Exhibit 152, # 31 Exhibit 153, # 32 Exhibit 154, # 33 Exhibit 155, # 34 Exhibit 156, # 35 Exhibit 157, # 36 Exhibit 158, # 37 Exhibit 159, # 38 Exhibit 160, # 39 Exhibit …(truncated)
+### 📄 Doc #1049 — 2026-11-18
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/836/50/daily-news-lp-v-microsoft-corporation/)
+Certificate of Service Other
 
-### 📄 Doc #834 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1049/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Annette L. Hurst (Part 3) in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases., (777 in 1:23-cv-10211-SHS-OTW) MOTION for Summary Judgment in Books Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. (Attachments: # 1 Exhibit 80, # 2 Exhibit 81, # 3 Exhibit 81.A, # 4 Exhibit 82, # 5 Exhibit 84, # 6 Exhibit 84.A, # 7 Exhibit 84.B, # 8 Exhibit 85, # 9 Exhibit 85.A, # 10 Exhibit 86, # 11 Exhibit 87, # 12 Exhibit 88, # 13 Exhibit 89, # 14 Exhibit 90, # 15 Exhibit 91, # 16 Exhibit 92, # 17 Exhibit 93, # 18 Exhibit 93.A, # 19 Exhibit 94, # 20 Exhibit 95, # 21 Exhibit 96, # 22 Exhibit 97, # 23 Exhibit 98, # 24 Exhibit 99, # 25 Exhibit 100, # 26 Exhibit 101, # 27 Exhibit 102, # 28 Exhibit 103, # 29 Exhibit 104, # 30 Exhibit 105, # 31 Exhibit 106, # 32 Exhibit 107, # 33 Exhibit 108, # 34 Exhibit 108.A, # 35 Exhibit 109, # 36 Exhibit 110, # 37 Exhibit 111, # 38 Exhibit 111.A, # 39 Exhibit 112, # 40 …(truncated)
+### 📄 Doc #1048 — 2026-11-17
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/834/50/daily-news-lp-v-microsoft-corporation/)
+Exhibit  // Defendants' Response to News Plaintiffs' Rule 56.1 Stateme
 
-### 📄 Doc #833 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1048/2/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Annette L. Hurst (Part 2) in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases., (777 in 1:23-cv-10211-SHS-OTW) MOTION for Summary Judgment in Books Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. (Attachments: # 1 Exhibit 42, # 2 Exhibit 43, # 3 Exhibit 44, # 4 Exhibit 45, # 5 Exhibit 46, # 6 Exhibit 47, # 7 Exhibit 48, # 8 Exhibit 51, # 9 Exhibit 52, # 10 Exhibit 53, # 11 Exhibit 54, # 12 Exhibit 55, # 13 Exhibit 56, # 14 Exhibit 57, # 15 Exhibit 57.A, # 16 Exhibit 57.B, # 17 Exhibit 58, # 18 Exhibit 59, # 19 Exhibit 60, # 20 Exhibit 61, # 21 Exhibit 62, # 22 Exhibit 63, # 23 Exhibit 63.A, # 24 Exhibit 63.B, # 25 Exhibit 64, # 26 Exhibit 64.A, # 27 Exhibit 64.B, # 28 Exhibit 65, # 29 Exhibit 66, # 30 Exhibit 67, # 31 Exhibit 68, # 32 Exhibit 69, # 33 Exhibit 70, # 34 Exhibit 71, # 35 Exhibit 71.A, # 36 Exhibit 72, # 37 Exhibit 73, # 38 Exhibit 74, # 39 Exhibit 75, # 40 Exhibit 76, #  …(truncated)
+### 📄 Doc #1047 — 2026-11-17
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/833/50/daily-news-lp-v-microsoft-corporation/)
+Letter
 
-### 📄 Doc #832 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1047/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Annette L. Hurst in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases., (777 in 1:23-cv-10211-SHS-OTW) MOTION for Summary Judgment in Books Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. (Attachments: # 1 Exhibit 1, # 2 Exhibit 1.A, # 3 Exhibit 2, # 4 Exhibit 3, # 5 Exhibit 4, # 6 Exhibit 5, # 7 Exhibit 6, # 8 Exhibit 7, # 9 Exhibit 8, # 10 Exhibit 9, # 11 Exhibit 9.A, # 12 Exhibit 10, # 13 Exhibit 11, # 14 Exhibit 12, # 15 Exhibit 12.A, # 16 Exhibit 13, # 17 Exhibit 14, # 18 Exhibit 15, # 19 Exhibit 16, # 20 Exhibit 17, # 21 Exhibit 17.A, # 22 Exhibit 18, # 23 Exhibit 19, # 24 Exhibit 20, # 25 Exhibit 21, # 26 Exhibit 21.A, # 27 Exhibit 22, # 28 Exhibit 23, # 29 Exhibit 24, # 30 Exhibit 25, # 31 Exhibit 25.A, # 32 Exhibit 25.B, # 33 Exhibit 25.C, # 34 Exhibit 26, # 35 Exhibit 27, # 36 Exhibit 28, # 37 Exhibit 29, # 38 Exhibit 30, # 39 Exhibit 31, # 40 Exhibit 32, # 41 Exhibit 33, # 4 …(truncated)
+### 📄 Doc #1046 — 2026-11-13
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/832/50/daily-news-lp-v-microsoft-corporation/)
+Order on Motion to Appear Pro Hac Vice
 
-### 📄 Doc #842 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1046/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Timothy Wu in Support re: (1700 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by CNET MEDIA, INC., Everyday Health Media LLC, IGN Entertainment Inc., Mashable, Inc., Ziff Davis Inc., Ziff Davis, LLC, Mashable, Inc.. (Attachments: # 1 Exhibit A - Rebuttal Report (filed under seal))Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Koonce, Lacy) (Entered: 09/04/2026)
+### 📄 Doc #1042 — 2026-11-12
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/842/1/daily-news-lp-v-microsoft-corporation/)
+Order on Motion to Appear Pro Hac Vice
 
-### 📄 Doc #849 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1042/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Lacy H. Koonce, III in Support re: (1700 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by CNET MEDIA, INC., Everyday Health Media LLC, IGN Entertainment Inc., Mashable, Inc., Ziff Davis Inc., Ziff Davis, LLC, Mashable, Inc.. (Attachments: # 1 Exhibit A - Hard Drive Slipsheet, # 2 Exhibit AA, # 3 Exhibit BB, # 4 Exhibit CC, # 5 Exhibit DD, # 6 Exhibit EE, # 7 Exhibit FF, # 8 Exhibit GG, # 9 Exhibit HH, # 10 Exhibit II, # 11 Exhibit JJ, # 12 Exhibit KK, # 13 Exhibit LL, # 14 Exhibit MM, # 15 Exhibit NN, # 16 Exhibit OO, # 17 Exhibit PP, # 18 Exhibit QQ, # 19 Exhibit RR, # 20 Exhibit SS, # 21 Exhibit TT, # 22 Exhibit B ZD Training Match Spreadsheets, # 23 Exhibit C - ZD CMI Spreadsheets)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Koonce, Lacy) (Entered: 09/04/2026)
+### 📄 Doc #1043 — 2026-11-12
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/849/23/daily-news-lp-v-microsoft-corporation/)
+Order on Motion to Appear Pro Hac Vice
 
-### 📄 Doc #848 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1043/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of George Wukoson in Support re: (1688 in 1:25-md-03143-SHS-OTW, 586 in 1:25-cv-04315-SHS-OTW, 784 in 1:24-cv-03285-SHS-OTW, 1469 in 1:23-cv-11195-SHS-OTW) MOTION to Seal and Redact Portions of News Plaintiffs' Combined Summary Judgment Brief and Rule 56.1 Statement of Material Undisputed Facts.. Document filed by CNET MEDIA, INC., Everyday Health Media LLC, IGN Entertainment Inc., Mashable, Inc., Ziff Davis Inc., Ziff Davis, LLC, Mashable, Inc.. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Koonce, Lacy) (Entered: 09/04/2026)
+### 📄 Doc #1044 — 2026-11-12
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/848/daily-news-lp-v-microsoft-corporation/)
+Order on Motion to File Amicus Brief
 
-### 📄 Doc #837 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1044/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Karen Oh in Support re: (1700 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by CNET MEDIA, INC., Everyday Health Media LLC, IGN Entertainment Inc., Mashable, Inc., Ziff Davis Inc., Ziff Davis, LLC, Mashable, Inc.. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1685 .(Koonce, Lacy) (Entered: 09/04/2026)
+### 📄 Doc #1045 — 2026-11-12
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/837/daily-news-lp-v-microsoft-corporation/)
+Order AND ~Util - Set Deadlines
 
-### 📄 Doc #838 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1045/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Karen Oh (Redacted) in Support re: (1700 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by CNET MEDIA, INC., Everyday Health Media LLC, IGN Entertainment Inc., Mashable, Inc., Ziff Davis Inc., Ziff Davis, LLC, Mashable, Inc.. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Koonce, Lacy) (Entered: 09/04/2026)
+### 📄 Doc #1038 — 2026-11-10
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/838/daily-news-lp-v-microsoft-corporation/)
+Order on Motion to Appear Pro Hac Vice AND Order on Motion to File Amicus Brief
 
-### 📄 Doc #839 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1038/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Ziff Davis's Expert Timothy Wu in Support re: (1700 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by CNET MEDIA, INC., Everyday Health Media LLC, IGN Entertainment Inc., Mashable, Inc., Ziff Davis Inc., Ziff Davis, LLC, Mashable, Inc.. (Attachments: # 1 Exhibit A - Rebuttal Report)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1685 .(Koonce, Lacy) (Entered: 09/04/2026)
+### 📄 Doc #1039 — 2026-11-10
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/839/daily-news-lp-v-microsoft-corporation/)
+Order on Motion to Appear Pro Hac Vice
 
-### 📄 Doc #841 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1039/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Taylor Owen in Support re: (1728 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by Chicago Tribune Company, LLC, DP Media Network, LLC, Daily News LP, Northwest Publications, LLC, ORB Publishing, LLC, Orlando Sentinel Communications Company, LLC, San Jose Mercury-News, LLC, Sun-sentinel Company, LLC. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:24-cv-03285-SHS-OTWMotion or Order to File Under Seal: 1687 .(Lieberman, Steven) (Entered: 09/04/2026)
+### 📄 Doc #1040 — 2026-11-10
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/841/daily-news-lp-v-microsoft-corporation/)
+Order on Motion to Appear Pro Hac Vice
 
-### 📄 Doc #843 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1040/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Annette L. Hurst in Support re: (777 in 1:23-cv-10211-SHS-OTW) MOTION for Summary Judgment in Books Plaintiffs' Consolidated Cases., (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. (Attachments: # 1 Exhibit 1, # 2 Exhibit 1.A, # 3 Exhibit 3, # 4 Exhibit 4, # 5 Exhibit 5, # 6 Exhibit 6, # 7 Exhibit 7, # 8 Exhibit 8, # 9 Exhibit 9, # 10 Exhibit 10, # 11 Exhibit 11, # 12 Exhibit 12, # 13 Exhibit 13, # 14 Exhibit 15, # 15 Exhibit 16, # 16 Exhibit 17, # 17 Exhibit 17.A, # 18 Exhibit 18, # 19 Exhibit 19, # 20 Exhibit 20, # 21 Exhibit 21, # 22 Exhibit 22, # 23 Exhibit 23, # 24 Exhibit 24, # 25 Exhibit 25, # 26 Exhibit 25.A, # 27 Exhibit 25.B, # 28 Exhibit 25.C, # 29 Exhibit 26, # 30 Exhibit 27, # 31 Exhibit 28, # 32 Exhibit 29, # 33 Exhibit 31, # 34 Exhibit 32, # 35 Exhibit 33, # 36 Exhibit 34.A, # 37 Exhibit 35, # 38 Exhibit 37, # 39 Exhibit 37.A, # 40 Exhibit 38, # 41 Exh …(truncated)
+### 📄 Doc #1041 — 2026-11-10
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/843/daily-news-lp-v-microsoft-corporation/)
+Order on Motion to Appear Pro Hac Vice
 
-### 📄 Doc #845 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1041/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Robert Taylor in Support re: (1700 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by CNET MEDIA, INC., Everyday Health Media LLC, IGN Entertainment Inc., Mashable, Inc., Ziff Davis Inc., Ziff Davis, LLC, Mashable, Inc.. (Attachments: # 1 Exhibit A - Filed Under Seal, # 2 Exhibit B - Filed Under Seal, # 3 Exhibit C - Filed Under Seal, # 4 Exhibit D- Filed Under Seal, # 5 Exhibit E, # 6 Exhibit F, # 7 Exhibit G, # 8 Exhibit H, # 9 Exhibit I, # 10 Exhibit J, # 11 Exhibit K, # 12 Exhibit L, # 13 Exhibit M, # 14 Exhibit N, # 15 Exhibit O, # 16 Exhibit P, # 17 Exhibit Q, # 18 Exhibit R, # 19 Exhibit S)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1685 .(Koonce, Lacy) (Entered: 09/04/2026)
+### 📄 Doc #1037 — 2026-11-10
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/845/daily-news-lp-v-microsoft-corporation/)
+Order on Motion to Appear Pro Hac Vice
 
-### 📄 Doc #846 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1037/daily-news-lp-v-microsoft-corporation/)
 
-RULE 56.1 STATEMENT. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Hurst, Annette) (Entered: 09/04/2026)
+### 📄 Doc #1036 — 2026-11-06
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/846/daily-news-lp-v-microsoft-corporation/)
+Order on Motion to File Amicus Brief
 
-### 📄 Doc #820 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1036/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Defendants' Expert Avi Goldfarb in Support re: (1712 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (646 in 1:24-cv-04872-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (1715 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on Consolidated Class Plaintiffs' Claims., (587 in 1:25-cv-04315-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (1471 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (1209 in 1:23-cv-08292-SHS-OTW) MOTION for Summary Judgment on Consolidated Class Plaintiffs' Claims., (511 in 1:24-cv-01515-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (786 in 1:24-cv-03285-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims.. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI OpCo, L.L.C., OpenAI, Inc., OpenAI, LLC. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..( …(truncated)
+### 📄 Doc #1035 — 2026-11-06
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/820/daily-news-lp-v-microsoft-corporation/)
+Order on Motion for Extension of Time AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to F …(truncated)
 
-### 📄 Doc #821 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1035/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Christine Mattheis in Support re: (1700 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by CNET MEDIA, INC., Everyday Health Media LLC, IGN Entertainment Inc., Mashable, Inc., Ziff Davis Inc., Ziff Davis, LLC, Mashable, Inc.. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Koonce, Lacy) (Entered: 09/04/2026)
+### 📄 Doc #1034 — 2026-11-05
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/821/daily-news-lp-v-microsoft-corporation/)
+Notice of Appearance
 
-### 📄 Doc #822 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1034/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Defendants' Expert Nick Feamster in Support re: (1712 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (646 in 1:24-cv-04872-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (587 in 1:25-cv-04315-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (1471 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (511 in 1:24-cv-01515-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (786 in 1:24-cv-03285-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims.. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI OpCo, L.L.C., OpenAI, Inc., OpenAI, LLC. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1685 .(Blanco, Allison) (Entered: 09/04/2026)
+### 📄 Doc #1033 — 2026-11-03
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/822/daily-news-lp-v-microsoft-corporation/)
+Add Party(ies)
 
-### 📄 Doc #823 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1033/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Lindsey Turrentine in Support re: (1700 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by CNET MEDIA, INC., Everyday Health Media LLC, IGN Entertainment Inc., Mashable, Inc., Ziff Davis Inc., Ziff Davis, LLC, Mashable, Inc.. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Koonce, Lacy) (Entered: 09/04/2026)
+### 📄 Doc #1031 — 2026-11-02
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/823/daily-news-lp-v-microsoft-corporation/)
+Exhibit B
 
-### 📄 Doc #824 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1031/2/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Peer Schneider in Support re: (1700 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by CNET MEDIA, INC., Everyday Health Media LLC, IGN Entertainment Inc., Mashable, Inc., Ziff Davis Inc., Ziff Davis, LLC, Mashable, Inc.. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Koonce, Lacy) (Entered: 09/04/2026)
+### 📄 Doc #1029 — 2026-11-02
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/824/daily-news-lp-v-microsoft-corporation/)
+Order on Motion to Appear Pro Hac Vice
 
-### 📄 Doc #825 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1029/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Rachel Warren in Support re: (1700 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by CNET MEDIA, INC., Everyday Health Media LLC, IGN Entertainment Inc., Mashable, Inc., Ziff Davis Inc., Ziff Davis, LLC, Mashable, Inc.. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Koonce, Lacy) (Entered: 09/04/2026)
+### 📄 Doc #1030 — 2026-11-02
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/825/daily-news-lp-v-microsoft-corporation/)
+File Amicus Brief
 
-### 📄 Doc #826 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1030/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of Defendants' Expert Avi Goldfarb in Support re: (1712 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (646 in 1:24-cv-04872-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (587 in 1:25-cv-04315-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (1471 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (511 in 1:24-cv-01515-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (786 in 1:24-cv-03285-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims.. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI OpCo, L.L.C., OpenAI, Inc., OpenAI, LLC. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1685 .(Gass, Andrew) (Entered: 09/04/2026)
+### 📄 Doc #1032 — 2026-11-02
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/826/daily-news-lp-v-microsoft-corporation/)
+Remark
 
-### 📄 Doc #827 — 2026-09-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1032/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of Robert Parisi in Support re: (1700 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by CNET MEDIA, INC., Everyday Health Media LLC, IGN Entertainment Inc., Mashable, Inc., Ziff Davis Inc., Ziff Davis, LLC, Mashable, Inc.. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Koonce, Lacy) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/827/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #829 — 2026-09-04
-
-DECLARATION of Taylor Owen in Support re: (1728 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by Chicago Tribune Company, LLC, DP Media Network, LLC, Daily News LP, Northwest Publications, LLC, ORB Publishing, LLC, Orlando Sentinel Communications Company, LLC, San Jose Mercury-News, LLC, Sun-sentinel Company, LLC. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:24-cv-03285-SHS-OTW.(Lieberman, Steven) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/829/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #830 — 2026-09-04
-
-DECLARATION of Robyn Morris in Support re: (1728 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by Chicago Tribune Company, LLC, DP Media Network, LLC, Daily News LP, Northwest Publications, LLC, ORB Publishing, LLC, Orlando Sentinel Communications Company, LLC, San Jose Mercury-News, LLC, Sun-sentinel Company, LLC. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:24-cv-03285-SHS-OTW.(Lieberman, Steven) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/830/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #831 — 2026-09-04
-
-DECLARATION of Robyn Morris in Support re: (783 in 1:24-cv-03285-SHS-OTW, 1687 in 1:25-md-03143-SHS-OTW) MOTION to Seal and Redact Portions of News Plaintiffs' Combined Summary Judgment Brief and Rule 56.1 Statement of Material Undisputed Facts.. Document filed by Chicago Tribune Company, LLC, DP Media Network, LLC, Daily News LP, Northwest Publications, LLC, ORB Publishing, LLC, Orlando Sentinel Communications Company, LLC, San Jose Mercury-News, LLC, Sun-sentinel Company, LLC. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:24-cv-03285-SHS-OTW.(Lieberman, Steven) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/831/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #813 — 2026-09-04
-
-LETTER MOTION for Oral Argument on OpenAI's Motion for Summary Judgment (News) addressed to Judge Sidney H. Stein from Robert A. Van Nest, Sarang V. Damle, and Joseph C. Gratz dated September 4, 2026. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI OpCo LLC, OpenAI, Inc., OpenAI, LLC.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Gass, Andrew) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/813/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #814 — 2026-09-04
-
-LETTER MOTION for Oral Argument on Microsoft's Motion for Summary Judgment in the Books Plaintiffs' Consolidated Cases, Microsoft's Motion for Summary Judgment in the News Plaintiffs' Consolidated Cases, and Microsoft's Motion for Judgment on the Pleadings on Books Plaintiffs' Contributory Infringement Claims addressed to Judge Sidney H. Stein from Annette L. Hurst dated September 4, 2026. Document filed by Microsoft Corporation.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/814/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #816 — 2026-09-04
-
-LETTER MOTION to Seal re: Summary Judgment and Daubert Briefing addressed to Judge Sidney H. Stein from Caitlin Sinclaire Blythe, Robert A. Van Nest, Sarang V. Damle dated September 4, 2026. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI Holdings, LLC, OpenAI LP, OpenAI OpCo, L.L.C., OpenAI, Inc., OpenAI, LLC. (Attachments: # 1 Proposed Order Granting OpenAI's Letter Motion to Seal).(Damle, Sarang) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/816/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #817 — 2026-09-04
-
-DECLARATION of Defendants' Expert Chris Callison-Burch in Support re: (1712 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (646 in 1:24-cv-04872-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (1715 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on Consolidated Class Plaintiffs' Claims., (587 in 1:25-cv-04315-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (1471 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (1209 in 1:23-cv-08292-SHS-OTW) MOTION for Summary Judgment on Consolidated Class Plaintiffs' Claims., (511 in 1:24-cv-01515-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (786 in 1:24-cv-03285-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims.. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI OpCo, L.L.C., OpenAI, Inc., OpenAI, LLC. Filed In Associated Cases: 1:25-md-03143-SHS-OTW  …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/817/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #818 — 2026-09-04
-
-***SEALED***DECLARATION of Defendants' Expert Chris Callison-Burch in Support re: (1712 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (646 in 1:24-cv-04872-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (1715 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on Consolidated Class Plaintiffs' Claims., (587 in 1:25-cv-04315-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (1471 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (1209 in 1:23-cv-08292-SHS-OTW) MOTION for Summary Judgment on Consolidated Class Plaintiffs' Claims., (511 in 1:24-cv-01515-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (786 in 1:24-cv-03285-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims.. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI OpCo, L.L.C., OpenAI, Inc., OpenAI, LLC. Filed In Associated Cases: 1:25-md-03 …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/818/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #819 — 2026-09-04
-
-***SEALED*** MEMORANDUM OF LAW in Support re: (1712 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (646 in 1:24-cv-04872-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (511 in 1:24-cv-01515-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (786 in 1:24-cv-03285-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims. . Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI OpCo LLC, OpenAI, Inc., OpenAI, LLC. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:24-cv-01515-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTWMotion or Order to File Under Seal: 1703 .(Damle, Sarang) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/819/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #802 — 2026-09-04
-
-DECLARATION of On Amir, Ph.D. in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases., (777 in 1:23-cv-10211-SHS-OTW) MOTION for Summary Judgment in Books Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/802/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #803 — 2026-09-04
-
-DECLARATION of Christopher A. Bail in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases., (777 in 1:23-cv-10211-SHS-OTW) MOTION for Summary Judgment in Books Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/803/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #804 — 2026-09-04
-
-***SEALED***DECLARATION of Christopher A. Bail in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases., (777 in 1:23-cv-10211-SHS-OTW) MOTION for Summary Judgment in Books Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1685 .(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/804/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #805 — 2026-09-04
-
-DECLARATION of Barbara Frederiksen-Cross in Support re: (1715 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on Consolidated Class Plaintiffs' Claims.. Document filed by OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI Foundation, OpenAI GP LLC, OpenAI GP, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Global, L.L.C., OpenAI Global, LLC, OpenAI Group PBC, OpenAI Group PBC, OpenAI Holdings LLC, OpenAI Holdings, LLC, OpenAI Inc., OpenAI LLC, OpenAI LP, OpenAI OpCo LLC(a Delaware limited liability corporation), OpenAI OpCo LLC, OpenAI OpCo, L.L.C., OpenAI OpCo, LLC, OpenAI Startup Fund GP I LLC, OpenAI Startup Fund GP I LLC(a Delaware limited liability company), OpenAI Startup Fund I LP, OpenAI Startup Fund I LP(a Delaware limited partnership), OpenAI Startup Fund Management LLC(a Delaware limited liability company), OpenAI Startup Fund Management LLC, OpenAI, Inc., OpenAI, Inc., OpenAI, LLC. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Van Nest, Rober …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/805/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #806 — 2026-09-04
-
-DECLARATION of John D. Lafferty in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases., (777 in 1:23-cv-10211-SHS-OTW) MOTION for Summary Judgment in Books Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/806/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #807 — 2026-09-04
-
-***SEALED***DECLARATION of John D. Lafferty in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases., (777 in 1:23-cv-10211-SHS-OTW) MOTION for Summary Judgment in Books Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1685 .(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/807/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #808 — 2026-09-04
-
-***SEALED***DECLARATION of Barbara Frederiksen-Cross in Support re: (1715 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on Consolidated Class Plaintiffs' Claims.. Document filed by OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI Foundation, OpenAI Foundation (f/k/a OpenAI Inc.), OpenAI GP LLC, OpenAI GP, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Global, L.L.C., OpenAI Global, LLC, OpenAI Group PBC, OpenAI Group PBC, OpenAI Holdings LLC, OpenAI Holdings, LLC, OpenAI Inc., OpenAI LLC, OpenAI LP, OpenAI OpCo LLC(a Delaware limited liability corporation), OpenAI OpCo LLC, OpenAI OpCo, L.L.C., OpenAI OpCo, LLC, OpenAI Startup Fund GP I LLC, OpenAI Startup Fund GP I LLC(a Delaware limited liability company), OpenAI Startup Fund I LP, OpenAI Startup Fund I LP(a Delaware limited partnership), OpenAI Startup Fund Management LLC(a Delaware limited liability company), OpenAI Startup Fund Management LLC, OpenAI, Inc., OpenAI, Inc., OpenAI, LLC. Filed In Associated C …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/808/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #809 — 2026-09-04
-
-MEMORANDUM OF LAW in Support re: 786 MOTION for Summary Judgment on News Plaintiffs' Claims. (Redacted). Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI OpCo, L.L.C., OpenAI, Inc., OpenAI, LLC..(Damle, Sarang) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/809/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #810 — 2026-09-04
-
-DECLARATION of Defendants' Expert Taylor Berg-Kirkpatrick in Support of Motion for Summary Judgment in Support re: 786 MOTION for Summary Judgment on News Plaintiffs' Claims.. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI OpCo, L.L.C., OpenAI, Inc., OpenAI, LLC..(Blanco, Allison) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/810/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #811 — 2026-09-04
-
-DECLARATION of Catherine Tucker in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/811/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #812 — 2026-09-04
-
-***SEALED***DECLARATION of Catherine Tucker in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTWMotion or Order to File Under Seal: 1685 .(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/812/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #797 — 2026-09-04
-
-REDACTION to (1700 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment . by Daily News LP, The New York Times Company, Ziff Davis Inc.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Crosby, Ian) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/797/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #798 — 2026-09-04
-
-DECLARATION of Sarah Bird in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/798/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #799 — 2026-09-04
-
-DECLARATION of Fabrice Canel in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/799/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #800 — 2026-09-04
-
-***SEALED***DECLARATION of Elbio Abib in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTWMotion or Order to File Under Seal: 1685 .(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/800/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #801 — 2026-09-04
-
-DECLARATION of Katherine Cook in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/801/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #796 — 2026-09-04
-
-DECLARATION of Elbio Abib in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/796/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #795 — 2026-09-04
-
-***SEALED***DECLARATION of Jordan Usdan in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases., (777 in 1:23-cv-10211-SHS-OTW) MOTION for Summary Judgment in Books Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1685 .(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/795/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #794 — 2026-09-04
-
-DECLARATION of Jordan Usdan in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases., (777 in 1:23-cv-10211-SHS-OTW) MOTION for Summary Judgment in Books Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/794/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #793 — 2026-09-04
-
-***SEALED***DECLARATION of Padma Priya Gaggara in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases., (777 in 1:23-cv-10211-SHS-OTW) MOTION for Summary Judgment in Books Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1685 .(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/793/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #792 — 2026-09-04
-
-DECLARATION of Padma Priya Gaggara in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases., (777 in 1:23-cv-10211-SHS-OTW) MOTION for Summary Judgment in Books Plaintiffs' Consolidated Cases.. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/792/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #791 — 2026-09-04
-
-***SEALED***RULE 56.1 STATEMENT. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTWMotion or Order to File Under Seal: 1689 .(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/791/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #790 — 2026-09-04
-
-FILING ERROR - DEFICIENT DOCKET ENTRY - (SEE DOCUMENT#1827) RULE 56.1 STATEMENT. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Hurst, Annette) Modified on 9/8/2026 (lb). (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/790/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #789 — 2026-09-04
-
-***SEALED*** MEMORANDUM OF LAW in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases. . Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTWMotion or Order to File Under Seal: 1689 .(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/789/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #788 — 2026-09-04
-
-MEMORANDUM OF LAW in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases. . Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/788/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #783 — 2026-09-04
-
-MOTION to Seal and Redact Portions of News Plaintiffs' Combined Summary Judgment Brief and Rule 56.1 Statement of Material Undisputed Facts. Document filed by The New York Times Company, Daily News LP, Ziff Davis, LLC. (Attachments: # 1 Exhibit News Plaintiffs' Memorandum of Law in Support of Motion for Leave to File Under Seal)Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:25-cv-04315-SHS-OTW.(Crosby, Ian) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/783/1/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #784 — 2026-09-04
-
-MOTION to Seal and Redact Portions of News Plaintiffs' Combined Summary Judgment Brief and Rule 56.1 Statement of Material Undisputed Facts. Document filed by The New York Times Company, Daily News LP, Ziff Davis, LLC. (Attachments: # 1 Exhibit News Plaintiffs' Memorandum of Law in Support of Motion for Leave to File Under Seal)Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:25-cv-04315-SHS-OTW.(Crosby, Ian) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/784/1/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #785 — 2026-09-04
-
-MOTION to Seal . Document filed by Microsoft Corporation. (Attachments: # 1 Exhibit A - Declaration of Lucky Vidmar in Support)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/785/1/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #786 — 2026-09-04
-
-MOTION for Summary Judgment on News Plaintiffs' Claims. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI OpCo, L.L.C., OpenAI, Inc., OpenAI, LLC..(Damle, Sarang) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/786/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #787 — 2026-09-04
-
-MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases. Document filed by Microsoft Corporation..(Hurst, Annette) (Entered: 09/04/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/787/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #782 — 2026-09-03
-
-STIPULATED OMNIBUS SEALING ORDER FOR SUMMARY JUDGMENT AND DAUBERT BRIEFING: IT IS HEREBY ORDERED that sealing issues relating to summary judgment and Daubert briefing will be handled as follows: 1. The Parties may provisionally seal portions of briefing and exhibits (including expert reports and declarations) relating to Daubert briefing that contain or refer to material produced in this case that is designated Protected Discovery Material. 2. The Parties may provisionally seal exhibits ( or portions thereof) relating to summary judgment briefing (including expert reports and declarations) that contain or refer to material produced in this case that is designated Protected Discovery Material. 3. For the material addressed in paragraphs 1 and 2 above (the "Provisionally Sealed Material"), the Parties are relieved from the requirement set forth in paragraph 5(8) of Judge Stein's Individual Practices to file a motion to seal contemporaneously with the sealed filings, and the Parties and t …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/782/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #781 — 2026-09-03
-
-ANSWER to 777 Amended Complaint,,. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global, L.L.C., OpenAI Holdings, LLC, OpenAI LP, OpenAI OpCo, L.L.C., OpenAI, Inc., OpenAI, LLC..(Gratz, Joseph) (Entered: 09/03/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/781/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #780 — 2026-09-01
-
-LETTER addressed to Judge Sidney H. Stein from United States of America dated September 1, 2026 re: STATEMENT OF INTEREST OF UNITED STATES OF AMERICA. Document filed by United States of America.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Weisbuch, Michael) (Entered: 09/01/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/780/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #779 — 2026-08-31
-
-PROPOSED STIPULATION AND ORDER. Document filed by Microsoft Corporation, Microsoft Corporation, Microsoft Corporation..(Silverstein, Brianna) (Entered: 08/31/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/779/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #778 — 2026-08-31
-
-ANSWER to 777 Amended Complaint,, with JURY DEMAND. Document filed by Microsoft Corporation..(Hurst, Annette) (Entered: 08/31/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/778/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #777 — 2026-08-21
-
-FIRST AMENDED COMPLAINT amending 1 Complaint,, against Microsoft Corporation, OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global, L.L.C., OpenAI Holdings, LLC, OpenAI LP, OpenAI OpCo, L.L.C., OpenAI, Inc., OpenAI, LLC with JURY DEMAND.Document filed by ORB Publishing, LLC, Chicago Tribune Company, LLC, Daily News LP, DP Media Network, LLC, Orlando Sentinel Communications Company, LLC, Northwest Publications, LLC, Sun-sentinel Company, LLC, San Jose Mercury-News, LLC. Related document: 1 Complaint,,..(Lieberman, Steven) (Entered: 08/21/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/777/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #775 — 2026-08-14
-
-RESPONSE in Opposition to Motion re: (1428 in 1:23-cv-11195-SHS-OTW, 1618 in 1:25-md-03143-SHS-OTW) MOTION for Sanctions Against OpenAI. (Public and Redacted Versions). Document filed by OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI Foundation, OpenAI GP LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI Inc., OpenAI LLC, OpenAI LP, OpenAI OpCo LLC, OpenAI OpCo LLC(a Delaware limited liability corporation), OpenAI OpCo, L.L.C., OpenAI Startup Fund GP I LLC, OpenAI Startup Fund GP I LLC(a Delaware limited liability company), OpenAI Startup Fund I LP, OpenAI Startup Fund I LP(a Delaware limited partnership), OpenAI Startup Fund Management LLC, OpenAI Startup Fund Management LLC(a Delaware limited liability company), OpenAI, Inc., OpenAI, Inc., OpenAI, LLC, OpenAI Holdings, LLC, OpenAI Holdings LLC. (Attachments: # 1 Affidavit of Edward Bayley, # 2 Appendix A, # 3 Exhibit 1, # 4 Exhibit 2, # 5 Exhibit 3, # 6 Exhibit 4, # 7 Exhibit  …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/775/22/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #772 — 2026-08-13
-
-LETTER MOTION to Seal materials submitted with OpenAI's Opposition to News Plaintiffs' Motion for Sanctions addressed to Magistrate Judge Ona T. Wang from Caitlin Sinclaire Blythe, Ryan K. Wong, and Allison S. Blanco dated August 13, 2026. Document filed by OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI Foundation, OpenAI GP LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI Holdings LLC, OpenAI Holdings, LLC, OpenAI Inc., OpenAI LLC, OpenAI LP, OpenAI OpCo LLC, OpenAI OpCo LLC(a Delaware limited liability corporation), OpenAI OpCo, L.L.C., OpenAI Startup Fund GP I LLC, OpenAI Startup Fund GP I LLC(a Delaware limited liability company), OpenAI Startup Fund I LP, OpenAI Startup Fund I LP(a Delaware limited partnership), OpenAI Startup Fund Management LLC, OpenAI Startup Fund Management LLC(a Delaware limited liability company), OpenAI, Inc., OpenAI, Inc., OpenAI, LLC. (Attachments: # 1 Proposed Order )Filed In Associated Cases: 1: …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/772/1/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #773 — 2026-08-13
-
-DECLARATION of Maile Yeats-Rowe in Support re: (637 in 1:24-cv-04872-SHS-OTW, 1670 in 1:25-md-03143-SHS-OTW, 575 in 1:25-cv-04315-SHS-OTW, 1456 in 1:23-cv-11195-SHS-OTW, 772 in 1:24-cv-03285-SHS-OTW, 503 in 1:24-cv-01515-SHS-OTW) LETTER MOTION to Seal materials submitted with OpenAI's Opposition to News Plaintiffs' Motion for Sanctions addressed to Magistrate Judge Ona T. Wang from Caitlin Sinclaire Blythe, Ryan K. Wong, and Allison S. Blanco dated August 13. Document filed by OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI Foundation, OpenAI GP LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI Inc., OpenAI LLC, OpenAI LP, OpenAI OpCo LLC, OpenAI OpCo LLC(a Delaware limited liability corporation), OpenAI OpCo, L.L.C., OpenAI Startup Fund GP I LLC, OpenAI Startup Fund GP I LLC(a Delaware limited liability company), OpenAI Startup Fund I LP, OpenAI Startup Fund I LP(a Delaware limited partnership), OpenAI Startup Fund Management LL …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/773/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #774 — 2026-08-13
-
-***SEALED*** RESPONSE in Opposition to Motion re: (1428 in 1:23-cv-11195-SHS-OTW, 1618 in 1:25-md-03143-SHS-OTW) MOTION for Sanctions Against OpenAI. . Document filed by OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI Foundation, OpenAI GP LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI Inc., OpenAI LLC, OpenAI LP, OpenAI OpCo LLC, OpenAI OpCo LLC(a Delaware limited liability corporation), OpenAI OpCo, L.L.C., OpenAI Startup Fund GP I LLC, OpenAI Startup Fund GP I LLC(a Delaware limited liability company), OpenAI Startup Fund I LP, OpenAI Startup Fund I LP(a Delaware limited partnership), OpenAI Startup Fund Management LLC, OpenAI Startup Fund Management LLC(a Delaware limited liability company), OpenAI, Inc., OpenAI, Inc., OpenAI, Inc. Copyright Infringement Litigation, OpenAI, LLC, OpenAI Holdings, LLC, OpenAI Holdings LLC. (Attachments: # 1 Affidavit of Edward Bayley, # 2 Appendix A, # 3 Exhibit 1, # 4 Exhibit 2, # 5 Exhibit …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/774/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #771 — 2026-08-13
-
-RESPONSE to Motion re: (1618 in 1:25-md-03143-SHS-OTW, 1428 in 1:23-cv-11195-SHS-OTW) MOTION for Sanctions Against OpenAI. . Document filed by Microsoft Corporation, Microsoft Corporation, Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Briant, Jared) (Entered: 08/13/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/771/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #769 — 2026-08-11
-
-MEMO ENDORSEMENT granting (1444) Motion to Withdraw as Attorney. in case 1:23-cv-11195-SHS-OTW; granting (760) Motion to Withdraw as Attorney. in case 1:24-cv-03285-SHS-OTW; granting (625) Motion to Withdraw as Attorney. in case 1:24-cv-04872-SHS-OTW; granting (1654) Motion to Withdraw as Attorney. in case 1:25-md-03143-SHS-OTW. ENDORSEMENT: Application GRANTED. SO ORDERED. (Signed by Magistrate Judge Ona T. Wang on 8/11/2026) Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW (jjc) (Entered: 08/12/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/769/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #770 — 2026-08-11
-
-MEMO ENDORSEMENT granting (1445) Motion to Withdraw as Attorney. in case 1:23-cv-11195-SHS-OTW; granting (761) Motion to Withdraw as Attorney. in case 1:24-cv-03285-SHS-OTW; granting (626) Motion to Withdraw as Attorney. in case 1:24-cv-04872-SHS-OTW; granting (1655) Motion to Withdraw as Attorney. in case 1:25-md-03143-SHS-OTW. ENDORSEMENT: Application GRANTED. SO ORDERED. (Signed by Magistrate Judge Ona T. Wang on 8/11/2026) Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW (jjc) (Entered: 08/12/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/770/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #768 — 2026-08-11
-
-MEMO ENDORSEMENT granting on re: (1383 in 1:23-cv-11195-SHS-OTW, 1162 in 1:23-cv-08292-SHS-OTW, 527 in 1:25-cv-04315-SHS-OTW) MOTION for Rose S. Lee to Withdraw as Attorney . filed by OpenAI, Inc., OpenAI GP LLC, OpenAI Startup Fund GP I LLC, OpenAI LP, OAI Corporation LLC, OpenAI Group PBC, OpenAI OpCo, L.L.C., OpenAI Startup Fund I LP, OpenAI GP, LLC, OpenAI Holdings LLC, OpenAI OpCo LLC, OpenAI, LLC, OpenAI Holdings, LLC, OpenAI Global LLC, OpenAI Inc., OpenAI LLC, OpenAI Startup Fund Management LLC, OpenAI Global, L.L.C., OAI Corporation, OAI Corporation, LLC. ENDORSEMENT: Accordingly, Rose S. Lee requests that her withdrawal as counsel be granted and that she be removed from this actions electronic case filing (ECF) service list. Application GRANTED. SO ORDERED. (Signed by Magistrate Judge Ona T. Wang on 8/11/2026) (jjc) (Entered: 08/12/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/768/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #766 — 2026-08-07
-
-ORDER: Anyone wishing to file an amicus brief in connection with the summary judgment motions in this multidistrict litigation shall file a motion requesting leave to file an amicus brief no later than October 16, 2026. The motion requesting such leave shall include the proposed amicus brief, which shall be no more than 6,000 words. SO ORDERED. (Motions due by 10/16/2026.) (Signed by Judge Sidney H. Stein on 8/7/2026) Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al. (jca) (Entered: 08/07/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/766/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #767 — 2026-08-07
-
-ORDER: The following word limits shall apply to summary judgment motions in the News Cases: Opening Briefs: 8,750 words for Microsoft; 8,750 words for OpenAI; 17,500 words for News Plaintiffs/ divided as they see fit. Opposition Briefs: 17,500 words for defendants, divided as they see fit; 17,500 words for News Plaintiffs, divided as they see fit. Reply Briefs: 8,750 words for defendants, divided as they see fit; 8,750 words for News Plaintiffs, divided as they see fit. The following limits shall apply to summary judgment motions in the consolidated class cases: Class plaintiffs, OpenAI, and Microsoft may each make only one motion for summary judgment. Class plaintiffs, OpenAI, and Microsoft shall each have 12,500 words for opening and opposition briefs, and 7,500 words each for replies. The following limits and schedule shall apply for Daubert motions in all cases: The Court adopts plaintiffs' proposal for a global word count to cover all Dabuert motions, with all plaintiffs sharing a …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/767/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #765 — 2026-08-06
-
-MEMORANDUM ORDER: Accordingly, the Court finds that the New York Times and Daily News have not demonstrated good cause justifying their requests for leave to amend their complaints to add new theories of contributory copyright infringement liability against Microsoft. In sum, OpenAI's Rule 12(c) motion (Dkt. No. 1586) is denied as moot as to the News Plaintiffs because the News Plaintiffs have agreed to exactly what OpenAI sought in its motion: dismissal with prejudice of their "material contribution" contributory copyright infringement claims against OpenAI. The Court dismisses with prejudice the News Plaintiffs' "material contribution" contributory copyright infringement claims against OpenAI and Microsoft premised on alleged direct infringement by end users. The Court also dismisses with prejudice the trademark dilution claims by the New York Times and the Daily News. The New York Times's and Daily News's motions requesting leave to amend their complaints to add new theories of cont …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/765/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #762 — 2026-08-05
-
-JOINT LETTER addressed to Judge Sidney H. Stein from Davida Brook, Justin A. Nelson, Lisa T. Simpson & R. James Slaughter dated 08/05/2026 re: word limits for summary judgment briefs on class plaintiffs' claims and limitations on Daubert briefs. Document filed by The New York Times Company.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Brook, Davida) (Entered: 08/05/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/762/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #763 — 2026-08-05
-
-PROPOSED STIPULATION AND ORDER. Document filed by The New York Times Company..(Brook, Davida) (Entered: 08/05/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/763/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #760 — 2026-07-28
-
-MOTION for Evangeline A.Z. Burbidge to Withdraw as Attorney . Document filed by OAI Corporation LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Holdings LLC, OpenAI Inc., OpenAI LLC, OpenAI LP, OpenAI OpCo LLC(a Delaware limited liability corporation). (Attachments: # 1 Affidavit of Evangeline A.Z. Burbidge)Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Burbidge, Evangeline) (Entered: 07/28/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/625/1/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #761 — 2026-07-28
-
-MOTION for Daniel Jordan to Withdraw as Attorney . Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Holdings LLC, OpenAI Inc., OpenAI LLC, OpenAI LP, OpenAI OpCo LLC(a Delaware limited liability corporation). (Attachments: # 1 Affidavit of Daniel Jordan)Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Jordan, Daniel) (Entered: 07/28/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/761/1/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #758 — 2026-07-16
-
-DECLARATION of MAILE YEATS-ROWE in Support re: (563 in 1:25-cv-04315-SHS-OTW, 621 in 1:24-cv-04872-SHS-OTW, 1440 in 1:23-cv-11195-SHS-OTW, 1642 in 1:25-md-03143-SHS-OTW, 756 in 1:24-cv-03285-SHS-OTW, 493 in 1:24-cv-01515-SHS-OTW) LETTER MOTION to Seal ECF (1617) addressed to Magistrate Judge Ona T. Wang from Caitlin Sinclaire Blythe, Nicholas S. Goldberg, Herman H. Yue dated July 16, 2026.. Document filed by OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI GP LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI Inc., OpenAI LLC, OpenAI LP, OpenAI OpCo LLC, OpenAI OpCo LLC(a Delaware limited liability corporation), OpenAI OpCo, L.L.C., OpenAI Startup Fund GP I LLC, OpenAI Startup Fund GP I LLC(a Delaware limited liability company), OpenAI Startup Fund I LP, OpenAI Startup Fund I LP(a Delaware limited partnership), OpenAI Startup Fund Management LLC, OpenAI Startup Fund Management LLC(a Delaware limited liability company), OpenAI, Inc. …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/758/11/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #756 — 2026-07-16
-
-LETTER MOTION to Seal ECF 1617 addressed to Magistrate Judge Ona T. Wang from Caitlin Sinclaire Blythe, Nicholas S. Goldberg, Herman H. Yue dated July 16, 2026. Document filed by OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI GP LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI Inc., OpenAI LLC, OpenAI LP, OpenAI OpCo LLC, OpenAI OpCo LLC(a Delaware limited liability corporation), OpenAI OpCo, L.L.C., OpenAI Startup Fund GP I LLC, OpenAI Startup Fund GP I LLC(a Delaware limited liability company), OpenAI Startup Fund I LP, OpenAI Startup Fund I LP(a Delaware limited partnership), OpenAI Startup Fund Management LLC, OpenAI Startup Fund Management LLC(a Delaware limited liability company), OpenAI, Inc., OpenAI, Inc., OpenAI, LLC, OpenAI Holdings, LLC, OpenAI Holdings LLC. (Attachments: # 1 Proposed Order )Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Blythe, Caitlin) (Entered: 07/16/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/756/1/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #757 — 2026-07-16
-
-***SEALED***DECLARATION of MAILE YEATS-ROWE in Support re: (563 in 1:25-cv-04315-SHS-OTW, 621 in 1:24-cv-04872-SHS-OTW, 1440 in 1:23-cv-11195-SHS-OTW, 1642 in 1:25-md-03143-SHS-OTW, 756 in 1:24-cv-03285-SHS-OTW, 493 in 1:24-cv-01515-SHS-OTW) LETTER MOTION to Seal ECF (1617) addressed to Magistrate Judge Ona T. Wang from Caitlin Sinclaire Blythe, Nicholas S. Goldberg, Herman H. Yue dated July 16, 2026.. Document filed by OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI GP LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI Inc., OpenAI LLC, OpenAI LP, OpenAI OpCo LLC, OpenAI OpCo LLC(a Delaware limited liability corporation), OpenAI OpCo, L.L.C., OpenAI Startup Fund GP I LLC, OpenAI Startup Fund GP I LLC(a Delaware limited liability company), OpenAI Startup Fund I LP, OpenAI Startup Fund I LP(a Delaware limited partnership), OpenAI Startup Fund Management LLC, OpenAI Startup Fund Management LLC(a Delaware limited liability company),  …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/757/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #753 — 2026-07-16
-
-MOTION to Seal . Document filed by Daily News LP, The New York Times Company.Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW.(Crosby, Ian) (Entered: 07/16/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/753/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #754 — 2026-07-16
-
-***SEALED*** REPLY News Plaintiffs' Reply in Support of Cross-Motion for Leave to Amend. Document filed by Daily News LP, The New York Times Company. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTWMotion or Order to File Under Seal: 1637 .(Crosby, Ian) (Entered: 07/16/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/754/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #755 — 2026-07-16
-
-REPLY News Plaintiffs' Reply in Support of Cross-Motion for Leave to Amend. Document filed by Daily News LP, The New York Times Company. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW.(Crosby, Ian) (Entered: 07/16/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/755/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #751 — 2026-07-15
-
-ORDER REGARDING BRIEFING SCHEDULE FOR NEWS PLAINTIFFS' MOTION FOR SANCTIONS AGAINST OPENAI: IT IS HEREBY STIPULATED AND AGREED, by and between undersigned counsel for News Plaintiffs and OpenAI, subject to approval of the Court, that: 1. New Plaintiffs' motion for leave to file a memorandum of law that exceeds this Court's word limits (Dkt. 1617) is GRANTED. 2. News Plaintiffs' motion for sanctions and the accompanying memorandum of law (Dkt. 1617-1; Dkt. 1618) shall be deemed to have been filed on July 9, 2026. 3. OpenAI shall file its opposition to News Plaintiffs' motion for sanctions on or before August 13, 2026, and OpenAI's opposition shall be subject to the same word limit as the word count used by News Plaintiffs in their opening memorandum of law in support of their motion for sanctions (14,027). 4. News Plaintiffs shall file their reply in further support of their motion for sanctions on or before September 10, 2026, and subject to a word limit of 5,400. 5. Except as expressl …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/751/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #749 — 2026-07-14
-
-ORDER in case 1:23-cv-08292-SHS-OTW; granting (1617) Letter Motion for Leave to File Document in case 1:25-md-03143-SHS-OTW. Leave to file excess pages in regards to the motion for sanctions is GRANTED. (HEREBY ORDERED by Magistrate Judge Ona T. Wang)(Text Only Order) Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al. (Entered: 07/14/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/749/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #750 — 2026-07-14
-
-ORDER: The Court is in receipt of News Plaintiffs' motion for sanctions against Defendant OpenAI at ECF 1618. Parties are directed to meet and confer and file a proposed briefing schedule for the reply and response briefs by Friday, July 17, 2026. (Signed by Magistrate Judge Ona T. Wang on 7/14/2026) Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al. (rro) (Entered: 07/14/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/750/daily-news-lp-v-microsoft-corporation/)
-
-### 📄 Doc #— — 2026-07-14
-
-Order on Motion for Leave to File Document
-
-### 📄 Doc #— — 2026-07-13
+### 📄 Doc #— — 2026-11-02
 
 Notice Regarding Pro Hac Vice Motion
 
-### 📄 Doc #— — 2026-07-07
+### 📄 Doc #1028 — 2026-10-30
 
-Notice Regarding Pro Hac Vice Motion
+Proposed Order Proposed Order
 
-### 📄 Doc #742 — 2026-07-02
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1028/2/daily-news-lp-v-microsoft-corporation/)
 
-LETTER MOTION to Seal ECF 1591 1597 addressed to Judge Sidney H. Stein from Caitlin Sinclaire Blythe, Paven Malhotra, Herman H. Yue dated July 2, 2026. Document filed by OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI GP LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI Inc., OpenAI LLC, OpenAI LP, OpenAI OpCo LLC, OpenAI OpCo LLC(a Delaware limited liability corporation), OpenAI OpCo, L.L.C., OpenAI Startup Fund GP I LLC, OpenAI Startup Fund GP I LLC(a Delaware limited liability company), OpenAI Startup Fund I LP, OpenAI Startup Fund I LP(a Delaware limited partnership), OpenAI Startup Fund Management LLC, OpenAI Startup Fund Management LLC(a Delaware limited liability company), OpenAI, Inc., OpenAI, Inc., OpenAI, LLC, OpenAI Holdings, LLC. (Attachments: # 1 Proposed Order )Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW.(Blythe, Caitlin) (Entered: 07/02/2026)
+### 📄 Doc #1011 — 2026-10-30
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/742/1/daily-news-lp-v-microsoft-corporation/)
+Proposed Order Exhibit B - Proposed Order
 
-### 📄 Doc #744 — 2026-07-02
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1011/2/daily-news-lp-v-microsoft-corporation/)
 
-DECLARATION of MAILE YEATS-ROWE in Support re: (1421 in 1:23-cv-11195-SHS-OTW, 742 in 1:24-cv-03285-SHS-OTW, 1610 in 1:25-md-03143-SHS-OTW) LETTER MOTION to Seal ECF (1591) (1597) addressed to Judge Sidney H. Stein from Caitlin Sinclaire Blythe, Paven Malhotra, Herman H. Yue dated July 2, 2026.. Document filed by OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI GP LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI Inc., OpenAI LLC, OpenAI LP, OpenAI OpCo LLC, OpenAI OpCo LLC(a Delaware limited liability corporation), OpenAI OpCo, L.L.C., OpenAI Startup Fund GP I LLC, OpenAI Startup Fund GP I LLC(a Delaware limited liability company), OpenAI Startup Fund I LP, OpenAI Startup Fund I LP(a Delaware limited partnership), OpenAI Startup Fund Management LLC, OpenAI Startup Fund Management LLC(a Delaware limited liability company), OpenAI, Inc., OpenAI, Inc., OpenAI, LLC, OpenAI Holdings, LLC. (Attachments: # 1 Exhibit 1, # 2 Exhibit 2, #  …(truncated)
+### 📄 Doc #1017 — 2026-10-30
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/744/8/daily-news-lp-v-microsoft-corporation/)
+Exhibit - Proposed Order for Admission Pro Hac Vice
 
-### 📄 Doc #743 — 2026-07-02
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1017/3/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***DECLARATION of MAILE YEATS-ROWE in Support re: (1421 in 1:23-cv-11195-SHS-OTW, 742 in 1:24-cv-03285-SHS-OTW, 1610 in 1:25-md-03143-SHS-OTW) LETTER MOTION to Seal ECF (1591) (1597) addressed to Judge Sidney H. Stein from Caitlin Sinclaire Blythe, Paven Malhotra, Herman H. Yue dated July 2, 2026.. Document filed by OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI GP LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI Inc., OpenAI LLC, OpenAI LP, OpenAI OpCo LLC, OpenAI OpCo LLC(a Delaware limited liability corporation), OpenAI OpCo, L.L.C., OpenAI Startup Fund GP I LLC, OpenAI Startup Fund GP I LLC(a Delaware limited liability company), OpenAI Startup Fund I LP, OpenAI Startup Fund I LP(a Delaware limited partnership), OpenAI Startup Fund Management LLC, OpenAI Startup Fund Management LLC(a Delaware limited liability company), OpenAI, Inc., OpenAI, Inc., OpenAI, LLC, OpenAI Holdings, LLC. (Attachments: # 1 Exhibit 1, # 2 E …(truncated)
+### 📄 Doc #1025 — 2026-10-30
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/743/daily-news-lp-v-microsoft-corporation/)
+Exhibit 2[Proposed] Order Granting Gregory Leppert's Motion for Leave to Fi
 
-### 📄 Doc #740 — 2026-07-01
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1025/2/daily-news-lp-v-microsoft-corporation/)
 
-TRANSCRIPT of Proceedings re: conference held on 5/12/2026 before Magistrate Judge Ona T. Wang. Court Reporter/Transcriber: Rebecca Forman, (212) 805-0300. Transcript may be viewed at the court public terminal or purchased through the Court Reporter/Transcriber before the deadline for Release of Transcript Restriction. After that date it may be obtained through PACER. Redaction Request due 7/22/2026. Redacted Transcript Deadline set for 8/3/2026. Release of Transcript Restriction set for 9/29/2026.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Moya, Goretti) (Entered: 07/01/2026)
+### 📄 Doc #1027 — 2026-10-30
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/740/daily-news-lp-v-microsoft-corporation/)
+Proposed Order [Proposed] Order Granting Leave to File Amicus Curiae Brief of AI
 
-### 📄 Doc #741 — 2026-07-01
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1027/2/daily-news-lp-v-microsoft-corporation/)
 
-NOTICE OF FILING OF OFFICIAL TRANSCRIPT Notice is hereby given that an official transcript of a conference proceeding held on 5/12/26 has been filed by the court reporter/transcriber in the above-captioned matter. The parties have seven (7) calendar days to file with the court a Notice of Intent to Request Redaction of this transcript. If no such Notice is filed, the transcript may be made remotely electronically available to the public without redaction after 90 calendar days...Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Moya, Goretti) (Entered: 07/01/2026)
+### 📄 Doc #1026 — 2026-10-30
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/741/daily-news-lp-v-microsoft-corporation/)
+Exhibit IIPSJ Amici Curiae Brief
 
-### 📄 Doc #739 — 2026-06-30
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1026/1/daily-news-lp-v-microsoft-corporation/)
 
-RESPONSE to Motion re: (1595 in 1:25-md-03143-SHS-OTW, 735 in 1:24-cv-03285-SHS-OTW) MOTION to Seal ., (1589 in 1:25-md-03143-SHS-OTW, 1414 in 1:23-cv-11195-SHS-OTW) MOTION to Seal . . Document filed by Microsoft Corporation, Microsoft Corporation, Microsoft Corporation. (Attachments: # 1 Exhibit A - Declaration of L. Vidmar)Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW.(Briant, Jared) (Entered: 06/30/2026)
+### 📄 Doc #1024 — 2026-10-30
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/739/1/daily-news-lp-v-microsoft-corporation/)
+Exhibit Ex. B - Proposed Order Granting Motion for Leave to File Amicus Brief
 
-### 📄 Doc #738 — 2026-06-26
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1024/2/daily-news-lp-v-microsoft-corporation/)
 
-RESPONSE in Opposition to Motion re: (732 in 1:24-cv-03285-SHS-OTW) MOTION for Judgment on the Pleadings ., (1586 in 1:25-md-03143-SHS-OTW) MOTION for Judgment on the Pleadings . . Document filed by Chicago Tribune Company, LLC, DP Media Network, LLC, Daily News LP, Northwest Publications, LLC, ORB Publishing, LLC, Orlando Sentinel Communications Company, LLC, San Jose Mercury-News, LLC, Sun-sentinel Company, LLC. (Attachments: # 1 Supplement Daily News Plaintiffs' Response to OpenAI's Motion for Judgment on the Pleadings and Cross-Motion for Leave to Amend, # 2 Affidavit J. Maisel, # 3 Exhibit 1 - First Amended Complaint, # 4 Exhibit 2 - Redline First Amended Complaint Pt. 1, # 5 Exhibit 2 - Redline First Amended Complaint Pt. 2, # 6 Exhibit B - MSFT_AI_MDL_000467526, # 7 Exhibit C - MSFT_AI_MDL_000470494, # 8 Exhibit D - Gaggara, Padma 012726 Deposition Transcript, # 9 Exhibit E - GAGGARA, PADMA PRIYA 08-20-2025, # 10 Exhibit F - Canel, Fabrice 012226, # 11 Exhibit G - MSFT_AI_MDL_00 …(truncated)
+### 📄 Doc #1021 — 2026-10-30
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/738/18/daily-news-lp-v-microsoft-corporation/)
+Proposed Order Proposed Order Granting Leave to File Brief of Professor Joseph S
 
-### 📄 Doc #737 — 2026-06-26
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1021/2/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***AFFIDAVIT of Jennifer Maisel in Support re: (1595 in 1:25-md-03143-SHS-OTW, 735 in 1:24-cv-03285-SHS-OTW) MOTION to Seal .. Document filed by Chicago Tribune Company, LLC, DP Media Network, LLC, Daily News LP, Northwest Publications, LLC, ORB Publishing, LLC, Orlando Sentinel Communications Company, LLC, San Jose Mercury-News, LLC, Sun-sentinel Company, LLC. (Attachments: # 1 Exhibit 1 - First Amended Complaint, # 2 Exhibit 2 - Redline First Amended Complaint Part 1, # 3 Exhibit 2 - Redline First Amended Complaint Part 2, # 4 Exhibit A - MSFT_AI_MDL_000235434, # 5 Exhibit B - MSFT_AI_MDL_000467526, # 6 Exhibit C - MSFT_AI_MDL_000470494, # 7 Exhibit D - Gaggara, Padma 012726 Deposition Transcript Pt. 1, # 8 Exhibit E - GAGGARA, PADMA PRIYA 08-20-2025 Deposition Transcript PT 2, # 9 Exhibit D - Gaggara, Padma 012726 Deposition Transcript Pt. 3, # 10 Exhibit Ex. E - GAGGARA, PADMA PRIYA 08-20-2025_mini, # 11 Exhibit F - Canel, Fabrice 012226, # 12 Exhibit G - MSFT_AI_MDL_00011 …(truncated)
+### 📄 Doc #1020 — 2026-10-30
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/737/daily-news-lp-v-microsoft-corporation/)
+File Amicus Brief
 
-### 📄 Doc #735 — 2026-06-25
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1020/daily-news-lp-v-microsoft-corporation/)
 
-MOTION to Seal . Document filed by Chicago Tribune Company, LLC, DP Media Network, LLC, Daily News LP, Northwest Publications, LLC, ORB Publishing, LLC, Orlando Sentinel Communications Company, LLC, San Jose Mercury-News, LLC, Sun-sentinel Company, LLC.Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:24-cv-03285-SHS-OTW.(Lieberman, Steven) (Entered: 06/25/2026)
+### 📄 Doc #1022 — 2026-10-30
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/735/daily-news-lp-v-microsoft-corporation/)
+Notice of Appearance
 
-### 📄 Doc #736 — 2026-06-25
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1022/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED*** RESPONSE in Opposition to Motion re: (732 in 1:24-cv-03285-SHS-OTW) MOTION for Judgment on the Pleadings ., (1586 in 1:25-md-03143-SHS-OTW) MOTION for Judgment on the Pleadings . . Document filed by Chicago Tribune Company, LLC, DP Media Network, LLC, Daily News LP, Northwest Publications, LLC, ORB Publishing, LLC, Orlando Sentinel Communications Company, LLC, San Jose Mercury-News, LLC, Sun-sentinel Company, LLC. (Attachments: # 1 Supplement Daily News Plaintiffs' Response to OpenAI's Motion for Judgment on the Pleadings and Cross-Motion for Leave to Amend)Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:24-cv-03285-SHS-OTWMotion or Order to File Under Seal: 367 .(Lieberman, Steven) (Entered: 06/25/2026)
+### 📄 Doc #1023 — 2026-10-30
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/736/daily-news-lp-v-microsoft-corporation/)
+Memorandum of Law in Support of Motion
 
-### 📄 Doc #732 — 2026-06-11
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1023/daily-news-lp-v-microsoft-corporation/)
 
-MOTION for Judgment on the Pleadings . Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI LP, OpenAI OpCo, L.L.C., OpenAI, Inc., OpenAI, LLC..(Damle, Sarang) (Entered: 06/11/2026)
+### 📄 Doc #1015 — 2026-10-30
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/732/daily-news-lp-v-microsoft-corporation/)
+Exhibit B - Proposed Order
 
-### 📄 Doc #733 — 2026-06-11
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1015/2/daily-news-lp-v-microsoft-corporation/)
 
-MEMORANDUM OF LAW in Support re: 732 MOTION for Judgment on the Pleadings . . Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI LP, OpenAI OpCo, L.L.C., OpenAI, Inc., OpenAI, LLC..(Damle, Sarang) (Entered: 06/11/2026)
+### 📄 Doc #1016 — 2026-10-30
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/733/daily-news-lp-v-microsoft-corporation/)
+Proposed Order Proposed Order
 
-### 📄 Doc #734 — 2026-06-11
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1016/3/daily-news-lp-v-microsoft-corporation/)
 
-LETTER MOTION for Oral Argument addressed to Judge Sidney H. Stein from Sarang V. Damle, Nicholas S. Goldberg, Joseph C. Gratz dated June 11, 2026. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global, L.L.C., OpenAI Group PBC, OpenAI LP, OpenAI OpCo, L.L.C., OpenAI, Inc., OpenAI, LLC..(Damle, Sarang) (Entered: 06/11/2026)
+### 📄 Doc #1018 — 2026-10-30
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/734/daily-news-lp-v-microsoft-corporation/)
+Proposed Order ([Proposed] Order)
 
-### 📄 Doc #730 — 2026-06-02
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1018/2/daily-news-lp-v-microsoft-corporation/)
 
-ORDER terminating (1184) Letter Motion for Discovery in case 1:23-cv-08292-SHS-OTW; terminating (1582) Letter Motion for Discovery in case 1:25-md-03143-SHS-OTW. OpenAI is directed to produce the Exhibits FORTHWITH. If they are not produced by June 3, 2026 at 5pm Eastern, sanctions shall accrue at the rate of $100/day, without prejudice to any future motion or award of sanctions on this or any other issue. So ordered. (Signed by Magistrate Judge Ona T. Wang on 6/2/2026) Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al. (jjc) (Entered: 06/02/2026)
+### 📄 Doc #1019 — 2026-10-30
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/730/daily-news-lp-v-microsoft-corporation/)
+Memorandum of Law in Support of Motion
 
-### 📄 Doc #729 — 2026-06-02
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1019/daily-news-lp-v-microsoft-corporation/)
 
-MEMO ENDORSEMENT on [1191 in 1:25-md-03143-SHS-OTW] MOTION TO WITHDRAW AS COUNSEL OF RECORD. ENDORSEMENT: SO ORDERED. Motions terminated: (362 in 1:25-cv-04315-SHS-OTW, 303 in 1:25-cv-03297-SHS-OTW, 749 in 1:25-cv-03482-SHS-OTW, 969 in 1:23-cv-08292-SHS-OTW, 360 in 1:24-cv-01514-SHS-OTW, 1191 in 1:25-md-03143-SHS-OTW, 394 in 1:24-cv-01515-SHS-OTW) MOTION for Andrew L. Perito, Brian M. Kramer, Drew Alan Hillier, John R. Lanham, Alexandra Ward, Joyce C. Li, Allyson Bennett, Vera Ranieri, and Max I. Levy to Withdraw as Attorney . filed by OpenAI, Inc., OpenAI GP LLC, OpenAI Startup Fund GP I LLC, OpenAI LP, OAI Corporation LLC, OpenAI OpCo, L.L.C., OpenAI Startup Fund I LP, OpenAI GP, LLC, OpenAI Holdings LLC, OpenAI OpCo LLC, OpenAI, LLC, OpenAI Holdings, LLC, OpenAI Global LLC, OpenAI Inc., OpenAI LLC, OpenAI Startup Fund Management LLC, OpenAI Global, L.L.C., OAI Corporation, OAI Corporation, LLC. (Signed by Magistrate Judge Ona T. Wang on 6/2/2026) Filed In Associated Cases: 1:25-md-0 …(truncated)
+### 📄 Doc #1013 — 2026-10-30
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/729/daily-news-lp-v-microsoft-corporation/)
+Exhibit Proposed Brief of Amicus Curiae
 
-### 📄 Doc #728 — 2026-05-29
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1013/1/daily-news-lp-v-microsoft-corporation/)
 
-ORDER re: (1574 in 1:25-md-03143-SHS-OTW) Letter, filed by The New York Times Company, (1576 in 1:25-md-03143-SHS-OTW) Letter, filed by Microsoft Corporation. The Court has reviewed ECF 1574 and 1576. If Plaintiffs seek relief, they are directed to file their request as a gaveled motion. (HEREBY ORDERED by Magistrate Judge Ona T. Wang) (Text Only Order) Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al. (Wang, Ona) (Entered: 05/29/2026)
+### 📄 Doc #1008 — 2026-10-30
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/728/daily-news-lp-v-microsoft-corporation/)
+Exhibit Proposed Brief of Amici Curiae
 
-### 📄 Doc #— — 2026-05-29
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1008/1/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #1010 — 2026-10-30
+
+Notice of Appearance
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1010/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #1012 — 2026-10-30
+
+Memorandum of Law in Support of Motion
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1012/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #1014 — 2026-10-30
 
 Order
 
-### 📄 Doc #727 — 2026-05-26
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1014/daily-news-lp-v-microsoft-corporation/)
 
-ORDER in case 1:23-cv-08292-SHS-OTW; denying without prejudice (1568) Letter Motion to Compel in case 1:25-md-03143-SHS-OTW. The Court is in receipt of Microsoft's "Emergency letter motion" to compel The New York Times to produce raw brand tracker survey data. (ECF 1570). The parties are directed to continue their meet and confer efforts in accordance with the guidance provided at the May 12, 2026 conference, and to file a joint status letter by Thursday, May 28, 2026. The joint letter shall include any information provided by Kantar. (HEREBY ORDERED by Magistrate Judge Ona T. Wang)(Text Only Order) Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al. (Entered: 05/26/2026)
+### 📄 Doc #1007 — 2026-10-30
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/727/daily-news-lp-v-microsoft-corporation/)
+Exhibit B - Proposed Order
 
-### 📄 Doc #— — 2026-05-26
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1007/2/daily-news-lp-v-microsoft-corporation/)
 
-Order on Motion to Compel
+### 📄 Doc #1009 — 2026-10-30
 
-### 📄 Doc #726 — 2026-05-22
+Memorandum of Law in Support of Motion
 
-ORDER: The Court writes to clarify its written Order dated May 15, 2026, which ordered OpenAI to log evaluations that post-date the litigation. (ECF 1551). As reasoned at the May 12, 2026, Conference, this request is DENIED without prejudice for Plaintiffs to raise at a later date. This Order supersedes the directive to log the evaluations at this time. SO ORDERED. (Signed by Magistrate Judge Ona T. Wang on 5/22/2026) Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al. (rro) (Entered: 05/22/2026)
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1009/daily-news-lp-v-microsoft-corporation/)
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/726/daily-news-lp-v-microsoft-corporation/)
+### 📄 Doc #1006 — 2026-10-30
 
-### 📄 Doc #724 — 2026-05-21
+Exhibit Proposed Order
 
-SEALING ORDER: Accordingly, the Clerk of the Court is respectfully directed to seal the following docket entries to be visible to the Court only, pending Microsoft's motion to seal the privileged documents: ECF 546 in 25-md-3143; ECF 638 in 23-cv-8292; and ECF 495 in 23-cv-10211. Microsoft is directed to file a motion to seal by Friday, June 5, 2026. The public, redacted version of ECF 546 shall remain unsealed and is found at ECF 547. SO ORDERED. ( Motions due by 6/5/2026.) (Signed by Magistrate Judge Ona T. Wang on 5/21/2026) (vfr) (Entered: 05/21/2026)
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1006/2/daily-news-lp-v-microsoft-corporation/)
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/724/daily-news-lp-v-microsoft-corporation/)
+### 📄 Doc #1004 — 2026-10-30
 
-### 📄 Doc #725 — 2026-05-21
+Exhibit A - Brief of Amici Curiae News/Media Alliance, et al.
 
-OPINION & ORDER RE: DEPOSITION TRANSCRIPTS FROM MUSK V. ALTMAN (4:24-cv-4722) (YGR) (N.D. CAL.) re: (1449 in 1:25-md-03143-SHS-OTW) (1120 in 1:23-cv-08292-SHS-OTW LETTER MOTION for Discovery re: Supplemental Brief per Court's Dkt. 1428 Order addressed to Magistrate Judge Ona T. Wang from Justin A. Nelson and Davida Brook dated March 20, 2026. filed by Authors Guild, The New York Times Company. Finally, OpenAI's protestation that "[o]f particular import here, the individual witnesses whose transcripts Plaintiffs seek have already been deposed in this matter," is illogical. (ECF 1451 at 2) (emphasis in original). It is precisely because these witnesses were already deposed in this case that Plaintiffs seek their prior inconsistent statements for impeachment purposes. OpenAI cannot shield from discovery relevant evidence that is uniquely in its possession by claiming that the request constitutes "cross-production;" there is no wholesale bar from producing evidence in one case that was obt …(truncated)
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1004/1/daily-news-lp-v-microsoft-corporation/)
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/725/daily-news-lp-v-microsoft-corporation/)
+### 📄 Doc #1005 — 2026-10-30
 
-### 📄 Doc #723 — 2026-05-15
+Memorandum of Law in Support of Motion
 
-ORDER: in case 1:23-cv-08292-SHS-OTW; denying without prejudice (1358) Letter Motion to Compel; denying as moot (1364) Letter Motion to Compel; terminating (1368) Letter Motion to Compel; granting (1369) Letter Motion to Compel in case 1:23-cv-11195-SHS-OTW; denying as moot (472) Letter Motion to Compel; terminating (474) Letter Motion to Compel in case 1:24-cv-01515-SHS-OTW; denying as moot (712) Letter Motion to Compel; terminating (714) Letter Motion to Compel in case 1:24-cv-03285-SHS-OTW; denying as moot (586) Letter Motion to Compel; terminating (588) Letter Motion to Compel in case 1:24-cv-04872-SHS-OTW; denying without prejudice (1506) Letter Motion to Compel; denying as moot (1513) Letter Motion to Compel; terminating (1518) Letter Motion to Compel; granting (1520) Letter Motion to Compel in case 1:25-md-03143-SHS-OTW; denying as moot (520) Letter Motion to Compel; terminating (522) Letter Motion to Compel in case 1:25-cv-04315-SHS-OTW The Court held a discovery status confere …(truncated)
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1005/daily-news-lp-v-microsoft-corporation/)
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/723/daily-news-lp-v-microsoft-corporation/)
+### 📄 Doc #1003 — 2026-10-30
 
-### 📄 Doc #— — 2026-05-13
+Notice of Appearance
 
-Status Conference
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1003/daily-news-lp-v-microsoft-corporation/)
 
-### 📄 Doc #— — 2026-05-12
+### 📄 Doc #997 — 2026-10-29
 
-Minute Entry for proceedings held before Magistrate Judge Ona T. Wang: Status Conference held on 5/12/2026. Associated Cases: 1:25-md-03143-SHS-OTW et al.(Quinn, Diane)
+Exhibit 106 - Opening Report of The Intercept Medias and The Center for Investig
 
-### 📄 Doc #722 — 2026-05-12
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/997/39/daily-news-lp-v-microsoft-corporation/)
 
-ORDER: The Court has reviewed the parties' briefing concerning OpenAI's clawback and redaction of the document related to the "Multimodal Data Sources project." (ECF Nos. 1517, 1519, 1531). OpenAI is hereby directed to file a letter brief in support of its motion for a protective order, not to exceed three pages, along with the disputed document, and the related document if necessary, for in camera review by Friday, May 15, 2026. Opposition to the motion is due Tuesday, May 19, 2026.If parties are able to resolve this issue, they shall file a joint status letter no later than May 15, 2026, apprising the Court of such resolution.SO ORDERED. ( Responses due by 5/19/2026) (Signed by Magistrate Judge Ona T. Wang on 5/12/2026) Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al. (rro) (Entered: 05/12/2026)
+### 📄 Doc #991 — 2026-10-29
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/722/daily-news-lp-v-microsoft-corporation/)
+Proposed Order Proposed Order
 
-### 📄 Doc #721 — 2026-05-06
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/991/3/daily-news-lp-v-microsoft-corporation/)
 
-RESPONSE to Motion re: (711 in 1:24-cv-03285-SHS-OTW, 585 in 1:24-cv-04872-SHS-OTW, 1361 in 1:23-cv-11195-SHS-OTW, 1510 in 1:25-md-03143-SHS-OTW) MOTION to Seal Discovery Motions. . Document filed by Microsoft Corporation, Microsoft Corporation, Microsoft Corporation. (Attachments: # 1 Exhibit A - Declaration of Lucky Vidmar)Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Briant, Jared) (Entered: 05/06/2026)
+### 📄 Doc #1002 — 2026-10-29
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/721/1/daily-news-lp-v-microsoft-corporation/)
+Exhibit A - Proposed Amicus Brief
 
-### 📄 Doc #720 — 2026-05-06
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1002/1/daily-news-lp-v-microsoft-corporation/)
 
-LETTER addressed to Magistrate Judge Ona T. Wang from Davida Brook dated May 6, 2026 re: Notice of Errata re ECF Nos. 1511 and 1515. Document filed by The New York Times Company.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Brook, Davida) (Entered: 05/06/2026)
+### 📄 Doc #1001 — 2026-10-29
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/720/daily-news-lp-v-microsoft-corporation/)
+Certificate of Service Other
 
-### 📄 Doc #715 — 2026-05-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1001/daily-news-lp-v-microsoft-corporation/)
 
-MOTION to Seal . Document filed by Microsoft Corporation, Microsoft Corporation, Microsoft Corporation. (Attachments: # 1 Exhibit A (Declaration of L. Vidmar))Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Briant, Jared) (Entered: 05/04/2026)
+### 📄 Doc #995 — 2026-10-29
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/715/1/daily-news-lp-v-microsoft-corporation/)
+Proposed Order Proposed Order
 
-### 📄 Doc #718 — 2026-05-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/995/2/daily-news-lp-v-microsoft-corporation/)
 
-LETTER RESPONSE to Motion addressed to Magistrate Judge Ona T. Wang from Ryan K. Wong, Elana Nightingale Dawson and Caitlin Sinclaire Blythe dated May 4, 2026 re: (712 in 1:24-cv-03285-SHS-OTW, 1364 in 1:23-cv-11195-SHS-OTW, 472 in 1:24-cv-01515-SHS-OTW, 1513 in 1:25-md-03143-SHS-OTW, 520 in 1:25-cv-04315-SHS-OTW, 586 in 1:24-cv-04872-SHS-OTW) LETTER MOTION to Compel OpenAI to Present a Rule 30(b)(6) Witness addressed to Magistrate Judge Ona T. Wang from Davida Brook dated April 29, 2026. . Document filed by OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI GP LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI Holdings LLC, OpenAI Holdings, LLC, OpenAI Inc., OpenAI LLC, OpenAI LP, OpenAI OpCo LLC(a Delaware limited liability corporation), OpenAI OpCo LLC, OpenAI OpCo, L.L.C., OpenAI Startup Fund GP I LLC, OpenAI Startup Fund GP I LLC(a Delaware limited liability company), OpenAI Startup Fund I LP(a Delaware limited partnership), OpenAI Startup Fund I LP,  …(truncated)
+### 📄 Doc #998 — 2026-10-29
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/718/daily-news-lp-v-microsoft-corporation/)
+Seal
 
-### 📄 Doc #716 — 2026-05-04
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/998/daily-news-lp-v-microsoft-corporation/)
 
-***SEALED***LETTER RESPONSE to Motion addressed to Magistrate Judge Ona T. Wang from Annette L. Hurst and Jared B. Briant dated 5/4/2026 re: (1366 in 1:23-cv-11195-SHS-OTW, 1515 in 1:25-md-03143-SHS-OTW) LETTER MOTION to Compel Microsoft Corp. to produce user metrics data for its Refreshed Copilot product addressed to Magistrate Judge Ona T. Wang from Steven Lieberman and Davida Brook dated April 29, 2026. . Document filed by Microsoft Corporation, Microsoft Corporation, Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTWMotion or Order to File Under Seal: 1532 .(Briant, Jared) (Entered: 05/04/2026)
+### 📄 Doc #999 — 2026-10-29
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68484432/716/daily-news-lp-v-microsoft-corporation/)
+Memorandum of Law in Opposition to Motion
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/999/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #1000 — 2026-10-29
+
+Declaration in Support (non-motion)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/1000/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #994 — 2026-10-29
+
+Redacted Document
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/994/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #996 — 2026-10-29
+
+Memorandum of Law in Opposition to Motion
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/996/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #992 — 2026-10-29
+
+Memorandum of Law in Support of Motion
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/992/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #993 — 2026-10-29
+
+Redacted Document
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/993/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #988 — 2026-10-29
+
+Proposed Order Granting Leave to File Brief of Professor Matthew Sag as Amicus C
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/988/2/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #989 — 2026-10-29
+
+Memorandum of Law in Opposition to Motion
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/989/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #990 — 2026-10-29
+
+Memorandum of Law in Opposition to Motion
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/990/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #— — 2026-10-29
+
+Notice Regarding Pro Hac Vice Motion
+
+### 📄 Doc #985 — 2026-10-29
+
+MOTION to File Amicus Brief . Document filed by Association of American Publishers, Inc., Copyright Clearance Center, Independent Book Publishers Association, International Association of Scientific, Technical & Medical Publishers. (Attachments: # 1 Exhibit Proposed Amicus Brief)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Noyola, Lucy Grace) (Entered: 10/29/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/985/1/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #986 — 2026-10-29
+
+MEMORANDUM OF LAW in Support re: (781 in 1:25-cv-04315-SHS-OTW) MOTION to File Amicus Brief . . Document filed by Association of American Publishers, Inc., Copyright Clearance Center, Independent Book Publishers Association, International Association of Scientific, Technical & Medical Publishers. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Noyola, Lucy Grace) (Entered: 10/29/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/986/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #981 — 2026-10-28
+
+LETTER MOTION to Seal addressed to Judge Sidney H. Stein from Angela L. Dunning dated October 28, 2026. Document filed by Amazon.com, Inc.. (Attachments: # 1 Proposed Order on Amazon.com, Inc.'s Motion to Seal)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Dunning, Angela) (Entered: 10/28/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/981/1/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #982 — 2026-10-28
+
+***SEALED***DECLARATION of Angela L. Dunning in Support re: (56 in 1:26-cv-08892-SHS) LETTER MOTION to Seal addressed to Judge Sidney H. Stein from Angela L. Dunning dated October 28, 2026.. Document filed by Amazon.com, Inc.. (Attachments: # 1 Exhibit A - Proposed Redactions to Defendants' Response to Class Plaintiffs' Rule 56.1 Statement, # 2 Exhibit B - Proposed Redactions to Defendants' Response to News Plaintiffs' Rule 56.1 Statement, # 3 Exhibit C - Proposed Redactions to Defendant Microsoft Corporation's Opposition to Books Plaintiffs' Motion for Partial Summary Judgment, # 4 Exhibit D - Proposed Redactions to Class and News Plaintiffs' Response to OpenAI's Statement of Undisputed Material Facts in Support of its Motion for Summary Judgment, # 5 Exhibit E - Proposed Redactions to Defendant OpenAI, Inc.'s Opposition to Class Plaintiffs' Motion for Summary Judgment, # 6 Exhibit F - Proposed Redactions to Class Plaintiffs' Counterstatement of Material Facts in Opposition to OpenAI' …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/982/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #— — 2026-10-28
+
+***NOTICE TO ATTORNEY TO RE-FILE DOCUMENT - DEFICIENT DOCKET ENTRY ERROR. Notice to Attorney Brian Lawrence Frye to RE-FILE Document (1744 in 1:23-cv-11195-SHS-OTW, 33 in 1:26-cv-06966-SHS, 137 in 1:25-cv-09912-SHS, 50 in 1:26-cv-08082-SHS, 770 in 1:25-cv-04315-SHS-OTW, 976 in 1:24-cv-03285-SHS-OTW, 404 in 1:25-cv-03297-SHS-OTW, 842 in 1:24-cv-04872-SHS-OTW, 876 in 1:25-cv-03482-SHS-OTW, 143 in 1:25-cv-09904-SHS, 886 in 1:23-cv-10211-SHS-OTW, 1432 in 1:23-cv-08292-SHS-OTW, 167 in 1:25-cv-06286-SHS-OTW, 283 in 1:25-cv-03291-SHS-OTW, 331 in 1:25-cv-03483-SHS-OTW, 74 in 1:26-cv-05320-SHS, 659 in 1:24-cv-01515-SHS-OTW, 80 in 1:26-cv-01947-SHS, 464 in 1:24-cv-01514-SHS-OTW, 37 in 1:26-cv-07171-SHS, 2282 in 1:25-md-03143-SHS-OTW, 75 in 1:26-cv-02097-SHS, 143 in 1:26-cv-03625-SHS, 416 in 1:24-cv-00084-SHS-OTW, 54 in 1:26-cv-08892-SHS) PROPOSED LETTER MOTION to File Amicus Brief on Behalf of Neither Party addressed to Judge Sidney H. Stein from Brian L. Frye dated 10/28/2026. ERROR(S): No sign …(truncated)
+
+### 📄 Doc #979 — 2026-10-28
+
+RESPONSE to Motion re: (628 in 1:24-cv-01515-SHS-OTW, 2164 in 1:25-md-03143-SHS-OTW, 718 in 1:25-cv-04315-SHS-OTW, 939 in 1:24-cv-03285-SHS-OTW, 804 in 1:24-cv-04872-SHS-OTW, 1682 in 1:23-cv-11195-SHS-OTW) MOTION to Seal ., (2190 in 1:25-md-03143-SHS-OTW, 1693 in 1:23-cv-11195-SHS-OTW, 729 in 1:25-cv-04315-SHS-OTW) LETTER MOTION to Seal OpenAI's Opposition to Plaintiffs' MSJs addressed to Judge Sidney H. Stein from Caitlin Sinclaire Blythe, Allison S. Blanco, Thomas E. Gorman dated October 23, 2026. // NEWS PLAINTIFFS STATEMENT IN SUPPORT OF MAINTAINING UNDER SEAL PORTIONS OF DEFENDANTS OPPOSITION SUMMARY JUDGMENT BRIEFING AND RESPONSIVE RULE 56.1 STATEMENTS. Document filed by CNET MEDIA, INC., Everyday Health Media LLC, IGN Entertainment Inc., Mashable, Inc., Ziff Davis Inc., Ziff Davis, LLC, The New York Times Company, DP Media Network, LLC, Daily News LP, Northwest Publications, LLC, ORB Publishing, LLC, Orlando Sentinel Communications Company, LLC, San Jose Mercury-News, LLC, Sun-s …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/979/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #980 — 2026-10-28
+
+DECLARATION of Robyn Morris in Support re: (979 in 1:24-cv-03285-SHS-OTW, 2287 in 1:25-md-03143-SHS-OTW) Response to Motion,,,,,. Document filed by Chicago Tribune Company, LLC, DP Media Network, LLC, Daily News LP, Northwest Publications, LLC, ORB Publishing, LLC, Orlando Sentinel Communications Company, LLC, San Jose Mercury-News, LLC, Sun-sentinel Company, LLC. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:24-cv-03285-SHS-OTW.(Maisel, Jennifer) (Entered: 10/28/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/980/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #978 — 2026-10-28
+
+RESPONSE to Motion re: (1693 in 1:23-cv-11195-SHS-OTW, 2190 in 1:25-md-03143-SHS-OTW, 1391 in 1:23-cv-08292-SHS-OTW) LETTER MOTION to Seal OpenAI's Opposition to Plaintiffs' MSJs addressed to Judge Sidney H. Stein from Caitlin Sinclaire Blythe, Allison S. Blanco, Thomas E. Gorman dated October 23, 2026., (921 in 1:24-cv-03285-SHS-OTW, 2117 in 1:25-md-03143-SHS-OTW, 785 in 1:24-cv-04872-SHS-OTW, 1659 in 1:23-cv-11195-SHS-OTW) MOTION to Seal Portions of News Plaintiffs' Opposition Summary Judgment Briefing and Responsive Rule 56.1 Statements. . Document filed by Microsoft Corporation, Microsoft Corporation, Microsoft Corporation. (Attachments: # 1 Affidavit (Declaration of Lucky Vidmar))Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Briant, Jared) (Entered: 10/28/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/978/1/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #— — 2026-10-28
+
+Notice to Attorney to Re-File Document - Deficient Docket Entry Error
+
+### 📄 Doc #977 — 2026-10-28
+
+PROPOSED LETTER MOTION to File Amicus Brief On Behald of Neither Party addressed to Judge Sidney H. Stein from Brian L. Frye dated 10/28/2026. Document filed by Brian L Frye.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Frye, Brian) (Entered: 10/28/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/977/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #— — 2026-10-28
+
+Notice Regarding Pro Hac Vice Motion
+
+### 📄 Doc #976 — 2026-10-28
+
+FILING ERROR - DEFICIENT DOCKET ENTRY - PROPOSED LETTER MOTION to File Amicus Brief on Behalf of Neither Party addressed to Judge Sidney H. Stein from Brian L. Frye dated 10/28/2026. Document filed by Brian L Frye.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Frye, Brian) Modified on 10/28/2026 (db). (Entered: 10/28/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/976/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #— — 2026-10-26
+
+Notice Regarding Pro Hac Vice Motion
+
+### 📄 Doc #971 — 2026-10-24
+
+REDACTION to (2253 in 1:25-md-03143-SHS-OTW) Counter Statement to Rule 56.1,, Defendants' Joint Response to News Plaintiffs' Rule 56.1 Statement (Vol. I) by OAI Corporation, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI LLC, OpenAI OpCo, LLC, OpenAI Startup Fund GP I LLC, OpenAI Startup Fund I LP, OpenAI Startup Fund Management LLC(a Delaware limited liability company) (Attachments: # 1 Appendix Defendants' Joint Response to News Plaintiffs' Rule 56.1 Statement (Vol. II), # 2 Appendix Defendants' Joint Response to News Plaintiffs' Rule 56.1 Statement (Vol. III), # 3 Appendix Defendants' Joint Response to News Plaintiffs' Rule 56.1 Statement (Vol. IV))Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Gratz, Joseph) (Entered: 10/24/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/971/3/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #968 — 2026-10-24
+
+***SEALED***DECLARATION of Allison S. Blanco (Sealed Vol. 15) in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI OpCo LLC, OpenAI, Inc., OpenAI, LLC. (Attachments: # 1 Exhibit 281 - Tinter Tr, # 2 Exhibit 282 - Turley Tr, # 3 Exhibit 283 - Turley 30b6 Tr, # 4 Exhibit 284 - Turrentine Tr, # 5 Exhibit 285 - Usdan Tr, # 6 Exhibit 286 - Varvatos Tr, # 7 Exhibit 287 - Warren Tr, # 8 Exhibit 288 - Warren 30b6 Tr, # 9 Exhibit 289 - Weyl Tr, # 10 Exhibit 290 - Yang Tr)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2101 .(Blanco, Allison) (Entered: 10/24/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/968/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #969 — 2026-10-24
+
+***SEALED***DECLARATION of Allison S. Blanco (Sealed Vol. 13) in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI OpCo LLC, OpenAI, Inc., OpenAI, LLC. (Attachments: # 1 Exhibit 261 - Radford Tr, # 2 Exhibit 262 - Ramchandani 30b6 Tr, # 3 Exhibit 263 - Rao Tr, # 4 Exhibit 264 - Ribas Tr, # 5 Exhibit 265 - Richter 30b6 Tr, # 6 Exhibit 266 - Russinovich Tr, # 7 Exhibit 267 - Ryder 30b6 Tr, # 8 Exhibit 268 - Rynerson 30b6 Tr, # 9 Exhibit 269 - Schnider 30b6 Tr, # 10 Exhibit 270 - Schulman Tr)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2101 .(Graham, Margaret) (Entered: 10/24/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/969/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #970 — 2026-10-24
+
+***SEALED***DECLARATION of Allison S. Blanco (Sealed Vol. 16) in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI OpCo LLC, OpenAI, Inc., OpenAI, LLC. (Attachments: # 1 Exhibit 291 - Yuan Tr, # 2 Exhibit 292 - Norick Tr, # 3 Exhibit 293 - Stricchiola Tr, # 4 Exhibit 294 - Krein Rebuttal Rep, # 5 Exhibit 295 - Krein 2ndSupp Rep, # 6 Exhibit 296 - Goldstein SourceCode Rep, # 7 Exhibit 297 - Abib 30b1 Tr)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2101 .(Blanco, Allison) (Entered: 10/24/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/970/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #967 — 2026-10-23
+
+***SEALED***DECLARATION of Allison S. Blanco (Sealed Vol. 14) in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, OpenAI GP LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI Inc., OpenAI LLC, OpenAI OpCo LLC. (Attachments: # 1 Exhibit 271 - Shah Tr, # 2 Exhibit 272 - Sherrard 30b6 Tr, # 3 Exhibit 273 - Sherrard Tr, # 4 Exhibit 274 - Sherrard 30b6 Tr, # 5 Exhibit 275 - Sherwin Tr, # 6 Exhibit 276 - Shetty Tr, # 7 Exhibit 277 - Sohl 30b6 Tr, # 8 Exhibit 278 - Song Tr, # 9 Exhibit 279 - Song 30b6 Tr, # 10 Exhibit 280 - Sulzberger Tr)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2101 .(Graham, Margaret) (Entered: 10/24/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/967/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #947 — 2026-10-23
+
+AFFIDAVIT of Lisa T. Simpson in Opposition re: (1759 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment ., (1700 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by Microsoft Corporation. (Attachments: # 1 Exhibit 296 (FUS), # 2 Exhibit 297 (FUS), # 3 Exhibit 298 - Hwang Dep Excerpts (2026.01.22), # 4 Exhibit 299 (FUS), # 5 Exhibit 300 - Canel 48, # 6 Exhibit 301 (FUS), # 7 Exhibit 302 (FUS), # 8 Exhibit 303 (FUS), # 9 Exhibit 304 (FUS), # 10 Exhibit 305 (FUS), # 11 Exhibit 306 (FUS), # 12 Exhibit 307 (FUS), # 13 Exhibit 308 (FUS), # 14 Exhibit 309 (FUS), # 15 Exhibit 310 (FUS), # 16 Exhibit 311 (FUS), # 17 Exhibit 312 (FUS), # 18 Exhibit 313 (FUS), # 19 Exhibit 314 (FUS), # 20 Exhibit 315 (FUS), # 21 Exhibit 316 - Schiff Dep. Excerpts, # 22 Exhibit 317 (FUS), # 23 Exhibit 318 - Paino Dep. Ex. 21, # 24 Exhibit 319 (FUS), # 25 Exhibit 320 - Albu Dep. Excerpts, # 26 Exhibit 321 (FUS), # 27 Exhibit 322 (FUS), # 28 Exhibit 323 (FUS), # 29 Exhibit 324 (FUS), # 30 E …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/947/55/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #943 — 2026-10-23
+
+DECLARATION of Allison S. Blanco (Vol. 1) in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI OpCo LLC, OpenAI, Inc., OpenAI, LLC. (Attachments: # 1 Exhibit 1 - Degeratu Paper, # 2 Exhibit 2 - Amazon Lightsail, # 3 Exhibit 3 - What is RAG, # 4 Exhibit 4 - CJR The Intercept, # 5 Exhibit 12 - Drum QotD Greece, # 6 Exhibit 13 - Drum QotD Minimum Wage, # 7 Exhibit 14 - RevealNews Shark Fins, # 8 Exhibit 15 - RevealNews Schapiro Fresh Air, # 9 Exhibit 16 - RevealNews Cat Fight, # 10 Exhibit 17 - RevealNews Energy Capital, # 11 Exhibit 18 - CIR HTML, # 12 Exhibit 19 - RevealNews 33759, # 13 Exhibit 20 - RevealNews 33413, # 14 Exhibit 21 - RevealNews Running From The Cops, # 15 Exhibit 22 - RevealNews 55289, # 16 Exhibit 23 - RevealNews Russian War In Ukraine, # 17 Exhibit 24 - RevealNews Music of Seismic Activity in OK)Filed In Associated Cases: 1:25-md-03143-SHS-O …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/943/17/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #946 — 2026-10-23
+
+DECLARATION of Allison S. Blanco (Vol. 3) in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI OpCo LLC, OpenAI, Inc., OpenAI, LLC. (Attachments: # 1 Exhibit 101 - NYDN Newsrooms Close, # 2 Exhibit 102 - Introducing Gift Articles, # 3 Exhibit 103 - Orlando Sentinel Strike, # 4 Exhibit 104 - BANG Layoffs, # 5 Exhibit 105 - Downsizing With Dynamite, # 6 Exhibit 106 - VentureBeat Launches, # 7 Exhibit 120 - Bernie Sanders article, # 8 Exhibit 121 - Jana Winter joins Intercept, # 9 Exhibit 122 - Intercept notice from editors, # 10 Exhibit 129 - Daily News union article, # 11 Exhibit 130 - Daily News walkout article, # 12 Exhibit 132 - OpenAI Service Terms, # 13 Exhibit 134 - Intercept Running Out, # 14 Exhibit 136 - Carlini Memorization Article, # 15 Exhibit 138 - Times Publication List, # 16 Exhibit 147 - AI Crawlers Academic Article, # 17 Exhibit 149 - SoK Memor …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/946/18/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #944 — 2026-10-23
+
+DECLARATION of Allison S. Blanco (Vol. 2) in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI OpCo LLC, OpenAI, Inc., OpenAI, LLC. (Attachments: # 1 Exhibit 28 - MotherJones True Cost of Gun Violence, # 2 Exhibit 29 - MotherJones School of Shock, # 3 Exhibit 30 - Deposition Notice, # 4 Exhibit 87 - DNP Interrogatory Response, # 5 Exhibit 88 - Mother Jones FAQ, # 6 Exhibit 89 - Handling Web Search, # 7 Exhibit 90 - Berrian Sold, # 8 Exhibit 91 - Fair Contract Now, # 9 Exhibit 92 - ChatGPT Release Notes, # 10 Exhibit 93 - Model Release Notes, # 11 Exhibit 94 - Approach to Data, # 12 Exhibit 95 - GPT2 Follow Up, # 13 Exhibit 96 - OpenAI Leadership Update, # 14 Exhibit 97 - OpenAI LP, # 15 Exhibit 98 - Common Crawl FAQ, # 16 Exhibit 99 - Seized the Future, # 17 Exhibit 100 - Klippenstein Resignation)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Graham, …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/944/17/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #964 — 2026-10-23
+
+***SEALED***DECLARATION of Allison S. Blanco (Sealed Vol. 10) in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI OpCo LLC, OpenAI, Inc., OpenAI, LLC. (Attachments: # 1 Exhibit 231 - Lindsay Tr, # 2 Exhibit 232 - Loretto Tr, # 3 Exhibit 233 - Lown Tr, # 4 Exhibit 234 - Lown 30b6 Tr, # 5 Exhibit 235 - Lown 30b6 Tr, # 6 Exhibit 236 - Mann Tr, # 7 Exhibit 237 - Mayer Tr, # 8 Exhibit 238 - Melton Tr, # 9 Exhibit 239 - Miller Tr, # 10 Exhibit 240 - Monaco Tr)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2101 .(Graham, Margaret) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/964/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #965 — 2026-10-23
+
+***SEALED***DECLARATION of Allison S. Blanco (Sealed Vol. 12) in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI OpCo LLC, OpenAI, Inc., OpenAI, LLC. (Attachments: # 1 Exhibit 251 - Parakhin Tr, # 2 Exhibit 252 - Prisi 30b6 Tr, # 3 Exhibit 253 - Passos Tr, # 4 Exhibit 254 - Perlman 30b6 Tr, # 5 Exhibit 255 - Pine V1 30b6 Tr, # 6 Exhibit 256 - Pine V2 30b6 Tr, # 7 Exhibit 257 - Poferi Tr, # 8 Exhibit 258 - Poferi 30b6 Tr, # 9 Exhibit 259 - Procas Tr, # 10 Exhibit 260 - Pugh Tr)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2101 .(Graham, Margaret) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/965/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #966 — 2026-10-23
+
+***SEALED***DECLARATION of Allison S. Blanco (Sealed Vol. 11) in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI OpCo LLC, OpenAI, Inc., OpenAI, LLC. (Attachments: # 1 Exhibit 241 - Morris Mar 30b6 Tr, # 2 Exhibit 242 - Morris 30b1 Tr, # 3 Exhibit 243 - Morris Dec 30b6 Tr, # 4 Exhibit 244 - Murati Tr, # 5 Exhibit 245 - Nadella Tr, # 6 Exhibit 246 - Oh 30b6 Tr, # 7 Exhibit 247 - Oh Tr, # 8 Exhibit 248 - Long Tr, # 9 Exhibit 249 - Owen Tr, # 10 Exhibit 250 - Paino 30b6 Tr)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2101 .(Blanco, Allison) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/966/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #957 — 2026-10-23
+
+LETTER MOTION for Oral Argument re Microsoft's Oppositions to Books Plaintiffs and News Plaintiffs Motions for Partial Summary Judgment addressed to Judge Sidney H. Stein from Annette L. Hurst dated 10/23/2026. Document filed by Microsoft Corporation.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Hurst, Annette) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/957/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #958 — 2026-10-23
+
+***SEALED***DECLARATION of Allison S. Blanco (Sealed Vol. 1) in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI LLC, OpenAI OpCo LLC, OpenAI, Inc.. (Attachments: # 1 Exhibit 5 - MotherJones Sitemap, # 2 Exhibit 6 - RevealNews Sitemap, # 3 Exhibit 7 - Rolling Stone Email, # 4 Exhibit 8 - NewsMediaAlliance Membership Email, # 5 Exhibit 9 - May2024 Board Book Email, # 6 Exhibit 10 - May2024 Board Book, # 7 Exhibit 11 - March2024 Board Book, # 8 Exhibit 25 - Slipsheet [CIR 2020 to 2026 Trend Analysis], # 9 Exhibit 26 - MotherJones Web Traffic, # 10 Exhibit 27 - MotherJones SmartNews Content Feed Ad Servs Agreement, # 11 Exhibit 31 - Vultures Circle Article, # 12 Exhibit 32 - Copyright Office payment, # 13 Exhibit 33 - Employment records, # 14 Exhibit 34 - Editorial Review Presentation, # 15 Exhibit 35 - Content Analysis Presentation, # 16 Exhibit 36 - Freelance  …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/958/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #959 — 2026-10-23
+
+***SEALED***DECLARATION of Allison S. Blanco (Sealed Vol. 7) in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI LLC, OpenAI OpCo LLC, OpenAI, Inc.. (Attachments: # 1 Exhibit 201 - Gaffney Tr, # 2 Exhibit 202 - Gaggara Jan27 Tr, # 3 Exhibit 203 - Gaggara Jan28 Tr, # 4 Exhibit 204 - Gaggara Jan28 Tr, # 5 Exhibit 205 - Gates Tr, # 6 Exhibit 206 - Gates Tr, # 7 Exhibit 207 - Goldstein July31 Tr, # 8 Exhibit 208 - Gordon Tr, # 9 Exhibit 209 - Griffith Tr, # 10 Exhibit 210 - Hardiman Tr)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2101 .(Graham, Margaret) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/959/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #960 — 2026-10-23
+
+***SEALED***DECLARATION of Allison S. Blanco (Sealed Vol. 8) in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI OpCo LLC, OpenAI, Inc., OpenAI, LLC. (Attachments: # 1 Exhibit 211 - Harmonson Tr, # 2 Exhibit 212- Hecht Tr, # 3 Exhibit 213 - Heidecke Tr, # 4 Exhibit 214 - Huynh Tr, # 5 Exhibit 215- Ibrahim 30b1 Tr, # 6 Exhibit 216 - Ibrahim 30b6 Tr, # 7 Exhibit 217 - Jacobs 30b6 Feb12 Tr, # 8 Exhibit 218- Jacobs 30b1, # 9 Exhibit 219 - Jacobs 30b6 Feb13 Tr, # 10 Exhibit 220 - Joslin Tr)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2101 .(Graham, Margaret) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/960/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #962 — 2026-10-23
+
+***SEALED***DECLARATION of Allison S. Blanco (Sealed Vol. 9) in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI OpCo LLC, OpenAI, Inc., OpenAI, LLC. (Attachments: # 1 Exhibit 221 - Julien Tr, # 2 Exhibit 222 - Julien 30b6, # 3 Exhibit 223 - Koch Tr, # 4 Exhibit 224 - Korovesis Tr, # 5 Exhibit 225 - Krein Tr, # 6 Exhibit 226 - Krishnan Jul29 Tr, # 7 Exhibit 227 - Krishnan Jul30 Tr, # 8 Exhibit 228 - Levien Tr, # 9 Exhibit 229 - Liang Tr, # 10 Exhibit 230 - Lightcap Tr)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2101 .(Graham, Margaret) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/962/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #963 — 2026-10-23
+
+***SEALED***COUNTER STATEMENT TO (1742 in 1:25-md-03143-SHS-OTW) Rule 56.1 Statement. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI LLC, OpenAI OpCo LLC, OpenAI, Inc.. (Attachments: # 1 Appendix Defendants' Response to News Plaintiffs' Rule 56.1 Statement (Vol. II), # 2 Appendix Defendants' Response to News Plaintiffs' Rule 56.1 Statement (Vol. III), # 3 Appendix Defendants' Response to News Plaintiffs' Rule 56.1 Statement (Vol. IV))Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2101 .(Blanco, Allison) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/963/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #948 — 2026-10-23
+
+***SEALED***DECLARATION of Allison S. Blanco (Sealed Vol. 3) in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI OpCo LLC, OpenAI, Inc., OpenAI, LLC. (Attachments: # 1 Exhibit 71 - Search Presentation, # 2 Exhibit 72 - MNG Audience Projections, # 3 Exhibit 73 - MNG Audience Trends, # 4 Exhibit 74 - Sophi Email Thread, # 5 Exhibit 75 - MNG Consumer Experience Study, # 6 Exhibit 76 - Tribune Consumer Experience Study, # 7 Exhibit 77 - Churn Survey, # 8 Exhibit 78 - Chicago Tribune Author Chart, # 9 Exhibit 79 - GenAI Survey Results, # 10 Exhibit 80 - Ascend License, # 11 Exhibit 81 - MNG Digital Subscriber Study, # 12 Exhibit 82 - Tribune Digital Subscriber Study, # 13 Exhibit 83 - Subscriber Study Email, # 14 Exhibit 84 - Tribune Subscriber Survey 2023, # 15 Exhibit 85 - Newsbank License Amendment, # 16 Exhibit 86 - Circulation Profit Chart, # 17 Exhibit 107 - …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/948/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #949 — 2026-10-23
+
+***SEALED***AFFIDAVIT of Lisa T. Simpson in Opposition re: (1700 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment ., (1759 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by Microsoft Corporation. (Attachments: # 1 Exhibit 296 (FUS), # 2 Exhibit 297 (FUS), # 3 Exhibit 299 (FUS), # 4 Exhibit 301 (FUS), # 5 Exhibit 302 (FUS), # 6 Exhibit 303 (FUS), # 7 Exhibit 304 (FUS), # 8 Exhibit 305 (FUS), # 9 Exhibit 306 (FUS), # 10 Exhibit 307 (FUS), # 11 Exhibit 308 (FUS), # 12 Exhibit 309 (FUS), # 13 Exhibit 310 (FUS), # 14 Exhibit 312 (FUS), # 15 Exhibit 313 (FUS), # 16 Exhibit 314 (FUS), # 17 Exhibit 315 (FUS), # 18 Exhibit 317 (FUS), # 19 Exhibit 319 (FUS), # 20 Exhibit 321 (FUS), # 21 Exhibit 322 (FUS), # 22 Exhibit 323 (FUS), # 23 Exhibit 324 (FUS), # 24 Exhibit 325 (FUS), # 25 Exhibit 326 (FUS), # 26 Exhibit 327 (FUS), # 27 Exhibit 328 (FUS), # 28 Exhibit 329 (FUS), # 29 Exhibit 330 (FUS), # 30 Exhibit 331 (FUS), # 31 Exhibit 332 (FUS), # 32 Exhibit 333 (FUS), # …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/949/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #950 — 2026-10-23
+
+***SEALED***DECLARATION of Allison S. Blanco (Sealed Vol. 4) in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI LLC, OpenAI OpCo LLC, OpenAI, Inc.. (Attachments: # 1 Exhibit 116 - Sept 2024 Board Report, # 2 Exhibit 117 - May 2024 Board Report, # 3 Exhibit 118 - March 2025 Board Report, # 4 Exhibit 119 - Intercept 2024 Finances, # 5 Exhibit 123 - Intercept July 2023 report, # 6 Exhibit 124 - Intercept web performance, # 7 Exhibit 125 - Intercept notice of directors meeting, # 8 Exhibit 126 - Intercept communications documents, # 9 Exhibit 127 - Intercept October 2023 report, # 10 Exhibit 128 - Intercept 2023 income statement, # 11 Exhibit 131 - Online community emails, # 12 Exhibit 133 - Mitchell Rebuttal Expert Report, # 13 Exhibit 135 - OpenAI Microsoft JDCA, # 14 Exhibit 137 - Times Interrogatory Response, # 15 Exhibit 139 - Teacher Discussion Copyright A …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/950/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #951 — 2026-10-23
+
+MEMORANDUM OF LAW in Opposition re: (1700 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment . . Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Hurst, Annette) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/951/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #952 — 2026-10-23
+
+***SEALED***DECLARATION of Allison S. Blanco (Sealed Vol. 5) in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI LLC, OpenAI OpCo LLC, OpenAI, Inc.. (Attachments: # 1 Exhibit 153 - AI tool usage feedback, # 2 Exhibit 154 - Wolpin freelance agreement, # 3 Exhibit 155 - Kavountzis freelance agreement, # 4 Exhibit 156 - Hay freelance agreement, # 5 Exhibit 157 - Shields freelance agreement, # 6 Exhibit 158 - McKee independent contractor agreement, # 7 Exhibit 159 - Rosenblatt independent contractor agreement, # 8 Exhibit 160 - Carson independent contractor agreement, # 9 Exhibit 161 - Abib 30b6 Tr, # 10 Exhibit 162 - Allison Tr, # 11 Exhibit 163 - Altman Tr, # 12 Exhibit 164 - Amodei Tr, # 13 Exhibit 165 - Dan Anderson Tr, # 14 Exhibit 166 - Dan Anderson 30b6 Tr, # 15 Exhibit 167 - Julie Anderson Tr, # 16 Exhibit 168 - Bardeen Tr, # 17 Exhibit 169 - Bauerlein V1 …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/952/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #953 — 2026-10-23
+
+***SEALED*** MEMORANDUM OF LAW in Opposition re: (1700 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment . . Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTWMotion or Order to File Under Seal: 2164 .(Hurst, Annette) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/953/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #954 — 2026-10-23
+
+DECLARATION of Catherine Tucker in Opposition re: (1700 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Simpson, Lisa) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/954/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #955 — 2026-10-23
+
+***SEALED***DECLARATION of Catherine Tucker in Opposition re: (1700 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTWMotion or Order to File Under Seal: 2164 .(Simpson, Lisa) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/955/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #956 — 2026-10-23
+
+***SEALED***DECLARATION of Allison S. Blanco (Sealed Vol. 6) in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI OpCo LLC, OpenAI, Inc., OpenAI, LLC. (Attachments: # 1 Exhibit 178 - Buckingham V1 Tr, # 2 Exhibit 179 - Buckingham V2 Tr, # 3 Exhibit 180 - Burbach Tr, # 4 Exhibit 181 - Callison Burch Tr, # 5 Exhibit 182 - Canel Tr, # 6 Exhibit 183 - Chabel Tr, # 7 Exhibit 184 - Chess Tr, # 8 Exhibit 185 - Clark Tr, # 9 Exhibit 186 - Colacioppo Tr, # 10 Exhibit 187 - Cook Tr, # 11 Exhibit 188 - Dahlin Tr, # 12 Exhibit 189 - Deering Tr, # 13 Exhibit 190 - Delorey Tr, # 14 Exhibit 191 - DiPersio Tr, # 15 Exhibit 192 - Dolnick Tr, # 16 Exhibit 193 - Dominguez Tr, # 17 Exhibit 194 - Doree Tr, # 18 Exhibit 195 - Doree Tr, # 19 Exhibit 196 - Elward Tr, # 20 Exhibit 197 - Etzioni Tr, # 21 Exhibit 198 - Felix Tr, # 22 Exhibit 199 - Fortuona Tr, # 23 Exhibit 200 - Frumin  …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/956/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #945 — 2026-10-23
+
+***SEALED***DECLARATION of Allison S. Blanco (Sealed Vol. 2) in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI LLC, OpenAI OpCo LLC, OpenAI, Inc.. (Attachments: # 1 Exhibit 46 - Refinitiv Licensing Agreement, # 2 Exhibit 47 - Content Trend Presentation, # 3 Exhibit 48 - Licensing Email Thread, # 4 Exhibit 49 - Copyright Clearance Amendment Email, # 5 Exhibit 50 - West Services license, # 6 Exhibit 51 - Speciate AI license, # 7 Exhibit 52 - Magid freelancer agreement, # 8 Exhibit 53 - D'Antonio freelancer agreement, # 9 Exhibit 54 - Teufel Freelancer Agreement, # 10 Exhibit 55 - Denver Post Chat Thread, # 11 Exhibit 56 - DeLucca Freelancer Agreement, # 12 Exhibit 57 - Daily News Financials, # 13 Exhibit 58 - Microsoft License Agreement, # 14 Exhibit 59 - Carter Freelance Agreement, # 15 Exhibit 60 - Subscriber Survey, # 16 Exhibit 61 - MNTP Traffic Summary,  …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/945/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #939 — 2026-10-23
+
+MOTION to Seal . Document filed by Microsoft Corporation. (Attachments: # 1 Exhibit Declaration of Lucky Vidmar in Support)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Simpson, Lisa) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/939/1/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #940 — 2026-10-23
+
+***SEALED***DECLARATION of Taylor Berg-Kirkpatrick, Ph.D. in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment ., (1759 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI OpCo LLC, OpenAI, Inc., OpenAI, LLC. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2101 .(Graham, Margaret) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/940/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #941 — 2026-10-23
+
+***SEALED***DECLARATION of Nick Feamster, Ph.D. (News Decl) in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI OpCo LLC, OpenAI, Inc., OpenAI, LLC. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2101 .(Graham, Margaret) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/941/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #942 — 2026-10-23
+
+***SEALED***DECLARATION of Jonathan Borck, Ph.D in Opposition re: (1696 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI LLC, OpenAI OpCo LLC, OpenAI, Inc.. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2101 .(Graham, Margaret) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/942/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #931 — 2026-10-23
+
+DECLARATION of Ziff Davis's Expert Dr. Keith Waehrer in Opposition re: (1712 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims.. Document filed by CNET MEDIA, INC., Everyday Health Media LLC, IGN Entertainment Inc., Mashable, Inc., Ziff Davis Inc., Ziff Davis, LLC, Mashable, Inc.. (Attachments: # 1 Exhibit A - Rebuttal Expert Report of Dr. Keith Waehrer (filed under seal))Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Koonce, Lacy) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/931/1/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #932 — 2026-10-23
+
+DECLARATION of Davida Brook in Support re: (2119 in 1:25-md-03143-SHS-OTW) Memorandum of Law in Opposition to Motion,. Document filed by The New York Times Company. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Brook, Davida) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/932/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #933 — 2026-10-23
+
+FILING ERROR - DEFICIENT DOCKET ENTRY - (SEE DOCUMENT#942) ***SEALED***DECLARATION of Jonathan Borck, Ph.D in Opposition re: (1712 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims.. Document filed by OAI Corporation, OpenAI GP LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI Inc., OpenAI LLC, OpenAI OpCo LLC. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2101 .(Blanco, Allison) Modified on 10/26/2026 (lb). (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/933/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #934 — 2026-10-23
+
+DECLARATION of Robyn Morris in Support re: (921 in 1:24-cv-03285-SHS-OTW, 2117 in 1:25-md-03143-SHS-OTW) MOTION to Seal Portions of News Plaintiffs' Opposition Summary Judgment Briefing and Responsive Rule 56.1 Statements.. Document filed by Chicago Tribune Company, LLC, DP Media Network, LLC, Daily News LP, Northwest Publications, LLC, ORB Publishing, LLC, Orlando Sentinel Communications Company, LLC, San Jose Mercury-News, LLC, Sun-sentinel Company, LLC. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:24-cv-03285-SHS-OTW.(Lieberman, Steven) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/934/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #935 — 2026-10-23
+
+***SEALED***DECLARATION of James E Malackowski in Opposition re: (1712 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (587 in 1:25-cv-04315-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (1471 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases.. Document filed by CNET MEDIA, INC., Chicago Tribune Company, LLC, DP Media Network, LLC, Daily News LP, Everyday Health Media LLC, IGN Entertainment Inc., Mashable, Inc., Northwest Publications, LLC, ORB Publishing, LLC, Orlando Sentinel Communications Company, LLC, San Jose Mercury-News, LLC, Sun-sentinel Company, LLC, The New York Times Company, Ziff Davis Inc., Ziff Davis, LLC, Mashable, Inc.. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2101 .(Koonce, Lacy) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/935/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #936 — 2026-10-23
+
+DECLARATION of James E. Malackowski in Opposition re: (587 in 1:25-cv-04315-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (1471 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases., (1712 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims.. Document filed by CNET MEDIA, INC., Everyday Health Media LLC, IGN Entertainment Inc., Mashable, Inc., Ziff Davis Inc., Ziff Davis, LLC, Chicago Tribune Company, LLC, DP Media Network, LLC, Daily News LP, Northwest Publications, LLC, ORB Publishing, LLC, Orlando Sentinel Communications Company, LLC, San Jose Mercury-News, LLC, Sun-sentinel Company, LLC, Mashable, Inc., The New York Times Company, The New York Times Company. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:25-cv-04315-SHS-OTW.(Koonce, Lacy) (Entered: 10/23/20 …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/936/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #937 — 2026-10-23
+
+MEMORANDUM OF LAW in Support re: (1659 in 1:23-cv-11195-SHS-OTW, 785 in 1:24-cv-04872-SHS-OTW, 611 in 1:24-cv-01515-SHS-OTW, 921 in 1:24-cv-03285-SHS-OTW, 2117 in 1:25-md-03143-SHS-OTW, 699 in 1:25-cv-04315-SHS-OTW) MOTION to Seal Portions of News Plaintiffs' Opposition Summary Judgment Briefing and Responsive Rule 56.1 Statements. . Document filed by Chicago Tribune Company, LLC, DP Media Network, LLC, Daily News LP, Northwest Publications, LLC, ORB Publishing, LLC, Orlando Sentinel Communications Company, LLC, San Jose Mercury-News, LLC, Sun-sentinel Company, LLC, CNET MEDIA, INC., Everyday Health Media LLC, IGN Entertainment Inc., Mashable, Inc., Ziff Davis Inc., Ziff Davis, LLC, Mashable, Inc., The Center for Investigative Reporting, Inc., The Intercept Media, Inc., The New York Times Company, The New York Times Company. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Koonce, Lacy) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/937/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #926 — 2026-10-23
+
+FILING ERROR - DEFICIENT DOCKET ENTRY - (SEE DOCUMENT#940) ***SEALED***DECLARATION of Taylor Berg-Kirkpatrick, Ph.D. in Opposition re: (1712 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims., (1759 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment .. Document filed by OAI Corporation LLC, OpenAI GP LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI Inc., OpenAI LLC, OpenAI OpCo LLC. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2101 .(Blanco, Allison) Modified on 10/26/2026 (lb). (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/926/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #927 — 2026-10-23
+
+***SEALED*** RESPONSE to Motion re: (1712 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims. News Plaintiffs Counterstatement of Material Facts. Document filed by Daily News LP, Ziff Davis Inc., Ziff Davis, LLC, The Center for Investigative Reporting, Inc., The Intercept Media, Inc., The New York Times Company. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2117 .(Crosby, Ian) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/927/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #928 — 2026-10-23
+
+FILING ERROR - DEFICIENT DOCKET ENTRY - (SEE DOCUMENT#941) ***SEALED***DECLARATION of Nick Feamster, Ph.D. (News Decl) in Opposition re: (1712 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims.. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Group PBC, OpenAI OpCo LLC, OpenAI, Inc., OpenAI, LLC. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2101 .(Blanco, Allison) Modified on 10/26/2026 (lb). (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/928/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #929 — 2026-10-23
+
+RESPONSE to Motion re: (1712 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims. News Plaintiffs Counterstatement of Material Facts. Document filed by Ziff Davis Inc., Ziff Davis, LLC, Daily News LP, The Center for Investigative Reporting, Inc., The Intercept Media, Inc., The New York Times Company. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Crosby, Ian) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/929/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #930 — 2026-10-23
+
+***SEALED***DECLARATION of Ziff Davis's Expert Dr. Keith Waehrer in Opposition re: (1712 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims.. Document filed by CNET MEDIA, INC., Everyday Health Media LLC, IGN Entertainment Inc., Mashable, Inc., Ziff Davis Inc., Ziff Davis, LLC, Mashable, Inc.. (Attachments: # 1 Exhibit A Rebuttal Expert Report of Dr. Keith Waehrer (sealed))Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2101 .(Koonce, Lacy) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/930/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #922 — 2026-10-23
+
+MEMORANDUM OF LAW in Opposition re: (1712 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims. . Document filed by The New York Times Company. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Crosby, Ian) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/922/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #923 — 2026-10-23
+
+***SEALED*** MEMORANDUM OF LAW in Opposition re: (1712 in 1:25-md-03143-SHS-OTW) MOTION for Summary Judgment on News Plaintiffs' Claims. . Document filed by The New York Times Company. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 2117 .(Crosby, Ian) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/923/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #924 — 2026-10-23
+
+RESPONSE re: (1693 in 1:25-md-03143-SHS-OTW) Rule 56.1 Statement . Document filed by The New York Times Company. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Crosby, Ian) Modified on 10/27/2026 (db). As per ECF_ERROR Email Correspondence Received on 10/26/2026 @ 8:02pm. (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/924/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #925 — 2026-10-23
+
+***SEALED*** RESPONSE re: (1693 in 1:25-md-03143-SHS-OTW) Rule 56.1 Statement . Document filed by The New York Times Company. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTWMotion or Order to File Under Seal: 2117 .(Crosby, Ian) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/925/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #921 — 2026-10-23
+
+MOTION to Seal Portions of News Plaintiffs' Opposition Summary Judgment Briefing and Responsive Rule 56.1 Statements. Document filed by CNET MEDIA, INC., Chicago Tribune Company, LLC, DP Media Network, LLC, Daily News LP, Everyday Health Media LLC, IGN Entertainment Inc., Mashable, Inc., Northwest Publications, LLC, ORB Publishing, LLC, Orlando Sentinel Communications Company, LLC, San Jose Mercury-News, LLC, Sun-sentinel Company, LLC, The Center for Investigative Reporting, Inc., The Intercept Media, Inc., The New York Times Company, Ziff Davis Inc., Ziff Davis, LLC, Mashable, Inc., The New York Times Company.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Koonce, Lacy) (Entered: 10/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/921/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #920 — 2026-10-16
+
+REDACTION Second Updated News Plaintiffs' Motion for Summary Judgment by The Center for Investigative Reporting, Inc., Ziff Davis, LLC, Daily News LP, The New York Times Company, The Intercept Media, Inc.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Topic, Matthew) (Entered: 10/16/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/920/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #919 — 2026-10-16
+
+RESPONSE to Motion re: (1635 in 1:23-cv-11195-SHS-OTW, 2076 in 1:25-md-03143-SHS-OTW) MOTION to Intervene for Limited Purpose of Unsealing and Un-redacting Certain Documents. . Document filed by Daily News LP, Ziff Davis Inc., The Center for Investigative Reporting, Inc., The New York Times Company, The Intercept Media, Inc.. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Topic, Matthew) (Entered: 10/16/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/919/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #918 — 2026-10-15
+
+NOTICE of Regarding ECF No. 2083 Sealing Challenges re: (2083 in 1:25-md-03143-SHS-OTW) Memorandum of Law in Opposition to Motion,,. Document filed by The New York Times Company, The Center for Investigative Reporting, Inc., Daily News LP, Ziff Davis Inc., The Intercept Media, Inc.. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Topic, Matthew) (Entered: 10/15/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/918/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #917 — 2026-10-13
+
+AMENDED STIPULATED OMNIBUS SEALING ORDER FOR SUMMARY JUDGMENT AND DAUBERT BRIEFING: IT IS HEREBY ORDERED that sealing issues relating to summary judgment and Daubert briefing will be handled as follows: 1. The Parties may provisionally seal portions of briefing and exhibits (including expert reports and declarations) relating to Daubert briefing that contain or refer to material produced in this case that is designated Protected Discovery Material. 2. The Parties may provisionally seal exhibits ( or portions thereof) relating to summary judgment briefing (including expert reports and declarations) that contain or refer to material produced in this case that is designated Protected Discovery Material.7. Any response to any omnibus motion to seal shall be filed by January 20, 2027.8. By January 27, 2027, the Parties must publicly file any Provisionally SealedMaterial that no Party or third party moved to seal by January 13, 2027. 10. Nothing herein prevents any Party from challenging ano …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/917/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #914 — 2026-10-09
+
+REPLY MEMORANDUM OF LAW in Support re: (857 in 1:24-cv-03285-SHS-OTW, 1577 in 1:23-cv-11195-SHS-OTW, 1951 in 1:25-md-03143-SHS-OTW, 553 in 1:24-cv-01515-SHS-OTW, 722 in 1:24-cv-04872-SHS-OTW, 639 in 1:25-cv-04315-SHS-OTW) LETTER MOTION to Seal ECF 1728, 1742, 1848, 1868, 1702, 1694 addressed to Judge Sidney H. Stein from Caitlin Sinclaire Blythe, Thomas E. Gorman, Allison S. Blanco dated September 14, 2026. . Document filed by OAI Corporation, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI LLC, OpenAI OpCo, LLC, OpenAI Startup Fund GP I LLC, OpenAI Startup Fund I LP, OpenAI Startup Fund Management LLC(a Delaware limited liability company). (Attachments: # 1 Exhibit 1)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Blythe, Caitlin) (Entered: 10/09/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/914/1/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #915 — 2026-10-09
+
+***SEALED*** REPLY MEMORANDUM OF LAW in Support re: (857 in 1:24-cv-03285-SHS-OTW, 1577 in 1:23-cv-11195-SHS-OTW, 1951 in 1:25-md-03143-SHS-OTW, 553 in 1:24-cv-01515-SHS-OTW, 722 in 1:24-cv-04872-SHS-OTW, 639 in 1:25-cv-04315-SHS-OTW) LETTER MOTION to Seal ECF 1728, 1742, 1848, 1868, 1702, 1694 addressed to Judge Sidney H. Stein from Caitlin Sinclaire Blythe, Thomas E. Gorman, Allison S. Blanco dated September 14, 2026. . Document filed by OAI Corporation, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI LLC, OpenAI OpCo, LLC, OpenAI Startup Fund GP I LLC, OpenAI Startup Fund I LP, OpenAI Startup Fund Management LLC(a Delaware limited liability company). (Attachments: # 1 Exhibit 1)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.Motion or Order to File Under Seal: 1951 .(Blythe, Caitlin) (Entered: 10/09/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/915/daily-news-lp-v-microsoft-corporation/)
+
+### 📄 Doc #912 — 2026-10-09
+
+REPLY to Response to Motion re: (1689 in 1:25-md-03143-SHS-OTW, 1470 in 1:23-cv-11195-SHS-OTW, 785 in 1:24-cv-03285-SHS-OTW, 645 in 1:24-cv-04872-SHS-OTW) MOTION to Seal . (Reply to News Plaintiffs' Combined Opposition to OpenAI and Microsoft's Request to Seal Certain Material in News Plaintiffs' Combined Summary Judgment Brief). Document filed by Microsoft Corporation, Microsoft Corporation, Microsoft Corporation. Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:23-cv-11195-SHS-OTW, 1:24-cv-03285-SHS-OTW, 1:24-cv-04872-SHS-OTW.(Briant, Jared) (Entered: 10/09/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68484432/912/daily-news-lp-v-microsoft-corporation/)
 
 <details>
-<summary>已過濾的 23 筆程序性 entries（點擊展開）</summary>
+<summary>已過濾的 15 筆程序性 entries（點擊展開）</summary>
 
-- **Doc #904** (2026-09-24): CERTIFICATE OF SERVICE of Declaration and Exhibits [doc. no. 2063] served on All Parties on 9/24/26. Service was accepted by Email pursuant to service agreement. Document filed by OAI Corporation, LLC…
-- **Doc #903** (2026-09-24): CERTIFICATE OF SERVICE of [Unredacted] Memorandum of Law in Support of Defendants Rule 702 Motion to Exclude Expert Testimony, and [Unredacted] Declaration of On Amir, Ph.D. in Support of Defendants R…
-- **Doc #886** (2026-09-17): CERTIFICATE OF SERVICE of ECF (2010) on September 17, 2026. Document filed by OAI Corporation, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI LLC, OpenAI OpCo, LLC, Op…
-- **Doc #860** (2026-09-14): CERTIFICATE OF SERVICE of ECF (1952) on September 14, 2026. Document filed by OAI Corporation, OAI Corporation, LLC, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI LLC…
-- **Doc #861** (2026-09-14): NOTICE OF APPEARANCE by Marc Holden Axelbaum on behalf of Benjamin Chess. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Axelbaum, Marc) (Entered: 09/14/2026)
-- **Doc #862** (2026-09-14): NOTICE OF APPEARANCE by Marc Holden Axelbaum on behalf of Ermira Murati. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Axelbaum, Marc) (Entered: 09/14/2026)
-- **Doc #852** (2026-09-09): CERTIFICATE OF SERVICE of ***SEALED***DECLARATION of Annette L. Hurst in Support re: (1473 in 1:23-cv-11195-SHS-OTW) MOTION for Summary Judgment in News Plaintiffs' Consolidated Cases., (777 in 1:23-c…
-- **Doc #850** (2026-09-04): CERTIFICATE OF SERVICE of sealed filings in support of Microsoft's Motion for Summary Judgment in the News Plaintiffs' Consolidated Cases served on Attorneys for Plaintiff The New York Times Company; …
-- **Doc #835** (2026-09-04): CERTIFICATE OF SERVICE of Defendants' Memorandum in Support of Motion for Summary Judgment and Declarations of Defendants' Experts Chris Callison-Burch, Taylor Berg-Kirkpatrick, Nick Feamster, and Avi…
-- **Doc #815** (2026-09-04): CERTIFICATE OF SERVICE of Sealed version of Declaration of Barbara Frederiksen-Cross served on The Intercept Media, Inc., The Center for Investigative Reporting, The New York Times, Daily News Plainti…
-- **Doc #776** (2026-08-14): CERTIFICATE OF SERVICE of ECF 1672 on August 13, 2026. Document filed by OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI Foundation, OpenAI GP LLC, OpenAI GP, LLC, OpenAI Global LLC…
-- **Doc #764** (2026-08-05): ORDER FOR ADMISSION PRO HAC VICE granting (1190) Motion for Isaac S. Behnawa to Appear Pro Hac Vice in case 1:23-cv-08292-SHS-OTW; granting (758) Motion for Isaac S. Behnawa to Appear Pro Hac Vice in …
-- **Doc #759** (2026-07-16): CERTIFICATE OF SERVICE of ECF (1643) on July 16, 2026. Document filed by OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI GP LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Global, L.…
-- **Doc #752** (2026-07-16): ORDER FOR ADMISSION PRO HAC VICE granting (1193) Motion for Johnathan J. Vaknin to Appear Pro Hac Vice in case 1:23-cv-08292-SHS-OTW; granting (761) Motion for Johnathan J. Vaknin to Appear Pro Hac Vi…
-- **Doc #748** (2026-07-13): AMENDED MOTION for Johnathan J. Vaknin to Appear Pro Hac Vice Filing fee $ 200.00, receipt number NYSDC-33120648. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by…
-- **Doc #—** (2026-07-13): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. (1193 in 1:23-cv-08292-SHS-OTW, 761 in 1:23-cv-10211-SHS-OTW, 1626 in 1:25-md-03143-SHS-OTW, 616 in 1:24-cv-04872-SHS-OTW, 748 in 1:24-c…
-- **Doc #—** (2026-07-13): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. (615 in 1:24-cv-04872-SHS-OTW, 43 in 1:26-cv-02097-SHS, 440 in 1:24-cv-01514-SHS-OTW, 306 in 1:25-cv-03483-SHS-OTW, 144 in 1:25-cv-06286…
-- **Doc #747** (2026-07-10): MOTION for Johnathan J. Vaknin to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number NYSDC-33120648. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Micro…
-- **Doc #—** (2026-07-07): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. (614 in 1:24-cv-04872-SHS-OTW, 746 in 1:24-cv-03285-SHS-OTW, 1190 in 1:23-cv-08292-SHS-OTW, 1425 in 1:23-cv-11195-SHS-OTW, 1615 in 1:25-…
-- **Doc #746** (2026-07-07): MOTION for Isaac S. Behnawa to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number NYSDC-33097478. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Microsof…
-- **Doc #745** (2026-07-02): CERTIFICATE OF SERVICE of ECF 1611 on July 2, 2026. Document filed by OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI GP LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Global, L.L.C…
-- **Doc #731** (2026-06-03): ORDER FOR ADMISSION PRO HAC VICE granting (1017) Motion for Ana Mendez-Villamil to Appear Pro Hac Vice in case 1:23-cv-08292-SHS-OTW; granting (667) Motion for Ana Mendez-Villamil to Appear Pro Hac Vi…
-- **Doc #719** (2026-05-05): CERTIFICATE OF SERVICE of Microsoft's Sealed Letter Response to News Plaintiffs' Letter Motion to Compel Microsoft to Product User Metrics Data for new Copilot {Dkt No. 1534) served on NEWS PLAINTIFFS…
+- **Doc #987** (2026-10-29): MOTION for Kevin R. Amer to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number NYSDC-33689454. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by News/Media …
+- **Doc #—** (2026-10-29): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. (288 in 1:25-cv-03291-SHS-OTW, 148 in 1:25-cv-09904-SHS, 59 in 1:26-cv-08892-SHS, 776 in 1:25-cv-04315-SHS-OTW, 42 in 1:26-cv-07171-SHS,…
+- **Doc #—** (2026-10-29): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. (2296 in 1:25-md-03143-SHS-OTW) MOTION for Laura K. Oswell to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number NYSDC-33686551. …
+- **Doc #—** (2026-10-29): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. (665 in 1:24-cv-01515-SHS-OTW, 147 in 1:25-cv-09904-SHS, 775 in 1:25-cv-04315-SHS-OTW, 37 in 1:26-cv-06966-SHS, 84 in 1:26-cv-01947-SHS,…
+- **Doc #984** (2026-10-28): MOTION for Laura K. Oswell to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number NYSDC-33686551. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Khosla Ve…
+- **Doc #983** (2026-10-28): MOTION for Brendan P. Cullen to Appear Pro Hac Vice . Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Khosla Ventures, LLC. (Attachments: # 1 Affidavit in Suppor…
+- **Doc #—** (2026-10-28): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. (2279 in 1:25-md-03143-SHS-OTW, 1742 in 1:23-cv-11195-SHS-OTW, 768 in 1:25-cv-04315-SHS-OTW, 840 in 1:24-cv-04872-SHS-OTW, 974 in 1:24-c…
+- **Doc #974** (2026-10-27): MOTION for Lucy Grace D. Noyola to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number NYSDC-33678257. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Asso…
+- **Doc #975** (2026-10-27): MOTION for John F. Bash to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number NYSDC-33679675. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Rick Santoru…
+- **Doc #—** (2026-10-26): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. (973 in 1:24-cv-03285-SHS-OTW, 52 in 1:26-cv-08892-SHS, 141 in 1:26-cv-03625-SHS, 881 in 1:23-cv-10211-SHS-OTW, 78 in 1:26-cv-01947-SHS,…
+- **Doc #973** (2026-10-26): MOTION for Anna B. Chauvet to Appear Pro Hac Vice . Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by A.I. Progress, Inc.. (Attachments: # 1 Affidavit of Anna B. C…
+- **Doc #972** (2026-10-24): CERTIFICATE OF SERVICE of Defendants' Joint Counter Statement to News Plaintiffs' 56.1 Statement, the Declaration of Allison S. Blanco and sealed exhibits thereto, and expert declarations in support o…
+- **Doc #961** (2026-10-23): CERTIFICATE OF SERVICE of Sealed versions of Opposition to News Plaintiffs' Partial Motion for Summary Judgment and supporting materials served on Attorneys for Plaintiff The New York Times Company; A…
+- **Doc #938** (2026-10-23): NOTICE OF APPEARANCE by Matthew Carl Berntsen on behalf of A.I. Progress, Inc.. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Berntsen, Matthew) (Entered: 10/23/2026)
+- **Doc #916** (2026-10-09): CERTIFICATE OF SERVICE of ECF 2097 on October 9, 2026. Document filed by OAI Corporation, OpenAI Foundation, OpenAI GP, LLC, OpenAI Global, LLC, OpenAI Group PBC, OpenAI LLC, OpenAI OpCo, LLC, OpenAI …
 
 </details>
 
 ---
 
-*產生時間：2026-10-01 01:23 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:31 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

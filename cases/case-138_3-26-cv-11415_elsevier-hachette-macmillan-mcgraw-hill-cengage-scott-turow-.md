@@ -1,6 +1,6 @@
 # Case 138 — Elsevier Inc. v. Meta Platforms, Inc.
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:48 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 02:08 UTC
 
 ---
 
@@ -13,7 +13,7 @@
 | Court | District Court, N.D. California (`cand`) |
 | Judge Assigned | Vince Chhabria |
 | Date Filed | 2026-10-05 |
-| Date Last Filing | 2026-10-29 |
+| Date Last Filing | 2026-11-30 |
 | Cause | 17:101 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Both |
@@ -33,11 +33,67 @@
 
 - ⚠️ Court 可能不一致：dashboard 寫「N.D. Cal. 4:26-cv-11415（2026/10/6 自 S.D.N.Y. 1:26-cv-03689 移轉；caption：Elsevier Inc. v. Meta Platforms, Inc.）」，CourtListener 為「N.D. California」
 - ⚠️ Judge 可能不一致：dashboard 寫「待分派（移轉前：S.D.N.Y. P. Kevin Castel 法官）」，CourtListener 為「Vince Chhabria」
-- ⚠️ Dashboard progress **落後 175 天**：dashboard 最新日期 2026-05-07，CourtListener 最後 entry 2026-10-29——建議查看新近 entries 並補充 progress
+- ⚠️ Dashboard progress **落後 207 天**：dashboard 最新日期 2026-05-07，CourtListener 最後 entry 2026-11-30——建議查看新近 entries 並補充 progress
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：85 筆／**已過濾程序性 entries**：107 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：91 筆／**已過濾程序性 entries**：109 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #— — 2026-11-30
+
+Case Referred to Magistrate Judge for Discovery
+
+### 📄 Doc #177 — 2026-11-25
+
+Order on Stipulation
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74936906/177/elsevier-inc-v-meta-platforms-inc/)
+
+### 📄 Doc #175 — 2026-11-25
+
+Order on Stipulation
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74936906/175/elsevier-inc-v-meta-platforms-inc/)
+
+### 📄 Doc #176 — 2026-11-25
+
+Order Referring Case to Magistrate Judge for Discovery
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74936906/176/elsevier-inc-v-meta-platforms-inc/)
+
+### 📄 Doc #174 — 2026-11-23
+
+Stipulation without Proposed Order
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74936906/174/elsevier-inc-v-meta-platforms-inc/)
+
+### 📄 Doc #173 — 2026-11-20
+
+Stipulation and Proposed Order
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74936906/173/elsevier-inc-v-meta-platforms-inc/)
+
+### 📄 Doc #172 — 2026-11-06
+
+Transcript
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74936906/172/elsevier-inc-v-meta-platforms-inc/)
+
+### 📄 Doc #— — 2026-11-02
+
+Case Management Conference - Further AND Case Management Conference - Initial AND ~Util - Set Deadlines/Hearings AND ~Util - Teleconference Zoom
+
+### 📄 Doc #165 — 2026-11-02
+
+TRANSCRIPT ORDER for proceedings held on 10/29/2026 before Judge Vince Chhabria by Cengage Learning Inc., Elsevier Inc, Hachette Book Group, Inc, Macmillan Publishing Group, LLC d/b/a Macmillan Publishers, McGraw Hill LLC, S.C.R.I.B.E., Inc., Scott Turow, for Court Reporter Marla Knox. (Liles, Abigail) (Filed on 11/2/2026) (Entered: 11/02/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74936906/165/elsevier-inc-v-meta-platforms-inc/)
+
+### 📄 Doc #166 — 2026-10-29
+
+Minute Entry for proceedings held before Judge Vince Chhabria: Further Case Management Conference held via Zoom on 10/29/2026 in case 3:23-cv-03417-VC; 3:25-cv-09579-VC; 3:26-cv-02333-VC; 3:26-cv-03725-VC; :26-cv-04053-VC; 3:26-cv-06793-VC. Initial Case Management Conference held via Zoom on 10/29/2026 in case 3:26-cv-11415-VC; 3:26-cv-11420-VC; 3:26-cv-12126-VC; 3:26-cv-12115-VC. Court denies without prejudice Sullivan plaintiffs' motion to appoint interim lead counsel. Court revokes Boies Schiller's status as interim class counsel in the Kadrey case. Court will revisit appointment of interim class counsel. Court deems the parties to have requested that the cases be related: 3:26-cv-12100-LJC Winspear et al. v. Meta Platforms, Inc., 3:26-cv-12131-CRB Reno et al v. Meta Platforms, Inc., and 5:26-cv-12137-BLF Levine et al v. Meta Platforms, Inc. Court orders the cases related. Court issues an Order to Show Cause as to why the five recently filed individual cases should not be dismissed  …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74936906/166/elsevier-inc-v-meta-platforms-inc/)
 
 ### 📄 Doc #157 — 2026-10-27
 
@@ -473,6 +529,12 @@ CASE OPENING INITIAL ASSIGNMENT NOTICE: The above-entitled action is assigned to
 
 ***NOTICE TO ATTORNEY REGARDING CIVIL CASE OPENING STATISTICAL ERROR CORRECTION: Notice to attorney Matthew Jan Oppenheim. The following case opening statistical information was erroneously selected/entered: Arbitration code v (Voluntary);. The following correction(s) have been made to your case entry: the Arbitration code has been deleted;. (jgo)
 
+### 📄 Doc #1 — 2026-05-05
+
+COMPLAINT against Meta Platforms, Inc., Mark Zuckerberg. (Filing Fee $ 405.00, Receipt Number ANYSDC-32797950)Document filed by Scott Turow, Hachette Book Group, Inc., S.C.R.I.B.E., Inc., Cengage Learning, Inc., Elsevier Inc., Macmillan Publishing Group, LLC d/b/a Macmillan Publishers, McGraw Hill LLC. (Attachments: # 1 Exhibit A - Sample Works).(Oppenheim, Matthew) (Entered: 05/05/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74936906/1/1/elsevier-inc-v-meta-platforms-inc/)
+
 ### 📄 Doc #11 — 2026-05-05
 
 RULE 7.1 CORPORATE DISCLOSURE STATEMENT. No Corporate Parent. Document filed by S.C.R.I.B.E., Inc., Scott Turow..(Oppenheim, Matthew) (Entered: 05/05/2026)
@@ -491,39 +553,14 @@ RULE 7.1 CORPORATE DISCLOSURE STATEMENT. Identifying Corporate Parent Macmillan 
 
 [CourtListener 連結](https://www.courtlistener.com/docket/74936906/9/elsevier-inc-v-meta-platforms-inc/)
 
-### 📄 Doc #8 — 2026-05-05
-
-RULE 7.1 CORPORATE DISCLOSURE STATEMENT. Identifying Corporate Parent Louis Hachette Group, Other Affiliate Bollore SE for Hachette Book Group, Inc.. Document filed by Hachette Book Group, Inc...(Oppenheim, Matthew) (Entered: 05/05/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/74936906/8/elsevier-inc-v-meta-platforms-inc/)
-
-### 📄 Doc #7 — 2026-05-05
-
-RULE 7.1 CORPORATE DISCLOSURE STATEMENT. Identifying Corporate Parent Cengage Learning Holdings II, Inc., Corporate Parent Cengage Learning Holdco, Inc., Other Affiliate KKR Credit Advisors (US) LLC, Other Affiliate KKR & Co. Inc., Other Affiliate Apollo Global Management, Inc., Other Affiliate AP X Bright Holdings, L.P. for Cengage Learning, Inc.. Document filed by Cengage Learning, Inc...(Oppenheim, Matthew) (Entered: 05/05/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/74936906/7/elsevier-inc-v-meta-platforms-inc/)
-
-### 📄 Doc #6 — 2026-05-05
-
-RULE 7.1 CORPORATE DISCLOSURE STATEMENT. Identifying Corporate Parent Elsevier STM Inc., Corporate Parent RELX plc, Corporate Parent RELX Inc., Corporate Parent Elsevier Holdings Inc. for Elsevier Inc.. Document filed by Elsevier Inc...(Oppenheim, Matthew) (Entered: 05/05/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/74936906/6/elsevier-inc-v-meta-platforms-inc/)
-
-### 📄 Doc #3 — 2026-05-05
-
-AO 121 FORM COPYRIGHT - NOTICE OF SUBMISSION BY ATTORNEY. AO 121 Form Copyright for case opening submitted to court for review. (Attachments: # 1 Exhibit A - Sample Works).(Oppenheim, Matthew) (Entered: 05/05/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/74936906/3/elsevier-inc-v-meta-platforms-inc/)
-
-### 📄 Doc #1 — 2026-05-05
-
-COMPLAINT against Meta Platforms, Inc., Mark Zuckerberg. (Filing Fee $ 405.00, Receipt Number ANYSDC-32797950)Document filed by Scott Turow, Hachette Book Group, Inc., S.C.R.I.B.E., Inc., Cengage Learning, Inc., Elsevier Inc., Macmillan Publishing Group, LLC d/b/a Macmillan Publishers, McGraw Hill LLC. (Attachments: # 1 Exhibit A - Sample Works).(Oppenheim, Matthew) (Entered: 05/05/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/74936906/1/elsevier-inc-v-meta-platforms-inc/)
-
 <details>
-<summary>已過濾的 107 筆程序性 entries（點擊展開）</summary>
+<summary>已過濾的 109 筆程序性 entries（點擊展開）</summary>
 
+- **Doc #167** (2026-11-02): Order by Judge Vince Chhabria granting 160 Motion for Pro Hac Vice as to Chris Ryder. (bxs, COURT STAFF) (Filed on 11/2/2026) (Entered: 11/02/2026)
+- **Doc #168** (2026-11-02): Order by Judge Vince Chhabria granting 161 Motion for Pro Hac Vice as to Kyle Smith. (bxs, COURT STAFF) (Filed on 11/2/2026) (Entered: 11/02/2026)
+- **Doc #169** (2026-11-02): Order by Judge Vince Chhabria granting 162 Motion for Pro Hac Vice as to Karen Dunn. (bxs, COURT STAFF) (Filed on 11/2/2026) (Entered: 11/02/2026)
+- **Doc #170** (2026-11-02): Order by Judge Vince Chhabria granting 163 Motion for Pro Hac Vice as to Meryl Governski. (bxs, COURT STAFF) (Filed on 11/2/2026) (Entered: 11/02/2026)
+- **Doc #171** (2026-11-02): Order by Judge Vince Chhabria granting 164 Motion for Pro Hac Vice as to Jessica Phillips. (bxs, COURT STAFF) (Filed on 11/2/2026) (Entered: 11/02/2026)
 - **Doc #164** (2026-10-29): MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22589744.) Filing fee previously paid on 10/14/2026 filed by Meta Platforms, Inc.. (Attachments: # 1 Certificate/Pr…
 - **Doc #163** (2026-10-29): MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22589712.) Filing fee previously paid on 10/14/2026 filed by Meta Platforms, Inc.. (Attachments: # 1 Certificate/Pr…
 - **Doc #162** (2026-10-29): MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22589533.) Filing fee previously paid on 10/14/2026 filed by Meta Platforms, Inc.. (Attachments: # 1 Certificate/Pr…
@@ -555,9 +592,9 @@ COMPLAINT against Meta Platforms, Inc., Mark Zuckerberg. (Filing Fee $ 405.00, R
 - **Doc #129** (2026-10-21): MOTION for leave to appear in Pro Hac Vice of Megan Bannigan ( Filing fee $ 328, receipt number ACANDC-22620912.) filed by Cengage Learning Inc., Elsevier Inc, Hachette Book Group, Inc, Macmillan Publ…
 - **Doc #130** (2026-10-21): MOTION for leave to appear in Pro Hac Vice of James J Pastore, Jr ( Filing fee $ 328, receipt number ACANDC-22621175.) filed by Cengage Learning Inc., Elsevier Inc, Hachette Book Group, Inc, Macmillan…
 - **Doc #131** (2026-10-21): MOTION for leave to appear in Pro Hac Vice of Zachary H. Saltzman ( Filing fee $ 328, receipt number ACANDC-22621292.) filed by Cengage Learning Inc., Elsevier Inc, Hachette Book Group, Inc, Macmillan…
-- **Doc #126** (2026-10-16): ORDER by Judge Haywood S. Gilliam, Jr. GRANTING 122 Motion for Pro Hac Vice for Matthew J. Oppenheim. Docket No. 107 TERMINATED, Refiled as Docket No. 122 . (ndr, COURT STAFF) (Filed on 10/16/2026) (E…
-- **Doc #127** (2026-10-16): ORDER by Judge Haywood S. Gilliam, Jr. GRANTING 123 Motion for Pro Hac Vice for Jeffrey M. Gould. Docket No. 108 TERMINATED, Refiled as Docket No. 123 . (ndr, COURT STAFF) (Filed on 10/16/2026) (Enter…
-- **Doc #128** (2026-10-16): ORDER by Judge Haywood S. Gilliam, Jr. GRANTING 124 Motion for Pro Hac Vice for Derek William Loeser. Docket No. 109 TERMINATED, Refiled as Docket No. 124 .(ndr, COURT STAFF) (Filed on 10/16/2026) (En…
+- **Doc #126** (2026-10-16): ORDER  by Judge Haywood S. Gilliam, Jr. GRANTING  122   Motion for Pro Hac Vice for Matthew J. Oppenheim.  Docket No.  107  TERMINATED, Refiled as Docket No.  122 .  (ndr, COURT STAFF) (Filed on 10/16…
+- **Doc #127** (2026-10-16): ORDER  by Judge Haywood S. Gilliam, Jr. GRANTING  123   Motion for Pro Hac Vice  for Jeffrey M. Gould.  Docket No.  108  TERMINATED, Refiled as Docket No.  123 .    (ndr, COURT STAFF) (Filed on 10/16/…
+- **Doc #128** (2026-10-16): ORDER  by Judge Haywood S. Gilliam, Jr. GRANTING  124   Motion for Pro Hac Vice for Derek William Loeser. Docket No.  109   TERMINATED, Refiled as Docket No.  124 .(ndr, COURT STAFF) (Filed on 10/16/2…
 - **Doc #124** (2026-10-15): MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22568396.) Filing fee previously paid on 10/08/2026 filed by Cengage Learning Inc., Elsevier Inc, Hachette Book Gro…
 - **Doc #123** (2026-10-15): MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22568353.) Filing fee previously paid on 10/8/2026 filed by Cengage Learning Inc., Elsevier Inc, Hachette Book Grou…
 - **Doc #122** (2026-10-15): MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22567778.) Filing fee previously paid on 10/8/2026 filed by Cengage Learning Inc., Elsevier Inc, Hachette Book Grou…
@@ -628,12 +665,9 @@ COMPLAINT against Meta Platforms, Inc., Mark Zuckerberg. (Filing Fee $ 405.00, R
 - **Doc #17** (2026-05-07): ORDER granting 12 Motion for Jeffrey Gould to Appear Pro Hac Vice (HEREBY ORDERED by Judge P. Kevin Castel)(Text Only Order) (Nacanther, Florence) (Entered: 05/07/2026)
 - **Doc #—** (2026-05-05): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 12 MOTION for Jeffrey Gould to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-32800201. Motion and supporting papers t…
 - **Doc #12** (2026-05-05): MOTION for Jeffrey Gould to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-32800201. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Cengage Le…
-- **Doc #5** (2026-05-05): REQUEST FOR ISSUANCE OF SUMMONS as to Mark Zuckerberg, re: 1 Complaint,. Document filed by Cengage Learning, Inc., Elsevier Inc., Hachette Book Group, Inc., Macmillan Publishing Group, LLC d/b/a Macmi…
-- **Doc #4** (2026-05-05): REQUEST FOR ISSUANCE OF SUMMONS as to Meta Platforms, Inc., re: 1 Complaint,. Document filed by Cengage Learning, Inc., Elsevier Inc., Hachette Book Group, Inc., Macmillan Publishing Group, LLC d/b/a …
-- **Doc #2** (2026-05-05): CIVIL COVER SHEET filed..(Oppenheim, Matthew) (Entered: 05/05/2026)
 
 </details>
 
 ---
 
-*產生時間：2026-11-01 01:48 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 02:08 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

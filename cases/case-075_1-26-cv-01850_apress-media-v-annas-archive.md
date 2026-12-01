@@ -1,6 +1,6 @@
 # Case 75 — Apress Media, LLC v. Anna's Archive
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:36 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:50 UTC
 
 ---
 
@@ -46,7 +46,7 @@ Minute Entry for proceedings held before Judge Jed S. Rakoff: Default Hearing he
 
 ### 📄 Doc #25 — 2026-05-19
 
-DEFAULT JUDGMENT :  IT IS HEREBY ORDERED, ADJUDGED, AND DECREED: 1. Plaintiffs' Motion for Default Judgment is GRANTED. 2. Judgment is hereby granted in Plaintiffs' favor and against Defendants on Plaintiffs' claim for direct copyrigh t infringement. 4. Defendants are hereby ordered to pay each of the 13 Plaintiffs statutory damages for  willful copyright infringement pursuant to 17 U.S.C. § 504(c)(2), in the amount of $150,000.00 for each of the 10 Works in Suit owned b y that Plaintiff listed on Exhibit A to the Complaint, for a total of $1,500,000 ($19,500,000 collectively for all Plaintiffs). 5. Pursuant to 17 U.S.C. § 503(b ): a. Defendants shall immediately destroy all copies of any work owned or  controlled by any Plaintiff ("Work") that it obtained without authorization from that Plaintiff, or any portion( s) thereof in any form; and  as further set forth in this Order.  The Court shall retain  jurisdiction of this matter for purp oses of enforcing the terms of this Judgment, a …(truncated)
+DEFAULT JUDGMENT : IT IS HEREBY ORDERED, ADJUDGED, AND DECREED: 1. Plaintiffs' Motion for Default Judgment is GRANTED. 2. Judgment is hereby granted in Plaintiffs' favor and against Defendants on Plaintiffs' claim for direct copyright infringement. 4. Defendants are hereby ordered to pay each of the 13 Plaintiffs statutory damages for willful copyright infringement pursuant to 17 U.S.C. § 504(c)(2), in the amount of $150,000.00 for each of the 10 Works in Suit owned by that Plaintiff listed on Exhibit A to the Complaint, for a total of $1,500,000 ($19,500,000 collectively for all Plaintiffs). 5. Pursuant to 17 U.S.C. § 503(b ): a. Defendants shall immediately destroy all copies of any work owned or controlled by any Plaintiff ("Work") that it obtained without authorization from that Plaintiff, or any portion( s) thereof in any form; and as further set forth in this Order. The Court shall retain jurisdiction of this matter for purposes of enforcing the terms of this Judgment, and to ent …(truncated)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72372770/25/apress-media-llc-v-annas-archive/)
 
@@ -116,7 +116,7 @@ AFFIDAVIT OF SERVICE. Anna's Archive served on 4/7/2026, answer due 4/28/2026; D
 
 ### 📄 Doc #15 — 2026-04-07
 
-ORDER  re:  11     MOTION  to Serve Defendants by Electronic Means. filed by   Pearson  Education, Inc.,   Hachette Book Group, Inc.,   Bedford, Freeman & Worth Publishing Group, LLC,    Macmillan Publishing Group, LLC,   John Wiley & Sons, I nc.,   Penguin Random House LLC,   Cengage   Learning, Inc.,   Taylor & Francis Group LLC,   HarperCollins Publishers L.L.C.,   Simon and Schuster,  LLC,   McGraw Hill LLC,   Apress Media, LLC,   Elsevier Inc. Plaintiffs in this action have filed a   motion to serve defendants by electronic means, ECF No. 11,  as well as a Case Status Update setting forth a proposed schedule, ECF No. 13. Defendants have not  been served, and no counsel for any defendant has yet appeared. For substantially the rea sons stated in plaintiffs' memorandum of law, ECF No. 11-1, the Court  hereby grants plaintiffs' motion to serve defendants by electronic means and hereby authorizes such  service.  The Court hereby sets the following schedule: (1) plaintif fs are directe …(truncated)
+ORDER re: 11 MOTION to Serve Defendants by Electronic Means. filed by Pearson Education, Inc., Hachette Book Group, Inc., Bedford, Freeman & Worth Publishing Group, LLC, Macmillan Publishing Group, LLC, John Wiley & Sons, Inc., Penguin Random House LLC, Cengage Learning, Inc., Taylor & Francis Group LLC, HarperCollins Publishers L.L.C., Simon and Schuster, LLC, McGraw Hill LLC, Apress Media, LLC, Elsevier Inc. Plaintiffs in this action have filed a motion to serve defendants by electronic means, ECF No. 11, as well as a Case Status Update setting forth a proposed schedule, ECF No. 13. Defendants have not been served, and no counsel for any defendant has yet appeared. For substantially the reasons stated in plaintiffs' memorandum of law, ECF No. 11-1, the Court hereby grants plaintiffs' motion to serve defendants by electronic means and hereby authorizes such service. The Court hereby sets the following schedule: (1) plaintiffs are directed to serve defendants by electronic means and to …(truncated)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72372770/15/apress-media-llc-v-annas-archive/)
 
@@ -285,4 +285,4 @@ RULE 7.1 CORPORATE DISCLOSURE STATEMENT. Identifying Corporate Parent Springer N
 
 ---
 
-*產生時間：2026-11-01 01:36 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:50 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

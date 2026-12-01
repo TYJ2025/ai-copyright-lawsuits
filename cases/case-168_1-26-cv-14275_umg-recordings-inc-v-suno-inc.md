@@ -1,6 +1,6 @@
 # Case 168 — UMG Recordings, Inc. v. Suno, Inc.
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:52 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 02:14 UTC
 
 ---
 
@@ -13,7 +13,7 @@
 | Court | District Court, D. Massachusetts (`mad`) |
 | Judge Assigned | F. Dennis Saylor IV |
 | Date Filed | 2026-09-18 |
-| Date Last Filing | 2026-10-30 |
+| Date Last Filing | 2026-11-30 |
 | Cause | 17:101 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -27,17 +27,69 @@
 > - Court=D. Mass.
 > - Judge=F. Dennis Saylor IV
 > - Status=active
-> - Progress=2026-09-18 起訴，繫屬中。
+> - Progress=2026-09-18 起訴，繫屬中。 【2026/11/14】UMG／Sony 具狀反對 Suno 全案停審請求，主張停審恐使案件凍結至 2028 年，提出折衷方案容許就新模型與授權談判先行證據開示。
 
 **自動比對結果：**
 
 - ✅ Court 一致：dashboard 寫「D. Mass.」，CourtListener 為「D. Massachusetts」
 - ✅ Judge 一致：dashboard 寫「F. Dennis Saylor IV」，CourtListener 為「F. Dennis Saylor IV」
-- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-10-30
+- ℹ️ Dashboard progress 略落後 16 天：dashboard 最新日期 2026-11-14，CourtListener 最後 entry 2026-11-30
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：14 筆／**已過濾程序性 entries**：27 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：23 筆／**已過濾程序性 entries**：27 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #44 — 2026-11-30
+
+STATEMENT OF COUNSEL of Mariah N. Rivera re [39] MOTION to Seal by Alamo Records, LLC, Arista Music, Arista Records, LLC, LaFace Records, LLC, Records Label, LLC, Sony Music Entertainment, Sony Music Entertainment US Latin, LLC, Ultra Records, LLC, Volcano Entertainment III, LLC, Zomba Recording LLC. (Attachments: (1) Affidavit of Mariah Rivera in Support of Plaintiff Sony Music Entertainment's Statement in Partial Support of and Partial Opposition to Suno's Motion for Impoundment, (2) Affidavit of Tara Bruh in Support of Plaintiff Sony Music Entertainment's Statement in Partial Support of and Partial Opposition to Suno's Motion for Impoundment, (3) Exhibit 1 (Tara Bruh Deposition Transcript)[REDACTED])(Rivera, Mariah)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74812464/44/3/umg-recordings-inc-v-suno-inc/)
+
+### 📄 Doc #43 — 2026-11-25
+
+DECLARATION re [42] Reply to Response to Motion // Declaration of Brittany N. Lovejoy in Support of Reply Memorandum of Law in Support of Motion to Stay by Suno, Inc.. (Attachments: (1) Exhibit A, (2) Exhibit B, (3) Exhibit C, (4) Exhibit D, (5) Exhibit E, (6) Exhibit F)(Lovejoy, Brittany)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74812464/43/6/umg-recordings-inc-v-suno-inc/)
+
+### 📄 Doc #42 — 2026-11-25
+
+REPLY to Response to [30] MOTION to Stay filed by Suno, Inc.. (Lovejoy, Brittany)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74812464/42/umg-recordings-inc-v-suno-inc/)
+
+### 📄 Doc #— — 2026-11-25
+
+Order on Motion for Leave to File Document
+
+### 📄 Doc #41 — 2026-11-25
+
+District Judge F. Dennis Saylor, IV: ELECTRONIC ORDER entered granting [38] MOTION for Leave to File Reply in Support of Motion to Stay. (MMM)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74812464/41/umg-recordings-inc-v-suno-inc/)
+
+### 📄 Doc #40 — 2026-11-20
+
+AFFIDAVIT of Ivana Dukanovic in Support re [39] MOTION to Seal filed by Suno, Inc.. (Dukanovic, Ivana)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74812464/40/umg-recordings-inc-v-suno-inc/)
+
+### 📄 Doc #39 — 2026-11-20
+
+MOTION to Seal by Suno, Inc..(Dukanovic, Ivana)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74812464/39/umg-recordings-inc-v-suno-inc/)
+
+### 📄 Doc #38 — 2026-11-20
+
+MOTION for Leave to File Reply in Support of Motion to Stay by Suno, Inc.. (Attachments: (1) Exhibit A - Proposed Reply, (2) Exhibit B - Proposed Declaration in Support)(Lovejoy, Brittany)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74812464/38/2/umg-recordings-inc-v-suno-inc/)
+
+### 📄 Doc #37 — 2026-11-13
+
+Opposition re 30 MOTION to Stay filed by Alamo Records, LLC, Arista Music, Arista Records, LLC, Capitol Records, LLC, LaFace Records, LLC, Records Label, LLC, Sony Music Entertainment, Sony Music Entertainment US Latin, LLC, UMG Recordings, Inc., Ultra Records, LLC, Volcano Entertainment III, LLC, Zomba Recording LLC. (Attachments: # 1 Affidavit of Rajan S. Trehan in Support of Plaintiffs' Opposition to Motion to Stay, # 2 Exhibit A - B. Lovejoy Feb. 13, 2026 Email, # 3 Exhibit B - M. Rivera July 27, 2026 Email, # 4 Exhibit C - I. Dukanovic Oct. 23, 2026 Email)(Kaba, Moez) (Entered: 11/13/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74812464/37/4/umg-recordings-inc-v-suno-inc/)
 
 ### 📄 Doc #32 — 2026-10-30
 
@@ -148,4 +200,4 @@ REPORT on the filing of copyright case. (Attachments: # 1 Exhibit A). (FGD) (Ent
 
 ---
 
-*產生時間：2026-11-01 01:52 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 02:14 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

@@ -1,6 +1,6 @@
 # Case 63 — Lyon v. Adobe Inc.
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:31 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:43 UTC
 
 ---
 
@@ -13,7 +13,7 @@
 | Court | District Court, N.D. California (`cand`) |
 | Judge Assigned | Jacqueline Scott Corley |
 | Date Filed | 2025-12-16 |
-| Date Last Filing | 2026-10-06 |
+| Date Last Filing | 2026-11-11 |
 | Cause | 17:501 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -33,11 +33,17 @@
 
 - ✅ Court 一致：dashboard 寫「N.D. Cal.」，CourtListener 為「N.D. California」
 - ✅ Judge 一致：dashboard 寫「Jacqueline Scott Corley」，CourtListener 為「Jacqueline Scott Corley」
-- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-10-06
+- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-11-11
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：67 筆／**已過濾程序性 entries**：18 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：68 筆／**已過濾程序性 entries**：18 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #69 — 2026-11-11
+
+Notice (Other)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72046160/69/lyon-v-adobe-inc/)
 
 ### 📄 Doc #68 — 2026-10-06
 
@@ -433,4 +439,4 @@ COMPLAINT with Jury Demand (No Process) against Adobe Inc. ( Filing fee $ 405, r
 
 ---
 
-*產生時間：2026-11-01 01:31 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:43 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

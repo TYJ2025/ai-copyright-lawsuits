@@ -1,6 +1,6 @@
 # Case 100 — Reddit, Inc. v. SerpApi LLC
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:47 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 02:05 UTC
 
 ---
 
@@ -14,7 +14,7 @@
 | Judge Assigned | Paul A. Engelmayer |
 | Judge Referred | Gabriel W. Gorenstein |
 | Date Filed | 2025-10-22 |
-| Date Last Filing | 2026-10-29 |
+| Date Last Filing | 2026-11-24 |
 | Cause | 17:1201 Digital Millennium Copyright Act |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Both |
@@ -34,11 +34,115 @@
 
 - ✅ Court 一致：dashboard 寫「S.D.N.Y.」，CourtListener 為「S.D. New York」
 - ✅ Judge 一致：dashboard 寫「Paul A. Engelmayer」，CourtListener 為「Paul A. Engelmayer」
-- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-10-29
+- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-11-24
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：152 筆／**已過濾程序性 entries**：48 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：155 筆／**已過濾程序性 entries**：45 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #— — 2026-11-24
+
+Sealed Document
+
+### 📄 Doc #201 — 2026-11-23
+
+ORDER granting  199  Letter Motion for Extension of Time to File. SO ORDERED.. (Signed by Judge Paul A. Engelmayer on 11/23/2026)    (jca)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71720563/201/reddit-inc-v-serpapi-llc/)
+
+### 📄 Doc #202 — 2026-11-23
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71720563/202/reddit-inc-v-serpapi-llc/)
+
+### 📄 Doc #— — 2026-11-23
+
+Notice Regarding Pro Hac Vice Motion
+
+### 📄 Doc #200 — 2026-11-23
+
+Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71720563/200/reddit-inc-v-serpapi-llc/)
+
+### 📄 Doc #199 — 2026-11-20
+
+LETTER MOTION for Extension of Time to File either Amended Counterclaim or letter on previously-filed opposition addressed to Judge Paul A. Engelmayer from Joshua L. Simmons dated November 20, 2026. Document filed by SerpApi LLC..(Simmons, Joshua) (Entered: 11/20/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71720563/199/reddit-inc-v-serpapi-llc/)
+
+### 📄 Doc #— — 2026-11-19
+
+Notice Regarding Pro Hac Vice Motion
+
+### 📄 Doc #— — 2026-11-19
+
+Notice Regarding Deficient Motion to Appear Pro Hac Vice
+
+### 📄 Doc #191 — 2026-11-16
+
+ORDER granting 132 Motion to Withdraw. The unopposed motion to withdraw is hereby granted. The Clerk of Court is respectfully directed to terminate the motion at Docket 132. so ordered. (Signed by Judge Paul A. Engelmayer on 11/16/2026) (jca) (Entered: 11/16/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71720563/191/reddit-inc-v-serpapi-llc/)
+
+### 📄 Doc #190 — 2026-11-13
+
+NOTICE of supplemental authority. Document filed by Oxylabs UAB. (Attachments: # 1 Exhibit A - Google LLC v. SerpApi LLC Decision).(Cassidy, Kate) (Entered: 11/13/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71720563/190/1/reddit-inc-v-serpapi-llc/)
+
+### 📄 Doc #187 — 2026-11-13
+
+LETTER addressed to Judge Paul A. Engelmayer from Eric MacMichael dated November 13, 2026 re: Court's November 10, 2026 Order (ECF No. 186). Document filed by Perplexity AI, Inc...(MacMichael, Eric) (Entered: 11/13/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71720563/187/reddit-inc-v-serpapi-llc/)
+
+### 📄 Doc #188 — 2026-11-13
+
+LETTER addressed to Judge Paul A. Engelmayer from Nathaniel P. T. Read dated November 13, 2026 re: Motion to Withdraw by Keker, Van Nest & Peters LLP. Document filed by Perplexity AI, Inc...(Read, Nathaniel) (Entered: 11/13/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71720563/188/reddit-inc-v-serpapi-llc/)
+
+### 📄 Doc #185 — 2026-11-10
+
+MEMO ENDORSEMENT on re: 184 Notice (Other), filed by Perplexity AI, Inc. ENDORSEMENT: The Clerk of Court is respectfullydirected to terminate the motion atDocket 126. (Signed by Judge Paul A. Engelmayer on 11/10/2026) (tro) (Entered: 11/10/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71720563/185/reddit-inc-v-serpapi-llc/)
+
+### 📄 Doc #186 — 2026-11-10
+
+ORDER: On September 11, 2026, Perplexity AI, Inc. ("Perplexity") filed a motion to authorize Proskauer Rose LLP ("Proskauer") to appear as its counsel. Dkt. 126. On September 15, 2026, Keker, Van Nest & Peters LLP ("the Firm") filed a motion to withdraw as counsel of record for Perplexity in this action. Dkt. 132. On September 21, 2026, the Court reserved ruling on the motion to withdraw pending a determination whether Proskauer would be permitted to appear. Dkt. 138. Today, Perplexity withdrew its motion to authorize Proskauer to appear. Dkt. 184. The Court directs the Firm to notify the Court, in a filing on the docket of this case due Friday, November 13, 2026, whether it maintains its motion to withdraw. In the event that the Firm still intends to withdraw, the Court gives Perplexity until November 20, 2026 to file a response to the motion to withdraw. All deadlines in this case remain as set. SO ORDERED. (Signed by Judge Paul A. Engelmayer on 11/10/2026) (jca) (Entered: 11/10/2026 …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71720563/186/reddit-inc-v-serpapi-llc/)
+
+### 📄 Doc #184 — 2026-11-10
+
+NOTICE of Withdrawal of Motion for an Order Authorizing Proskauer Rose LLP To Appear as Counsel re: 126 MOTION to Authorize Proskauer Rose LLP to Appear as Counsel for Defendant Perplexity AI, Inc.. Document filed by Perplexity AI, Inc...(Read, Nathaniel) (Entered: 11/10/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71720563/184/reddit-inc-v-serpapi-llc/)
+
+### 📄 Doc #183 — 2026-11-09
+
+ORDER: It is therefore hereby ORDERED that, by November 23, 2206, SerpApi shall either file an amended counterclaim or a letter to the Court stating that it stands on the opposition that it previously filed. No further opportunities to amend will ordinarily be granted. If SerpApi does amend, by December 14, 2026, Reddit shall: (1) file an answer; (2) file a new motion to dismiss; or (3) file a letter on the docket stating that Reddit relies on the previously filed motion to dismiss. If SerpAPI elects instead to stand on its opposition, Reddit' s reply shall be due two weeks later, by December 7, 2026. SO ORDERED. (Motions due by 12/14/2026., Replies due by 12/7/2026.) (Signed by Judge Paul A. Engelmayer on 11/9/2026) (jca) (Entered: 11/09/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71720563/183/reddit-inc-v-serpapi-llc/)
+
+### 📄 Doc #— — 2026-11-09
+
+Minute Entry for proceedings held before Judge Paul A. Engelmayer: Status Conference held on 11/9/2026. Plaintiff's counsel present. Court reporter present. (ajs)
+
+### 📄 Doc #— — 2026-11-09
+
+Status Conference
+
+### 📄 Doc #— — 2026-11-06
+
+Status Conference
+
+### 📄 Doc #— — 2026-11-05
+
+Minute Entry for proceedings held before Judge Paul A. Engelmayer: Status Conference held on 11/5/2026. Interested party (Proskauer) attorneys present. Court reporter present. (ajs)
 
 ### 📄 Doc #182 — 2026-10-29
 
@@ -54,19 +158,19 @@ ORDER:   The Court has reviewed the materials submitted by the law firm of Prosk
 
 ### 📄 Doc #181 — 2026-10-28
 
-Order on Motion for Extension of Time to File Response/Reply
+ORDER granting 179 Letter Motion for Extension of Time to File Response/Reply. GRANTED. SO ORDERED Replies due by 11/9/2026. (Signed by Judge Paul A. Engelmayer on 10/28/2026) (jca) (Entered: 10/28/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/71720563/181/reddit-inc-v-serpapi-llc/)
 
 ### 📄 Doc #179 — 2026-10-27
 
-Extension of Time to File Response/Reply
+LETTER MOTION for Extension of Time to File Response/Reply as to 144 MOTION to Dismiss SerpApi LLC's Counterclaims. addressed to Judge Paul A. Engelmayer from William A. Maher dated October 27, 2026. Document filed by Reddit, Inc...(Maher, William) (Entered: 10/27/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/71720563/179/reddit-inc-v-serpapi-llc/)
 
 ### 📄 Doc #178 — 2026-10-23
 
-Memorandum of Law in Opposition to Motion
+MEMORANDUM OF LAW in Opposition re: 144 MOTION to Dismiss SerpApi LLC's Counterclaims. . Document filed by SerpApi LLC..(Homrig, Jeffrey) (Entered: 10/23/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/71720563/178/reddit-inc-v-serpapi-llc/)
 
@@ -84,7 +188,7 @@ LETTER MOTION to Reopen re ECF 173, 175 - Request for Clarification of the Court
 
 ### 📄 Doc #175 — 2026-10-20
 
-ORDER : On October 19, 2026, this Court ordered Perplexity AI, Inc. ("Perplexity")  and the law firm of Proskauer Rose LLP ("Proskauer") to produce certain materials germane to the  pending motion to authorize Proskauer to repres ent Perplexity this litigation. Dkt. 173  ("Production Order"). By letter later yesterday, Perplexity asked that the Court narrow the  Production Order as potentially overbroad, in light of the large number of documents responsive to the  o rder as formulated. Perplexity's observation is well taken. The Court accordingly narrows the Production Order in the manner below (changes noted in boldface). (And as further set forth  herein.) SO ORDERED.    (Signed by Judge Paul A. Engelmayer on 10/20/2026)   (jca)
+ORDER : On October 19, 2026, this Court ordered Perplexity AI, Inc. ("Perplexity") and the law firm of Proskauer Rose LLP ("Proskauer") to produce certain materials germane to the pending motion to authorize Proskauer to represent Perplexity this litigation. Dkt. 173 ("Production Order"). By letter later yesterday, Perplexity asked that the Court narrow the Production Order as potentially overbroad, in light of the large number of documents responsive to the order as formulated. Perplexity's observation is well taken. The Court accordingly narrows the Production Order in the manner below (changes noted in boldface). (And as further set forth herein.) SO ORDERED. (Signed by Judge Paul A. Engelmayer on 10/20/2026) (jca) (Entered: 10/20/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/71720563/175/reddit-inc-v-serpapi-llc/)
 
@@ -96,7 +200,7 @@ LETTER MOTION to Reopen re: 173 Order,,,,, Seeking to Narrow Production Order or
 
 ### 📄 Doc #173 — 2026-10-19
 
-ORDER :  In the interest of enabling the Court to promptly resolve the pending motion, these  materials are to be produced to the Court by hand, at 40 Centre Street, by Monday, October 26, 2026. The Court asks that the producing party (Proskauer or  Perplexity) supply it-for each request-with two chronologically organized and tabbed binders of the responsive materials. Each binder is to include a cover sheet identifying and briefly describing each document contained therein, with corresponding t ab references. Upon review of these materials, the Court will promptly determine whether it requires any additional evidence before ruling on the motion. Along with its production, each party is to submit a declaration stating whether it contends the  production is privileged, in whole or part, from disclosure to any party to this litigation, and if so, to identify the operative privilege and its scope, including its temporal scope. The Court, finally, directs that Proskauer and Perplexity not  …(truncated)
+ORDER : In the interest of enabling the Court to promptly resolve the pending motion, these materials are to be produced to the Court by hand, at 40 Centre Street, by Monday, October 26, 2026. The Court asks that the producing party (Proskauer or Perplexity) supply it-for each request-with two chronologically organized and tabbed binders of the responsive materials. Each binder is to include a cover sheet identifying and briefly describing each document contained therein, with corresponding tab references. Upon review of these materials, the Court will promptly determine whether it requires any additional evidence before ruling on the motion. Along with its production, each party is to submit a declaration stating whether it contends the production is privileged, in whole or part, from disclosure to any party to this litigation, and if so, to identify the operative privilege and its scope, including its temporal scope. The Court, finally, directs that Proskauer and Perplexity not coord …(truncated)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/71720563/173/reddit-inc-v-serpapi-llc/)
 
@@ -200,7 +304,7 @@ CIVIL CASE MANAGEMENT PLAN AND SCHEDULING ORDER: All parties do not consent to c
 
 ### 📄 Doc #161 — 2026-10-01
 
-ORDER terminating  147   Letter Motion to Stay. At today's conference, the Court resolved plaintiff Reddit, Inc.'s motion to stay discovery unique to defendant SerpApi's antitrust counterclaims pending the Court's resolution of Reddit's motion to dismiss those claims. See Dkt. 147. The Court grants the motion and respectfully directs the Clerk of Court to terminate the motion pending at docket 147. SO ORDERED.  (Signed by Judge Paul A. Engelmayer on 10/1/2026)    (jjc)
+ORDER terminating 147 Letter Motion to Stay. At today's conference, the Court resolved plaintiff Reddit, Inc.'s motion to stay discovery unique to defendant SerpApi's antitrust counterclaims pending the Court's resolution of Reddit's motion to dismiss those claims. See Dkt. 147. The Court grants the motion and respectfully directs the Clerk of Court to terminate the motion pending at docket 147. SO ORDERED. (Signed by Judge Paul A. Engelmayer on 10/1/2026) (jjc) (Entered: 10/01/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/71720563/161/reddit-inc-v-serpapi-llc/)
 
@@ -222,7 +326,7 @@ MEMO ENDORSEMENT on re: 155 Letter filed by Oxylabs UAB. ENDORSEMENT: GRANTED. S
 
 ### 📄 Doc #158 — 2026-10-01
 
-ORDER granting  148  Letter Motion to Seal. On September 25, 2026, this Court received  Proskauer Rose LLP's motion for leave to file confidential materials under seal. Dkt. 148. The Court GRANTS this motion. SO ORDERED.     (Signed by Judge Paul A. Engelmayer on 10/1/2026)    (jca)
+ORDER granting 148 Letter Motion to Seal. On September 25, 2026, this Court received Proskauer Rose LLP's motion for leave to file confidential materials under seal. Dkt. 148. The Court GRANTS this motion. SO ORDERED. (Signed by Judge Paul A. Engelmayer on 10/1/2026) (jca) (Entered: 10/01/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/71720563/158/reddit-inc-v-serpapi-llc/)
 
@@ -794,111 +898,31 @@ MEMORANDUM OF LAW in Support re: 45 MOTION to Dismiss Complaint. . Document file
 
 [CourtListener 連結](https://www.courtlistener.com/docket/71720563/46/reddit-inc-v-serpapi-llc/)
 
-### 📄 Doc #47 — 2026-01-02
-
-LETTER addressed to Judge Paul A. Engelmayer from Jessica L. Falk dated January 2, 2026 re: Request for Oral Argument. Document filed by SerpApi LLC..(Falk, Jessica) (Entered: 01/02/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71720563/47/reddit-inc-v-serpapi-llc/)
-
-### 📄 Doc #49 — 2026-01-02
-
-MOTION to Dismiss Complaint. Document filed by Perplexity AI, Inc.. Responses due by 2/20/2026.(MacMichael, Eric) (Entered: 01/02/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71720563/49/reddit-inc-v-serpapi-llc/)
-
-### 📄 Doc #50 — 2026-01-02
-
-MEMORANDUM OF LAW in Support re: 49 MOTION to Dismiss Complaint. . Document filed by Perplexity AI, Inc...(MacMichael, Eric) (Entered: 01/02/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71720563/50/reddit-inc-v-serpapi-llc/)
-
-### 📄 Doc #51 — 2026-01-02
-
-LETTER MOTION for Oral Argument addressed to Judge Paul A. Engelmayer from Eric H. MacMichael dated January 2, 2026. Document filed by Perplexity AI, Inc...(MacMichael, Eric) (Entered: 01/02/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71720563/51/reddit-inc-v-serpapi-llc/)
-
-### 📄 Doc #44 — 2025-12-18
-
-STIPULATION FOR SUBSTITUTION OF COUNSEL: IT IS HEREBY STIPULATED AND AGREED, by and between the undersigned counsel and Defendant Perplexity AI, Inc. ("Perplexity") pursuant to Rule 1.4 of the Local Rules of the U.S. District Courts for the Southern and Eastern Districts of New York, that Eric H. MacMichael, Sharif E. Jacob, Benjamin D. Rothstein, and Christina Lee of Keker, Van Nest & Peters LLP be substituted as counsel of record for Perplexity in the above-captioned matter in place of Nathaniel P. T. Read of N. Read & Co. PLLC. Mr. Read respectfully requests that he be removed from the Court's ECF service list. Incoming counsel does not intend to seek modification of any existing deadlines or dates for court appearances in this action. IT IS FURTHER STIPULATED AND AGREED that all notices given or required to be given, and all papers filed or required to be served in the above-captioned matter, should henceforth be provided to and served upon counsel at the addresses set forth below: …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71720563/44/reddit-inc-v-serpapi-llc/)
-
-### 📄 Doc #42 — 2025-12-17
-
-ORDER granting 41 Letter Motion for Extension of Time to Answer re 1 Complaint.GRANTED. SO ORDERED. SerpApi LLC answer due 1/2/2026. (Signed by Judge Paul A. Engelmayer on 12/17/2025) (tg) (Entered: 12/17/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71720563/42/reddit-inc-v-serpapi-llc/)
-
-### 📄 Doc #41 — 2025-12-16
-
-SECOND LETTER MOTION for Extension of Time to File Answer or Otherwise Respond to Complaint addressed to Judge Paul A. Engelmayer from Jessica L. Falk dated December 16, 2025. Document filed by SerpApi LLC..(Falk, Jessica) (Entered: 12/16/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71720563/41/reddit-inc-v-serpapi-llc/)
-
-### 📄 Doc #— — 2025-12-12
-
-Notice Regarding Pro Hac Vice Motion
-
-### 📄 Doc #35 — 2025-12-11
-
-ORDER granting 34 Letter Motion for Extension of Time to Answer re 1 Complaint. GRANTED. Out of respect for counsel's holiday, the deadline for defendant Perplexity to respond to the Complaint is extended to January 2, 2026. SO ORDERED. Perplexity AI, Inc. answer due 1/2/2026. (Signed by Judge Paul A. Engelmayer on 12/11/2025) (tg) (Entered: 12/11/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71720563/35/reddit-inc-v-serpapi-llc/)
-
-### 📄 Doc #34 — 2025-12-10
-
-LETTER MOTION for Extension of Time to File Answer addressed to Judge Paul A. Engelmayer from Benjamin D. Rothstein dated December 10, 2025. Document filed by Perplexity AI, Inc...(Rothstein, Benjamin) (Entered: 12/10/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71720563/34/reddit-inc-v-serpapi-llc/)
-
-### 📄 Doc #— — 2025-11-12
-
-Set/Reset Deadlines
-
-### 📄 Doc #— — 2025-11-12
-
-Notice to Attorney Regarding Deficient Rule 7.1 Corporate Disclosure Statement
-
-### 📄 Doc #31 — 2025-11-12
-
-RULE 7.1 CORPORATE DISCLOSURE STATEMENT. Identifying Other Affiliate Perplexity AI Ltd., Other Affiliate Perplexity Management Co., LLC, Other Affiliate Perplexity AI doo Belgrade for Perplexity AI, Inc.. Document filed by Perplexity AI, Inc...(Read, Nathaniel) (Entered: 11/12/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71720563/31/reddit-inc-v-serpapi-llc/)
-
-### 📄 Doc #— — 2025-11-12
-
-Set/Reset Deadlines: Perplexity AI, Inc. answer due 12/22/2025. (tg)
-
-### 📄 Doc #30 — 2025-11-12
-
-ORDER granting in part and denying in part 27 Letter Motion for Extension of Time to Answer re 1 Complaint. GRANTED IN PART. Defendant's deadline to answer or otherwise respond to the complaint, including by filing any motion to dismiss, is extended to December 22, 2025. If defendant moves to dismiss, the Court expects to issue, consistent with its ordinary practice, an amend-or oppose order that allows plaintiff, within 21 days of that motion, to amend their complaint or, alternatively, to oppose the motion. No further opportunities to amend will ordinarily be granted. If plaintiff chooses to amend, defendant will, within 21 days of the filing of the amended complaint: (1) answer; (2) file a new motion to dismiss; or (3) file a letter stating that it relies on the previously filed motion to dismiss. Per the Court's Individual Rules, the parties are free to seek extensions of these deadlines as they arise consistent with the schedule proposed in their stipulation. SO ORDERED. (Signed b …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71720563/30/reddit-inc-v-serpapi-llc/)
-
-### 📄 Doc #— — 2025-11-12
-
-***NOTICE TO ATTORNEY REGARDING DEFICIENT RULE 7.1 CORPORATE DISCLOSURE STATEMENT. Notice to Attorney Nathaniel P. T. Read to RE-FILE Document No. 26 Rule 7.1 Corporate Disclosure Statement. The filing is deficient for the following reason(s): the corporate parent/other affiliate was not added;. Re-file the document using the event type Rule 7.1 Corporate Disclosure Statement found under the event list Other Documents - select the correct filer/filers - attach the correct signed PDF - when prompted with the message "Are there any corporate parents or other affiliates?", select the Yes or No radio button - If Yes - enter the corporate parent/other affiliate, click the Search button - select the correct corporate parent/other affiliate name from the search results list or if no person found, create a new corporate parent/other affiliate - select the party to whom the corporate parent/other affiliate should be linked - add corporate parent/other affiliate names one at a time. (lb)
-
-### 📄 Doc #— — 2025-11-12
-
-Notice Regarding Pro Hac Vice Motion
-
 <details>
-<summary>已過濾的 48 筆程序性 entries（點擊展開）</summary>
+<summary>已過濾的 45 筆程序性 entries（點擊展開）</summary>
 
+- **Doc #198** (2026-11-20): ORDER granting 196 Motion for Kat Li to Appear Pro Hac Vice. IT IS HEREBY ORDERED that Applicant is admitted Pro Hac Vice to practice in the above-captioned case in the United States District Court fo…
+- **Doc #—** (2026-11-19): >>>NOTICE REGARDING DEFICIENT MOTION TO APPEAR PRO HAC VICE. Notice to RE-FILE Document No. 192 MOTION for Elisabeth M. Anderson to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-337…
+- **Doc #—** (2026-11-19): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 196 MOTION for Kat Li to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33795303. Motion and supporting papers to be r…
+- **Doc #193** (2026-11-18): AFFIDAVIT of Elisabeth M. Anderson in Support re: 192 MOTION for Elisabeth M. Anderson to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33795022. Motion and supporting papers to be …
+- **Doc #196** (2026-11-18): MOTION for Kat Li to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33795303. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by SerpApi LLC. (Att…
+- **Doc #194** (2026-11-18): NOTICE OF APPEARANCE by Joshua Levicoff Simmons on behalf of SerpApi LLC..(Simmons, Joshua) (Entered: 11/18/2026)
+- **Doc #195** (2026-11-18): NOTICE OF APPEARANCE by Miranda D. Means on behalf of SerpApi LLC..(Means, Miranda) (Entered: 11/18/2026)
+- **Doc #197** (2026-11-18): NOTICE OF APPEARANCE by Matthew D. Ingber on behalf of Perplexity AI, Inc...(Ingber, Matthew) (Entered: 11/18/2026)
+- **Doc #192** (2026-11-18): FILING ERROR - DEFICIENT DOCKET ENTRY - MOTION for Elisabeth M. Anderson to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33795022. Motion and supporting papers to be reviewed by Cl…
+- **Doc #189** (2026-11-13): NOTICE OF APPEARANCE by Allison Aviki on behalf of Perplexity AI, Inc...(Aviki, Allison) (Entered: 11/13/2026)
 - **Doc #163** (2026-10-05): ORDER FOR ADMISSION PRO HAC VICE granting 162 Motion to Appear Pro Hac Vice. The motion of Karma M. GiufianeUi for admission to practice Pro Hac Vice in the above-captioned action is granted.. (Signed…
-- **Doc #—** (2026-10-02): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 162 MOTION for Karma M. Giulianelli to Appear Pro Hac Vice . Motion and supporting papers to be reviewed by Clerk's Office staff.. The d…
 - **Doc #162** (2026-10-02): MOTION for Karma M. Giulianelli to Appear Pro Hac Vice . Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Reddit, Inc.. (Attachments: # 1 Affidavit of K. Giuliane…
+- **Doc #—** (2026-10-02): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 162 MOTION for Karma M. Giulianelli to Appear Pro Hac Vice . Motion and supporting papers to be reviewed by Clerk's Office staff.. The d…
 - **Doc #—** (2026-09-28): >>>NOTICE REGARDING DEFICIENT MOTION TO APPEAR PRO HAC VICE. Notice to RE-FILE Document No. 143 MOTION for Karma M. Giulianelli to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-3350…
-- **Doc #152** (2026-09-25): CERTIFICATE OF SERVICE of Memorandum of Law and Declaration of Kevin J. Perra in Support of Perplexity AI, Inc.'s Motion for an Order Authorizing Proskauer Rose LLP to Appear as Counsel served on Redd…
 - **Doc #143** (2026-09-25): FILING ERROR - DEFICIENT DOCKET ENTRY - MOTION for Karma M. Giulianelli to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33504170. Motion and supporting papers to be reviewed by Cle…
+- **Doc #152** (2026-09-25): CERTIFICATE OF SERVICE of Memorandum of Law and Declaration of Kevin J. Perra in Support of Perplexity AI, Inc.'s Motion for an Order Authorizing Proskauer Rose LLP to Appear as Counsel served on Redd…
 - **Doc #136** (2026-09-18): NOTICE OF APPEARANCE by Kevin James Perra on behalf of Proskauer Rose LLP..(Perra, Kevin) (Entered: 09/18/2026)
 - **Doc #125** (2026-09-11): NOTICE OF APPEARANCE by Nathaniel P. T. Read on behalf of Perplexity AI, Inc...(Read, Nathaniel) (Entered: 09/11/2026)
 - **Doc #122** (2026-09-04): NOTICE OF APPEARANCE by Winston Liaw on behalf of Oxylabs UAB..(Liaw, Winston) (Entered: 09/04/2026)
 - **Doc #117** (2026-08-26): ORDER GRANTING MOTION FOR ADMISSION PRO HAC VICE granting 116 Motion to Appear Pro Hac Vice. The Mot ion for Admission Pro Hac Vice of Winston Liaw, in the above-captioned action is GRANTED. SO ORDERE…
-- **Doc #—** (2026-08-25): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 116 MOTION for Winston Liaw to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33336321. Motion and supporting papers t…
 - **Doc #116** (2026-08-25): MOTION for Winston Liaw to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33336321. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Oxylabs UAB…
+- **Doc #—** (2026-08-25): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 116 MOTION for Winston Liaw to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33336321. Motion and supporting papers t…
 - **Doc #103** (2026-07-29): NOTICE OF APPEARANCE by Jeffrey M. Fisher on behalf of Oxylabs UAB..(Fisher, Jeffrey) (Entered: 07/29/2026)
 - **Doc #—** (2026-07-22): Transmission to Attorney Services/Help Desk. Transmitted re: 98 Order on Motion to Appear Pro Hac Vice, to Attorney Services/Help Desk for case processing. (jca)
 - **Doc #98** (2026-07-22): ORDER GRANTING MOTION FOR ADMISSION PRO HAC VICE granting 94 Motion to Appear Pro Hac Vice. The Motion for Admission Pro Hac Vice of Jeffrey M. Fisher, in the above-captioned action is GRANTED. SO ORD…
@@ -922,22 +946,9 @@ Notice Regarding Pro Hac Vice Motion
 - **Doc #76** (2026-05-26): NOTICE OF CHANGE OF ADDRESS by Jeffrey G. Homrig on behalf of SerpApi LLC. New Address: Weil, Gotshal & Manges LLP, 600 Congress Avenue, Suite 2170, Austin, Texas, United States 78701, 512-487-1481..(…
 - **Doc #—** (2026-04-01): Transmission to Attorney Services/Help Desk. Transmitted re: 66 Order on Motion to Appear Pro Hac Vice, to Attorney Services/Help Desk for case processing..(ks)
 - **Doc #66** (2026-04-01): ORDER FOR ADMISSION PRO HAC VICE granting 40 Motion for Christina Lee to Appear Pro Hac Vice. (Signed by Judge Paul A. Engelmayer on 4/1/2026) (ks) (Entered: 04/01/2026)
-- **Doc #48** (2026-01-02): NOTICE OF APPEARANCE by Sarah Ryu on behalf of SerpApi LLC..(Ryu, Sarah) (Entered: 01/02/2026)
-- **Doc #43** (2025-12-17): NOTICE of Substitution of Attorney. Old Attorney: Nathaniel P. T. Read, New Attorney: Eric H. MacMichael, Sharif E. Jacob, Benjamin D. Rothstein, Christina Lee, Address: Keker, Van Nest & Peters LLP, …
-- **Doc #40** (2025-12-12): MOTION for Christina Lee to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-32126703. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Perplexity…
-- **Doc #—** (2025-12-12): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 40 MOTION for Christina Lee to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-32126703. Motion and supporting papers t…
-- **Doc #—** (2025-12-12): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 37 MOTION for Sharif E. Jacob to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-32123530. Motion and supporting papers…
-- **Doc #—** (2025-12-12): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 36 MOTION for Eric H. MacMichael to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-32123505. Motion and supporting pap…
-- **Doc #38** (2025-12-12): ORDER FOR ADMISSION PRO HAC VICE granting 36 Motion to Appear Pro Hac Vice. The motion of Eric H. MacMichael for admission to practice Pro Hac Vice in the above-captioned action is granted. As further…
-- **Doc #39** (2025-12-12): ORDER FOR ADMISSION PRO HAC VICE granting 37 Motion to Appear Pro Hac Vice. The motion of Sharif E. Jacob for admission to practice Pro Hac Vice in the above-captioned action is granted. As further se…
-- **Doc #36** (2025-12-11): MOTION for Eric H. MacMichael to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-32123505. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Perpl…
-- **Doc #37** (2025-12-11): MOTION for Sharif E. Jacob to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-32123530. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Perplexi…
-- **Doc #33** (2025-12-10): NOTICE OF APPEARANCE by Benjamin David Rothstein on behalf of Perplexity AI, Inc...(Rothstein, Benjamin) (Entered: 12/10/2025)
-- **Doc #29** (2025-11-12): ORDER FOR ADMISSION PRO HAC VICE granting 28 Motion to Appear Pro Hac Vice. The motion of Jeffrey G. Homrig for admission to practice pro hac vice in the above- captioned action is GRANTED. As further…
-- **Doc #—** (2025-11-12): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 28 MOTION for Jeffrey G. Homrig to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-31978400. Motion and supporting pape…
 
 </details>
 
 ---
 
-*產生時間：2026-11-01 01:47 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 02:05 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

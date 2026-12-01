@@ -1,6 +1,6 @@
 # Case 30 — Disney Enterprises, Inc. v. Minimax
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:17 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:24 UTC
 
 ---
 
@@ -14,7 +14,7 @@
 | Judge Assigned | Stanley Blumenfeld Jr. |
 | Judge Referred | Charles F. Eick |
 | Date Filed | 2025-09-16 |
-| Date Last Filing | 2026-10-20 |
+| Date Last Filing | 2026-11-30 |
 | Cause | 17:501 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -34,11 +34,27 @@
 
 - ✅ Court 一致：dashboard 寫「C.D. Cal.」，CourtListener 為「C.D. California」
 - ✅ Judge 一致：dashboard 寫「Stanley Blumenfeld Jr.」，CourtListener 為「Stanley Blumenfeld Jr.」
-- ⚠️ Dashboard progress **落後 147 天**：dashboard 最新日期 2026-05-26，CourtListener 最後 entry 2026-10-20——建議查看新近 entries 並補充 progress
+- ⚠️ Dashboard progress **落後 188 天**：dashboard 最新日期 2026-05-26，CourtListener 最後 entry 2026-11-30——建議查看新近 entries 並補充 progress
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：56 筆／**已過濾程序性 entries**：13 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：59 筆／**已過濾程序性 entries**：15 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #68 — 2026-11-23
+
+(In Chambers) Order by Judge Stanley Blumenfeld, Jr.: The Court has reviewed the parties' joint motion to continue the deadlines in the case management order by up to six and a half months, primarily because the parties are waiting for the Chinese government to approve production of Defendants' source code and related materials. They state that they cannot predict when the government will render its decision or whether it will approve disclosure. Although it appears that the parties have been cooperating well, it is not clear on this record that there is reason to be confident that the lengthy continuance requested will result in their obtaining the desired information. The Court is not inclined to delay this case indefinitely in deference to foreign proceedings, particularly if those proceedings are not likely to be fruitful. Accordingly, the parties shall meet and confer and no later than November 30 shall file a supplemental joint report addressing (1) any basis for believing that t …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71357247/68/disney-enterprises-inc-v-minimax/)
+
+### 📄 Doc #— — 2026-11-23
+
+Generic Text Only Entry
+
+### 📄 Doc #67 — 2026-11-22
+
+Joint NOTICE OF MOTION AND MOTION to Continue Case Schedule Re: Order,,, Set/Reset Deadlines/Hearings,, 45 filed by Plaintiffs and Counter-Defendants DC Comics, Disney Enterprises, Inc., Dreamworks Animation L.L.C., Hanna-Barbera Productions, Inc., Lucasfilm Ltd. LLC, MVL Film Finance LLC, Marvel Characters, Inc, The Cartoon Network, Inc., Turner Entertainment Co., Twentieth Century Fox Film Corporation, Universal City Studios Productions LLLP, Warner Bros. Entertainment Inc.. (Attachments: # 1 Declaration of Julie Shepard, # 2 Declaration of Robert M. Schwartz, # 3 Declaration of Duan Zhichao, # 4 Proposed Order) (Shepard, Julie) (Entered: 11/22/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71357247/67/4/disney-enterprises-inc-v-minimax/)
 
 ### 📄 Doc #64 — 2026-08-07
 
@@ -371,8 +387,10 @@ Request for Clerk to Issue Summons on Complaint (Attorney Civil Case Opening),,,
 [CourtListener 連結](https://www.courtlistener.com/docket/71357247/3/disney-enterprises-inc-v-minimax/)
 
 <details>
-<summary>已過濾的 13 筆程序性 entries（點擊展開）</summary>
+<summary>已過濾的 15 筆程序性 entries（點擊展開）</summary>
 
+- **Doc #70** (2026-11-30): Notice of Appearance or Withdrawal of Counsel: for attorney Christopher James Slama counsel for Counter Claimant Nanonoble Pte. Ltd., Defendants Nanonoble Pte. Ltd., Shanghai Xiyu Jizhi Technology Co.…
+- **Doc #69** (2026-11-24): Notice of Appearance or Withdrawal of Counsel: for attorney Bradley Alexander Kahn counsel for Defendants MiniMax, Nanonoble Pte. Ltd., Shanghai Xiyu Jizhi Technology Co. Ltd.. Bradley Kahn is no long…
 - **Doc #66** (2026-10-20): CORPORATE DISCLOSURE STATEMENT and Certificate of Interested Parties (Amended) filed by Plaintiffs DC Comics, Hanna-Barbera Productions, Inc., The Cartoon Network, Inc., Turner Entertainment Co., Warn…
 - **Doc #65** (2026-09-16): NOTICE of Appearance filed by attorney Mark D. Marciszewski on behalf of Plaintiffs DC Comics, Disney Enterprises, Inc., Dreamworks Animation L.L.C., Hanna-Barbera Productions, Inc., Lucasfilm Ltd. LL…
 - **Doc #62** (2026-07-29): Notice of Appearance or Withdrawal of Counsel: for attorney Haiyan Tang counsel for Counter Claimant Nanonoble Pte. Ltd., Defendants Nanonoble Pte. Ltd., Shanghai Xiyu Jizhi Technology Co. Ltd.. Addin…
@@ -391,4 +409,4 @@ Request for Clerk to Issue Summons on Complaint (Attorney Civil Case Opening),,,
 
 ---
 
-*產生時間：2026-11-01 01:17 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:24 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

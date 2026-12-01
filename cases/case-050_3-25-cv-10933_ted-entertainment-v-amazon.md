@@ -1,6 +1,6 @@
 # Case 50 — Matt Fisher v. ByteDance Inc
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:27 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:37 UTC
 
 ---
 
@@ -13,7 +13,7 @@
 | Court | District Court, N.D. California (`cand`) |
 | Judge Assigned | Jacqueline Scott Corley |
 | Date Filed | 2025-12-23 |
-| Date Last Filing | 2026-10-27 |
+| Date Last Filing | 2026-11-16 |
 | Cause | 17:101 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -33,11 +33,37 @@
 
 - ⚠️ Court 可能不一致：dashboard 寫「C.D. Cal.」，CourtListener 為「N.D. California」
 - ✅ Judge 一致：dashboard 寫「Jacqueline Scott Corley」，CourtListener 為「Jacqueline Scott Corley」
-- ✅ Dashboard progress 同步：dashboard 最新日期 2026-10-29，CourtListener 最後 entry 2026-10-27（dashboard 不落後）
+- ℹ️ Dashboard progress 略落後 18 天：dashboard 最新日期 2026-10-29，CourtListener 最後 entry 2026-11-16
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：66 筆／**已過濾程序性 entries**：18 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：72 筆／**已過濾程序性 entries**：18 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #66 — 2026-11-16
+
+Answer to Amended Complaint
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72075006/66/matt-fisher-v-bytedance-inc/)
+
+### 📄 Doc #64 — 2026-11-04
+
+Certificate of Good Standing
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72075006/64/1/matt-fisher-v-bytedance-inc/)
+
+### 📄 Doc #65 — 2026-11-04
+
+Order on Motion for Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72075006/65/matt-fisher-v-bytedance-inc/)
+
+### 📄 Doc #— — 2026-10-27
+
+Initial Case Management Conference set for 1/27/2027 at 2:00 p.m. before Judge Jacqueline Scott Corley by a Zoom webinar.Webinar Access: All counsel, members of the public, and media may access the webinar information at https://www.cand.uscourts.gov/jsc Court Appearances: Advanced notice is required of counsel or parties who wish to be identified by the court as making an appearance or will be participating in the argument at the hearing. A list of names must be sent to the CRD at jsccrd@cand.uscourts.gov no later than noon on 1/19/2027.Civ LR 77-3(d). Persons granted access to court proceedings held by telephone or videoconference are reminded that photographing, recording, and rebroadcasting of court proceedings, including screenshots or other visual copying of a hearing, is absolutely prohibited.Zoom Guidance and Setup: https://cand.uscourts.gov/zoom. (ahm, COURT STAFF) (Filed on 10/27/2026)
+
+### 📄 Doc #— — 2026-10-27
+
+Please disregard, entered in error. **Civil Case Terminated. (ahm, COURT STAFF) (Filed on 10/27/2026) Modified on 10/27/2026 (ahm, COURT STAFF).
 
 ### 📄 Doc #— — 2026-10-27
 
@@ -49,9 +75,15 @@ Terminate Civil Case
 
 ### 📄 Doc #63 — 2026-10-27
 
-Notice of Voluntary Dismissal
+NOTICE of Voluntary Dismissal by Ted Entertainment, Inc. (Bar-Nissim, Rom) (Filed on 10/27/2026) (Entered: 10/27/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72075006/63/ted-entertainment-inc-v-bytedance-inc/)
+
+### 📄 Doc #61 — 2026-10-21
+
+Minute Entry for proceedings held before Judge Jacqueline Scott Corley: Initial Case Management Conference held and recorded by Zoom videoconference on 10/21/2026. The Court to issue a Pretrial Order with a schedule through class certification. Zoom recording time 2:19-2:22Attorneys for Plaintiffs: Rohit Nath/Michael Gervais/Morgan McCollum/Tom Kherkher/Jarrett EllzeyAttorneys for Defendants: Anne M. Voigts/Kayvan M. Ghaffari/Laura C. HurtadoA Further Case Management Conference is set for 1/20/2027 at 2:00 p.m. by a Zoom webinar. Updated statement is due by 1/30/2027.Webinar Access: All counsel, members of the public, and media may access the webinar information at https://www.cand.uscourts.gov/jsc Court Appearances: Advanced notice is required of counsel or parties who wish to be identified by the court as making an appearance or will be participating in the argument at the hearing. A list of names must be sent to the CRD at jsccrd@cand.uscourts.gov no later than noon on 1/19/2027.Civ …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72075006/61/matt-fisher-v-bytedance-inc/)
 
 ### 📄 Doc #— — 2026-10-21
 
@@ -59,7 +91,7 @@ Case Management Conference - Initial AND ~Util - Set Hearings AND ~Util - Teleco
 
 ### 📄 Doc #62 — 2026-10-21
 
-PRETRIAL ORDER NO. 1: CASE SCHEDULE THROUGH CLASS CERTIFICATION HEARING.  Signed by Judge Jacqueline Scott Corley on 10/21/2026.  (ahm, COURT STAFF) (Filed on 10/21/2026)
+PRETRIAL ORDER NO. 1: CASE SCHEDULE THROUGH CLASS CERTIFICATION HEARING. Signed by Judge Jacqueline Scott Corley on 10/21/2026. (ahm, COURT STAFF) (Filed on 10/21/2026) (Entered: 10/21/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72075006/62/ted-entertainment-inc-v-bytedance-inc/)
 
@@ -95,7 +127,7 @@ TRANSCRIPT ORDER for proceedings held on September 24, 2026 before Judge Jacquel
 
 ### 📄 Doc #55 — 2026-10-02
 
-ORDER by Judge Jacqueline Scott Corley denying 40 Motion to Dismiss. (ahm, COURT STAFF) (Filed on 10/2/2026) (Entered: 10/02/2026)
+ORDER  by Judge Jacqueline Scott Corley denying  40   Motion to Dismiss.  (ahm, COURT STAFF) (Filed on 10/2/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72075006/55/ted-entertainment-inc-v-bytedance-inc/)
 
@@ -417,4 +449,4 @@ Proposed Summons. (Bar-Nissim, Rom) (Filed on 12/23/2025) (Entered: 12/23/2025)
 
 ---
 
-*產生時間：2026-11-01 01:27 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:37 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

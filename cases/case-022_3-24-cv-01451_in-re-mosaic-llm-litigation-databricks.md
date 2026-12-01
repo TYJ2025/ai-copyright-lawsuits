@@ -1,6 +1,6 @@
 # Case 22 — In Re Mosaic LLM Litigation
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:15 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:20 UTC
 
 ---
 
@@ -970,4 +970,4 @@ Order by Magistrate Judge Lisa J. Cisneros granting 247 Administrative Motion to
 
 ---
 
-*產生時間：2026-11-01 01:15 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:20 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

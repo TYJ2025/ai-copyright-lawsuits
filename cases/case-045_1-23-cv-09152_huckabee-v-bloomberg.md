@@ -1,6 +1,6 @@
 # Case 45 — Huckabee v. Bloomberg L.P.
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:25 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:35 UTC
 
 ---
 
@@ -13,7 +13,7 @@
 | Court | District Court, S.D. New York (`nysd`) |
 | Judge Assigned | Margaret M. Garnett |
 | Date Filed | 2023-10-17 |
-| Date Last Filing | 2026-03-24 |
+| Date Last Filing | 2026-11-05 |
 | Cause | 17:501 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Both |
@@ -33,11 +33,27 @@
 
 - ✅ Court 一致：dashboard 寫「S.D.N.Y.」，CourtListener 為「S.D. New York」
 - ✅ Judge 一致：dashboard 寫「Margaret M. Garnett」，CourtListener 為「Margaret M. Garnett」
-- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-03-24
+- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-11-05
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：137 筆／**已過濾程序性 entries**：63 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：139 筆／**已過濾程序性 entries**：61 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #— — 2026-11-05
+
+Set/Reset Deadlines: (Expert Discovery due by 7/15/2027., Fact Discovery due by 5/27/2027.), Set/Reset Hearings: (Conference set for 8/24/2027 at 09:30 AM before Judge Margaret M. Garnett.) (mml)
+
+### 📄 Doc #139 — 2026-11-05
+
+ORDER granting 138 Letter Motion for Extension of Time to Complete Discovery. GRANTED. The existing deadlines in this matter are hereby EXTENDED for 90 days in accordance with the table provided above, except that the Summary Judgment conference will take place on Tuesday, August 24, 2027 at 9:30 a.m. Given the lengthy discovery schedule, the parties should not expect further extensions, barring unusual circumstances that could not have been anticipated as of the date of this Order. The Clerk of Court is respectfully instructed to terminate Dkt. No. 138. SO ORDERED. (Signed by Judge Margaret M. Garnett on 11/5/2026) (mml) (Entered: 11/05/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/67890942/139/huckabee-v-bloomberg-lp/)
+
+### 📄 Doc #138 — 2026-11-02
+
+JOINT LETTER MOTION for Extension of Time to Complete Discovery and Related Deadlines and Request for Telephonic Conference addressed to Judge Margaret M. Garnett from Nada Djordjevic dated 11/2/2026. Document filed by John Blase, Mike Huckabee, David Kinnaman, Tsh Oxenreider, Relevate Group, Lysa Terkeurst..(Djordjevic, Nada) (Entered: 11/02/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/67890942/138/huckabee-v-bloomberg-lp/)
 
 ### 📄 Doc #136 — 2026-03-23
 
@@ -753,12 +769,8 @@ ELECTRONIC SUMMONS ISSUED as to The EleutherAI Institute. (vf) (Entered: 10/24/2
 
 [CourtListener 連結](https://www.courtlistener.com/docket/67890942/21/huckabee-v-meta-platforms-inc/)
 
-### 📄 Doc #— — 2023-10-23
-
-Notice Regarding Pro Hac Vice Motion
-
 <details>
-<summary>已過濾的 63 筆程序性 entries（點擊展開）</summary>
+<summary>已過濾的 61 筆程序性 entries（點擊展開）</summary>
 
 - **Doc #137** (2026-03-24): NOTICE OF APPEARANCE by Evan Gourvitz on behalf of Bloomberg Finance, L.P., Bloomberg L.P...(Gourvitz, Evan) (Entered: 03/24/2026)
 - **Doc #131** (2026-02-24): CERTIFICATE OF SERVICE of Motion to Withdraw Paul M. Schoenhard, NicoleI M. Jantzi, and Amir R. Ghavi as Counsel of Record served on BLOOMBERG L.P. and BLOOMBERG FINANCE L.P. on February 24, 2026. Doc…
@@ -821,11 +833,9 @@ Notice Regarding Pro Hac Vice Motion
 - **Doc #—** (2023-10-24): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 16 MOTION for Seth M. Haines to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-28470019. Motion and supporting papers …
 - **Doc #16** (2023-10-24): MOTION for Seth M. Haines to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-28470019. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by John Blas…
 - **Doc #—** (2023-10-24): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 16 MOTION for Seth M. Haines to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-28470019. Motion and supporting papers …
-- **Doc #—** (2023-10-23): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 15 MOTION for Lisa M. Geary to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-28462901. Motion and supporting papers t…
-- **Doc #15** (2023-10-23): MOTION for Lisa M. Geary to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-28462901. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by John Blase…
 
 </details>
 
 ---
 
-*產生時間：2026-11-01 01:25 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:35 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

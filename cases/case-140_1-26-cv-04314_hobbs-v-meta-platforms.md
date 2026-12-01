@@ -1,6 +1,6 @@
 # Case 140 — Hobbs v. Meta Platforms, Inc.
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:49 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 02:08 UTC
 
 ---
 
@@ -27,13 +27,13 @@
 > - Court=S.D.N.Y. 1:26-cv-04314
 > - Judge=Gregory H. Woods
 > - Status=active
-> - Progress=【2026/5/22】Jeff Hobbs、A. Douglas Stone 於 S.D.N.Y. 提起集體訴訟（1:26-cv-04314）。Nature of Suit 820（著作權）。截至立案時法官尚未指派（Unassigned）。 本案為追蹤站 ChatGPT Is Eating the World 所列之第 113 件美國 AI 著作權訴訟。與同期出版商聯盟 + Scott Turow v. Meta（1:26-cv-03689，2026/5/5）同屬「出版界對 Meta／Llama」之訴訟波，惟本案獨以「點名 AI 科學家個人」為特色。 【2026/9/11】原告撤回對前 Meta FAIR 副總 Joelle Pineau、前研究員 Guillaume Lample 兩名個人被告之請求，因兩人居於法國、加拿大境外送達成本過高不符效益；Meta 公司及 Zuckerberg 部分不受影響。
+> - Progress=【2026/5/22】Jeff Hobbs、A. Douglas Stone 於 S.D.N.Y. 提起集體訴訟（1:26-cv-04314）。Nature of Suit 820（著作權）。截至立案時法官尚未指派（Unassigned）。 本案為追蹤站 ChatGPT Is Eating the World 所列之第 113 件美國 AI 著作權訴訟。與同期出版商聯盟 + Scott Turow v. Meta（1:26-cv-03689，2026/5/5）同屬「出版界對 Meta／Llama」之訴訟波，惟本案獨以「點名 AI 科學家個人」為特色。 【2026/9/11】原告撤回對前 Meta FAIR 副總 Joelle Pineau、前研究員 Guillaume Lample 兩名個人被告之請求，因兩人居於法國、加拿大境外送達成本過高不符效益；Meta 公司及 Zuckerberg 部分不受影響。 【2026/10/29】Chhabria 法官裁定本案與 Kadrey v. Meta MDL 關連併案，與 Older v. Meta、Sheard v. Meta 同列入 Meta
 
 **自動比對結果：**
 
 - ⚠️ Court 可能不一致：dashboard 寫「S.D.N.Y. 1:26-cv-04314」，CourtListener 為「S.D. New York」
 - ⚠️ Judge 可能不一致：dashboard 寫「Gregory H. Woods」，CourtListener 為「Paul A. Engelmayer」
-- ⚠️ Dashboard progress **落後 38 天**：dashboard 最新日期 2026-09-11，CourtListener 最後 entry 2026-10-19——建議查看新近 entries 並補充 progress
+- ✅ Dashboard progress 同步：dashboard 最新日期 2026-10-29，CourtListener 最後 entry 2026-10-19（dashboard 不落後）
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
@@ -330,4 +330,4 @@ COMPLAINT against John Does 1-100, GUILLAUME LAMPLE, JOELLE PINEAU, META PLATFOR
 
 ---
 
-*產生時間：2026-11-01 01:49 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 02:08 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

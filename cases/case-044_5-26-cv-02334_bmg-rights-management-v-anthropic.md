@@ -1,6 +1,6 @@
 # Case 44 — BMG Rights Management (US) LLC v. Anthropic PBC
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:25 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:34 UTC
 
 ---
 
@@ -12,9 +12,9 @@
 | Docket Number | `5:26-cv-02334` |
 | Court | District Court, N.D. California (`cand`) |
 | Judge Assigned | Eumi K. Lee |
-| Judge Referred | Susan van Keulen |
+| Judge Referred | Susan Van Keulen |
 | Date Filed | 2026-03-17 |
-| Date Last Filing | 2026-10-22 |
+| Date Last Filing | 2026-11-12 |
 | Cause | 17:101 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -34,11 +34,29 @@
 
 - ✅ Court 一致：dashboard 寫「N.D. Cal.」，CourtListener 為「N.D. California」
 - ⚠️ Judge 可能不一致：dashboard 寫「Alex G. Tse (Magistrate Judge)」，CourtListener 為「Eumi K. Lee」
-- ⚠️ Dashboard progress **落後 42 天**：dashboard 最新日期 2026-09-10，CourtListener 最後 entry 2026-10-22——建議查看新近 entries 並補充 progress
+- ⚠️ Dashboard progress **落後 63 天**：dashboard 最新日期 2026-09-10，CourtListener 最後 entry 2026-11-12——建議查看新近 entries 並補充 progress
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：43 筆／**已過濾程序性 entries**：34 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：46 筆／**已過濾程序性 entries**：34 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #68 — 2026-11-12
+
+Order on Motion to Dismiss AND Order on Stipulation AND Order on Stipulation
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505829/68/bmg-rights-management-us-llc-v-anthropic-pbc/)
+
+### 📄 Doc #67 — 2026-11-11
+
+STIPULATION WITH PROPOSED ORDER Regarding Deadlines for Briefing Schedule for Motion to Dismiss filed by BMG Rights Management (US) LLC. (Attachments: # 1 Declaration of Corey Miller ISO Joint Stipulation and Regarding Deadlines for Briefing Schedule for Motion to Dismiss)(Miller, Corey) (Filed on 11/11/2026) (Entered: 11/11/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505829/67/bmg-rights-management-us-llc-v-anthropic-pbc/)
+
+### 📄 Doc #66 — 2026-11-03
+
+NOTICE by Anthropic PBC of Administrative Motion to Consider Whether Cases Should Be Related (Attachments: # 1 Exhibit A - Administrative Motion to Consider Whether Cases Should Be Related Pursuant to Civil Local Rules 3-12 and 7-11)(Mehta, Sonal) (Filed on 11/3/2026) (Entered: 11/03/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72505829/66/bmg-rights-management-us-llc-v-anthropic-pbc/)
 
 ### 📄 Doc #65 — 2026-10-22
 
@@ -314,4 +332,4 @@ Proposed Summons. (Jacobs, Robert) (Filed on 3/17/2026) (Entered: 03/17/2026)
 
 ---
 
-*產生時間：2026-11-01 01:25 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:34 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

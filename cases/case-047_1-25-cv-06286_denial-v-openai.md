@@ -1,6 +1,6 @@
 # Case 47 — DENIAL v. OpenAI, Inc.
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:26 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:37 UTC
 
 ---
 
@@ -14,7 +14,7 @@
 | Judge Assigned | Sidney H. Stein |
 | Judge Referred | Ona T. Wang |
 | Date Filed | 2025-07-30 |
-| Date Last Filing | 2026-10-30 |
+| Date Last Filing | 2026-11-23 |
 | Cause | 17:501 Copyright Infringement |
 | Nature of Suit | Copyright |
 | Jury Demand | Plaintiff |
@@ -34,11 +34,111 @@
 
 - ⚠️ Court 可能不一致：dashboard 寫「MDL Before Judge Stein (Originally N.D. Cal.)」，CourtListener 為「S.D. New York」
 - ✅ Judge 一致：dashboard 寫「Sidney H. Stein」，CourtListener 為「Sidney H. Stein」
-- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-10-30
+- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-11-23
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：189 筆／**已過濾程序性 entries**：11 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：190 筆／**已過濾程序性 entries**：10 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #215 — 2026-11-23
+
+Stipulation and Order
+
+[CourtListener 連結](https://www.courtlistener.com/docket/70970233/215/denial-v-openai-inc/)
+
+### 📄 Doc #214 — 2026-11-20
+
+Exhibit A - Declaration of Lucky Vidmar in Support
+
+[CourtListener 連結](https://www.courtlistener.com/docket/70970233/214/1/denial-v-openai-inc/)
+
+### 📄 Doc #213 — 2026-11-13
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/70970233/213/denial-v-openai-inc/)
+
+### 📄 Doc #210 — 2026-11-12
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/70970233/210/denial-v-openai-inc/)
+
+### 📄 Doc #211 — 2026-11-12
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/70970233/211/denial-v-openai-inc/)
+
+### 📄 Doc #212 — 2026-11-12
+
+Order on Motion to File Amicus Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/70970233/212/denial-v-openai-inc/)
+
+### 📄 Doc #208 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/70970233/208/denial-v-openai-inc/)
+
+### 📄 Doc #209 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/70970233/209/denial-v-openai-inc/)
+
+### 📄 Doc #207 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/70970233/207/denial-v-openai-inc/)
+
+### 📄 Doc #206 — 2026-11-06
+
+Order on Motion to File Amicus Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/70970233/206/denial-v-openai-inc/)
+
+### 📄 Doc #205 — 2026-11-06
+
+Order on Motion for Extension of Time AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to F …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/70970233/205/denial-v-openai-inc/)
+
+### 📄 Doc #204 — 2026-11-03
+
+Add Party(ies)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/70970233/204/denial-v-openai-inc/)
+
+### 📄 Doc #202 — 2026-11-02
+
+Exhibit B
+
+[CourtListener 連結](https://www.courtlistener.com/docket/70970233/202/2/denial-v-openai-inc/)
+
+### 📄 Doc #200 — 2026-11-02
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/70970233/200/denial-v-openai-inc/)
+
+### 📄 Doc #201 — 2026-11-02
+
+File Amicus Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/70970233/201/denial-v-openai-inc/)
+
+### 📄 Doc #203 — 2026-11-02
+
+Remark
+
+[CourtListener 連結](https://www.courtlistener.com/docket/70970233/203/denial-v-openai-inc/)
+
+### 📄 Doc #— — 2026-11-02
+
+Notice Regarding Pro Hac Vice Motion
 
 ### 📄 Doc #199 — 2026-10-30
 
@@ -1012,96 +1112,8 @@ NOTICE OF FILING OF OFFICIAL TRANSCRIPT Notice is hereby given that an official 
 
 Set/Reset Hearings: Status Conference set for 1/15/2026 at 09:30 AM in Courtroom 20D, 500 Pearl Street, New York, NY 10007 before Magistrate Judge Ona T. Wang. Status Conference set for 2/11/2026 at 09:30 AM in Courtroom 20D, 500 Pearl Street, New York, NY 10007 before Magistrate Judge Ona T. Wang. Associated Cases: 1:25-md-03143-SHS-OTW et al.(rro)
 
-### 📄 Doc #49 — 2025-10-30
-
-TRANSCRIPT of Proceedings re: CONFERENCE held on 9/25/2025 before Magistrate Judge Ona T. Wang. Court Reporter/Transcriber: Lisa O'Brien, (212) 805-0320. Transcript may be viewed at the court public terminal or purchased through the Court Reporter/Transcriber before the deadline for Release of Transcript Restriction. After that date it may be obtained through PACER. Redaction Request due 11/20/2025. Redacted Transcript Deadline set for 12/1/2025. Release of Transcript Restriction set for 1/28/2026.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Moya, Goretti) (Entered: 10/30/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/70970233/49/denial-v-openai-inc/)
-
-### 📄 Doc #50 — 2025-10-30
-
-NOTICE OF FILING OF OFFICIAL TRANSCRIPT Notice is hereby given that an official transcript of a CONFERENCE proceeding held on 9/25/2025 has been filed by the court reporter/transcriber in the above-captioned matter. The parties have seven (7) calendar days to file with the court a Notice of Intent to Request Redaction of this transcript. If no such Notice is filed, the transcript may be made remotely electronically available to the public without redaction after 90 calendar days...Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Moya, Goretti) (Entered: 10/30/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/70970233/50/denial-v-openai-inc/)
-
-### 📄 Doc #48 — 2025-10-30
-
-ORDER denying as moot (691) Letter Motion for Discovery in case 1:23-cv-08292-SHS-OTW; denying (928) Letter Motion to Compel; denying (941) Letter Motion for Discovery; denying (942) Letter Motion for Discovery in case 1:23-cv-11195-SHS-OTW; denying (635) Letter Motion to Compel; denying (648) Letter Motion to Compel; denying as moot (653) Letter Motion to Compel; denying (657) Letter Motion for Discovery; denying (658) Letter Motion for Discovery; denying as moot (662) Letter Motion for Discovery in case 1:25-md-03143-SHS-OTW; denying as moot (199) Letter Motion to Compel in case 1:25-cv-04315-SHS-OTW. The Court held a discovery status conference for all actions in this matter on Wednesday, October 29, 2025. As ORDERED at the October 29 Conference: Regarding the parties' dispute as to the production of the 20 million retained logs, (see ECF Nos. 656, 679), the parties are directed to file letter briefs not to exceed 5 pages by 5:00 p.m. on Thursday, October 30, 2025, articulating the  …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/70970233/48/denial-v-openai-inc/)
-
-### 📄 Doc #— — 2025-10-29
-
-Minute Entry for proceedings held before Magistrate Judge Ona T. Wang: Discovery Hearing held on 10/29/2025. Associated Cases: 1:25-md-03143-SHS-OTW et al.(Quinn, Diane)
-
-### 📄 Doc #— — 2025-10-29
-
-Discovery Hearing
-
-### 📄 Doc #47 — 2025-10-28
-
-ORDER: It has come to the Court's attention that OpenAI may have disclosed protected settlement communications that took place during the August 15, 2025, confidential settlement conference. Rule 408 of the Federal Rules of Evidence provides: (a) Prohibited Uses. Evidence of the following is not admissible - on behalf of any party either to prove or disprove the validity or amount of a disputed claim or to impeach by a prior inconsistent statement or a contradiction: (1) furnishing, promising, or offering - or accepting, promising to accept, or offering to accept a valuable consideration in compromising or attempting to compromise the claim; and (2) conduct or a statement made during compromise negotiations about the claim - except when offered in a criminal case and when the negotiations related to a claim by a public office in the exercise of its regulatory, investigative, or enforcement authority. Fed. R. Evid. 408(a). The most common rationale for Rule 408 is that "it encourages se …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/70970233/47/denial-v-openai-inc/)
-
-### 📄 Doc #44 — 2025-10-23
-
-TRANSCRIPT of Proceedings re: CONFERENCE held on 9/25/2025 before Magistrate Judge Ona T. Wang. Court Reporter/Transcriber: Lisa O'Brien, (212) 805-0320. Transcript may be viewed at the court public terminal or purchased through the Court Reporter/Transcriber before the deadline for Release of Transcript Restriction. After that date it may be obtained through PACER. Redaction Request due 11/13/2025. Redacted Transcript Deadline set for 11/24/2025. Release of Transcript Restriction set for 1/21/2026.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(McGuirk, Kelly) (Entered: 10/23/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/70970233/44/denial-v-openai-inc/)
-
-### 📄 Doc #45 — 2025-10-23
-
-NOTICE OF FILING OF OFFICIAL TRANSCRIPT Notice is hereby given that an official transcript of a CONFERENCE proceeding held on 9/25/25 has been filed by the court reporter/transcriber in the above-captioned matter. The parties have seven (7) calendar days to file with the court a Notice of Intent to Request Redaction of this transcript. If no such Notice is filed, the transcript may be made remotely electronically available to the public without redaction after 90 calendar days...Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(McGuirk, Kelly) (Entered: 10/23/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/70970233/45/denial-v-openai-inc/)
-
-### 📄 Doc #43 — 2025-10-22
-
-LETTER addressed to Magistrate Judge Ona T. Wang from Rose S. Lee, Christopher S. Sun, and Margaret Graham dated October 21, 2025 re: Discovery Dispute Charts for October 29, 2025 Conference. Document filed by OpenAI Inc., OpenAI OpCo LLC, OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI GP LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Global, L.L.C., OpenAI Holdings LLC, OpenAI Holdings, LLC, OpenAI LLC, OpenAI LP, OpenAI OpCo LLC(a Delaware limited liability corporation), OpenAI OpCo, L.L.C., OpenAI Startup Fund GP I LLC, OpenAI Startup Fund GP I LLC(a Delaware limited liability company), OpenAI Startup Fund I LP, OpenAI Startup Fund I LP(a Delaware limited partnership), OpenAI Startup Fund Management LLC, OpenAI Startup Fund Management LLC(a Delaware limited liability company), OpenAI, Inc., OpenAI, LLC, OpenAI GP LLC, OpenAI Inc., OpenAI LP(a Delaware limited partnership), OpenAI Startup Fund Mangement, LLC. (Attachments: # 1 Exhibit A - Class Chart, # 2 Exhibit  …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/70970233/43/3/denial-v-openai-inc/)
-
-### 📄 Doc #41 — 2025-10-15
-
-TRANSCRIPT of Proceedings re: CONFERENCE held on 8/12/2025 before Magistrate Judge Ona T. Wang. Court Reporter/Transcriber: Tracy Groth, (212) 805-0320. Transcript may be viewed at the court public terminal or purchased through the Court Reporter/Transcriber before the deadline for Release of Transcript Restriction. After that date it may be obtained through PACER. Redaction Request due 11/5/2025. Redacted Transcript Deadline set for 11/17/2025. Release of Transcript Restriction set for 1/13/2026.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Moya, Goretti) (Entered: 10/15/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/70970233/41/denial-v-openai-inc/)
-
-### 📄 Doc #42 — 2025-10-15
-
-NOTICE OF FILING OF OFFICIAL TRANSCRIPT Notice is hereby given that an official transcript of a CONFERENCE proceeding held on 8/12/2025 has been filed by the court reporter/transcriber in the above-captioned matter. The parties have seven (7) calendar days to file with the court a Notice of Intent to Request Redaction of this transcript. If no such Notice is filed, the transcript may be made remotely electronically available to the public without redaction after 90 calendar days...Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Moya, Goretti) (Entered: 10/15/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/70970233/42/denial-v-openai-inc/)
-
-### 📄 Doc #40 — 2025-10-14
-
-MEMO ENDORSED ORDER in case 1:23-cv-08292-SHS-OTW; granting (630) Motion to Withdraw as Attorney. in case 1:25-md-03143-SHS-OTW. Attorney Katherine B Forrest terminated in case 1:25-md-03143-SHS-OTW. ENDORSEMENT: SO ORDERED. (Signed by Magistrate Judge Ona T. Wang on 10/14/2025) Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al. (ar) (Entered: 10/14/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/70970233/40/denial-v-openai-inc/)
-
-### 📄 Doc #39 — 2025-10-13
-
-MOTION for Katherine B. Forrest to Withdraw as Attorney . Document filed by OAI Corporation, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Holdings, LLC, OpenAI Inc., OpenAI LP, OpenAI OpCo LLC(a Delaware limited liability corporation), OpenAI Startup Fund GP I LLC, OpenAI Startup Fund I LP(a Delaware limited partnership), OpenAI Startup Fund Management LLC(a Delaware limited liability company).Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Forrest, Katherine) (Entered: 10/13/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/70970233/39/denial-v-openai-inc/)
-
-### 📄 Doc #— — 2025-10-01
-
-Status Conference
-
-### 📄 Doc #— — 2025-10-01
-
-Settlement Conference
-
-### 📄 Doc #38 — 2025-09-29
-
-ORDER: For the reasons discussed on the record: The Court reserves its ruling on Plaintiffs' motion regarding the collection of text and social media messages. (ECF 529). The Clerk of Court is respectfully directed to close the following ECF Nos. in Case No. 25-MD-3143: 144, 146, 394, 532, 533, 539, 541, 543, 549, 550, 553, 557, 559, 561. The Clerk of Court is respectfully directed to close the following ECF Nos. in Case No. 23-CV-11195: 487. SO ORDERED. (Signed by Magistrate Judge Ona T. Wang on 9/29/2025) Motions terminated: (493 in 1:23-cv-10211-SHS-OTW, 634 in 1:23-cv-08292-SHS-OTW, 533 in 1:25-md-03143-SHS-OTW) LETTER MOTION to Compel Class Plaintiffs to Respond to Six RFAs addressed to Magistrate Judge Ona T. Wang from Katie Lynn Joyce, Elana Nightingale Dawson, and Rose Lee dated Sept. 8, 2025. filed by OpenAI, Inc., OpenAI GP LLC, OpenAI Startup Fund GP I LLC, OpenAI LP, OAI Corporation LLC, OpenAI OpCo, L.L.C., OpenAI Startup Fund I LP, OpenAI GP, LLC, OpenAI Holdings LLC, Ope …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/70970233/38/denial-v-openai-inc/)
-
 <details>
-<summary>已過濾的 11 筆程序性 entries（點擊展開）</summary>
+<summary>已過濾的 10 筆程序性 entries（點擊展開）</summary>
 
 - **Doc #112** (2026-03-06): CERTIFICATE OF SERVICE of Letter Brief in Response Response to Plaintiffs Discovery Dispute Brief (ECF 1383) and Related Exhibits A-C served on All Plaintiffs and Open AI Defendants on March 5, 2026. …
 - **Doc #105** (2026-02-23): CERTIFICATE OF SERVICE of ECF Doc. No. 1335 served on Plaintiffs on 2/20/2026. Document filed by OAI Corporation, OAI Corporation LLC, OpenAI GP LLC, OpenAI Global LLC, OpenAI Holdings LLC, OpenAI Inc…
@@ -1113,10 +1125,9 @@ ORDER: For the reasons discussed on the record: The Court reserves its ruling on
 - **Doc #80** (2026-01-16): MOTION for Emily L. Wang to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number NYSDC-32274446. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by OAI Corpora…
 - **Doc #75** (2026-01-07): NOTICE OF APPEARANCE by Zachary Scott Newman on behalf of OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Holdings, LLC, OpenAI LP, OpenAI OpCo LLC(a Delaware limited liability corpora…
 - **Doc #70** (2025-12-11): ORDER: It has come to the Court's attention that there are multiple outstanding motions in the above-captioned cases that have already been addressed at the Court's periodic discovery status conferenc…
-- **Doc #46** (2025-10-28): ORDER GRANTING MOTION TO ADMIT COUNSEL PRO HAC VICE granting (717) Motion for Drew H. Washington to Appear Pro Hac Vice in case 1:23-cv-08292-SHS-OTW; granting (969) Motion for Drew H. Washington to A…
 
 </details>
 
 ---
 
-*產生時間：2026-11-01 01:26 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:37 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

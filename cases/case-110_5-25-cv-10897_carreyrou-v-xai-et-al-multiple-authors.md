@@ -1,6 +1,6 @@
 # Case 110 — Carreyrou v. Anthropic PBC
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:47 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 02:06 UTC
 
 ---
 
@@ -14,7 +14,7 @@
 | Judge Assigned | P. Casey Pitts |
 | Judge Referred | Nathanael M. Cousins |
 | Date Filed | 2025-12-22 |
-| Date Last Filing | 2026-10-19 |
+| Date Last Filing | 2026-11-24 |
 | Cause | 17:501 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -34,11 +34,41 @@
 
 - ✅ Court 一致：dashboard 寫「N.D. Cal.」，CourtListener 為「N.D. California」
 - ✅ Judge 一致：dashboard 寫「P. Casey Pitts」，CourtListener 為「P. Casey Pitts」
-- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-10-19
+- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-11-24
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：157 筆／**已過濾程序性 entries**：43 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：159 筆／**已過濾程序性 entries**：41 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #237 — 2026-11-24
+
+Order on Motion for Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72069211/237/carreyrou-v-anthropic-pbc/)
+
+### 📄 Doc #236 — 2026-11-24
+
+Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72069211/236/carreyrou-v-anthropic-pbc/)
+
+### 📄 Doc #235 — 2026-11-16
+
+Opposition/Response to Motion
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72069211/235/carreyrou-v-anthropic-pbc/)
+
+### 📄 Doc #234 — 2026-11-09
+
+REPLY (re 232 MOTION to Stay Discovery Pending Motion to Dismiss ) Anthropic's Reply ISO Motion to Stay Discovery Pending Motion to Dismiss filed byAnthropic PBC. (Chaikovsky, Yar) (Filed on 11/9/2026) (Entered: 11/09/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72069211/234/carreyrou-v-anthropic-pbc/)
+
+### 📄 Doc #233 — 2026-11-02
+
+OPPOSITION/RESPONSE (re 232 MOTION to Stay Discovery Pending Motion to Dismiss ) filed byLisa Barretta, Cambronne Inc., Michael Kochin, Matthew Sacks. (Attachments: # 1 Declaration of L. Martin, # 2 Exhibit A)(Brannen, Elizabeth) (Filed on 11/2/2026) (Entered: 11/02/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72069211/233/2/carreyrou-v-anthropic-pbc/)
 
 ### 📄 Doc #232 — 2026-10-19
 
@@ -892,24 +922,8 @@ ADMINISTRATIVE MOTION to Set a Briefing Schedule for Motion to Sever and Disposi
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72069211/85/2/carreyrou-v-anthropic-pbc/)
 
-### 📄 Doc #78 — 2026-01-27
-
-STIPULATION re 1 Complaint, To Extend Defendant X.AI Corp.'s Deadline To Respond to Complaint filed by xAI Corporation. (Cullen, Brendan) (Filed on 1/27/2026) (Entered: 01/27/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/72069211/78/carreyrou-v-anthropic-pbc/)
-
-### 📄 Doc #— — 2026-01-27
-
-Notice of Appearance/Substitution/Change/Withdrawal of Attorney
-
-### 📄 Doc #72 — 2026-01-27
-
-STIPULATION Setting Time to Respond to Complaint filed by Google LLC. (Kramer, David) (Filed on 1/27/2026) (Entered: 01/27/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/72069211/72/carreyrou-v-anthropic-pbc/)
-
 <details>
-<summary>已過濾的 43 筆程序性 entries（點擊展開）</summary>
+<summary>已過濾的 41 筆程序性 entries（點擊展開）</summary>
 
 - **Doc #217** (2026-08-11): NOTICE of Change of Address by Christopher M Rigali (Re Updated Address for Christopher M. Rigali and Jacqueline Sahlberg) (Rigali, Christopher) (Filed on 8/11/2026) (Entered: 08/11/2026)
 - **Doc #202** (2026-06-30): Certificate of Interested Entities by Lisa Barretta, Cambronne Inc., Michael Kochin, Matthew Sacks, Philip Shishkin identifying Other Affiliate Freedman Normand Friedland LLP, Other Affiliate ClaimsHe…
@@ -952,11 +966,9 @@ STIPULATION Setting Time to Respond to Complaint filed by Google LLC. (Kramer, D
 - **Doc #76** (2026-01-27): NOTICE of Appearance filed by Bretton Laudeman on behalf of xAI Corporation (Laudeman, Bretton) (Filed on 1/27/2026) (Entered: 01/27/2026)
 - **Doc #75** (2026-01-27): NOTICE of Appearance filed by Amy E. Proctor on behalf of xAI Corporation (Proctor, Amy) (Filed on 1/27/2026) (Entered: 01/27/2026)
 - **Doc #74** (2026-01-27): NOTICE of Appearance filed by Brendan P. Cullen on behalf of xAI Corporation (Cullen, Brendan) (Filed on 1/27/2026) (Entered: 01/27/2026)
-- **Doc #77** (2026-01-27): Certificate of Interested Entities by xAI Corporation identifying Corporate Parent x.AI Holdings Corp. for xAI Corporation. (Cullen, Brendan) (Filed on 1/27/2026) (Entered: 01/27/2026)
-- **Doc #73** (2026-01-27): Certificate of Interested Entities by Google LLC identifying Corporate Parent Alphabet Inc., Holding Company of XXVI Holdings Inc., Other Affiliate XXVI Holdings, Inc., Holding Company of Google LLC f…
 
 </details>
 
 ---
 
-*產生時間：2026-11-01 01:47 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 02:06 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

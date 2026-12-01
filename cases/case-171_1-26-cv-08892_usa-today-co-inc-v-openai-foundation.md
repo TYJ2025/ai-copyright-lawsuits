@@ -1,6 +1,6 @@
 # Case 171 — USA Today Co., Inc. v. OpenAI Foundation
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:53 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 02:15 UTC
 
 ---
 
@@ -13,7 +13,7 @@
 | Court | District Court, S.D. New York (`nysd`) |
 | Judge Assigned | Sidney H. Stein |
 | Date Filed | 2026-10-08 |
-| Date Last Filing | 2026-10-30 |
+| Date Last Filing | 2026-11-23 |
 | Cause | 17:501 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -33,11 +33,105 @@
 
 - ⚠️ Court 可能不一致：dashboard 寫「S.D.N.Y. 1:26-cv-08892」，CourtListener 為「S.D. New York」
 - ⚠️ Judge 可能不一致：dashboard 寫「待分派」，CourtListener 為「Sidney H. Stein」
-- ℹ️ Dashboard progress 略落後 22 天：dashboard 最新日期 2026-10-08，CourtListener 最後 entry 2026-10-30
+- ⚠️ Dashboard progress **落後 46 天**：dashboard 最新日期 2026-10-08，CourtListener 最後 entry 2026-11-23——建議查看新近 entries 並補充 progress
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：98 筆／**已過濾程序性 entries**：18 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：114 筆／**已過濾程序性 entries**：20 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #102 — 2026-11-23
+
+Stipulation and Order
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74935682/102/usa-today-co-inc-v-openai-foundation/)
+
+### 📄 Doc #101 — 2026-11-20
+
+Exhibit A - Declaration of Lucky Vidmar in Support
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74935682/101/1/usa-today-co-inc-v-openai-foundation/)
+
+### 📄 Doc #100 — 2026-11-13
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74935682/100/usa-today-co-inc-v-openai-foundation/)
+
+### 📄 Doc #97 — 2026-11-12
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74935682/97/usa-today-co-inc-v-openai-foundation/)
+
+### 📄 Doc #98 — 2026-11-12
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74935682/98/usa-today-co-inc-v-openai-foundation/)
+
+### 📄 Doc #99 — 2026-11-12
+
+Order on Motion to File Amicus Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74935682/99/usa-today-co-inc-v-openai-foundation/)
+
+### 📄 Doc #95 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74935682/95/usa-today-co-inc-v-openai-foundation/)
+
+### 📄 Doc #96 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74935682/96/usa-today-co-inc-v-openai-foundation/)
+
+### 📄 Doc #94 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74935682/94/usa-today-co-inc-v-openai-foundation/)
+
+### 📄 Doc #93 — 2026-11-06
+
+Order on Motion to File Amicus Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74935682/93/usa-today-co-inc-v-openai-foundation/)
+
+### 📄 Doc #92 — 2026-11-06
+
+Order on Motion for Extension of Time AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to F …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74935682/92/usa-today-co-inc-v-openai-foundation/)
+
+### 📄 Doc #91 — 2026-11-03
+
+MOTION to Add Party(ies) AI Safety Asia, Brian J.A. Boyd, Buddhism & AI Initiative, Cara Project, Inc., Charles Camosy, David Atkinson, EdTech Law Center, Future of Life Institute, Irreplaceable, John C. Havens, and Noesis Collaborative as Additional Filers of Doc No. 2421. Document filed by AI Safety Asia, Brian J.A. Boyd, Buddhism & AI Initiative, Cara Project, Inc., Charles Camosy, David Atkinson, EdTech Law Center PLLC, Future of Life Institute, Irreplaceable, John C. Havens, Noesis Collaborative.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Huff, Kylie) (Entered: 11/03/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74935682/91/usa-today-co-inc-v-openai-foundation/)
+
+### 📄 Doc #— — 2026-11-02
+
+Notice Regarding Pro Hac Vice Motion
+
+### 📄 Doc #89 — 2026-10-30
+
+MEMORANDUM OF LAW IN SUPPORT OF PROPOSED AMICI CURIAE E.H. AND W.E.'S MOTION FOR LEAVE TO FILE AMICUS BRIEF re: (88 in 1:26-cv-08892-SHS) MOTION to File Amicus Brief. Document filed by E.H., W.E. (Attachments: # 1 Exhibit A, # 2 Exhibit B)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al. (vfr) (Entered: 11/02/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74935682/89/2/usa-today-co-inc-v-openai-foundation/)
+
+### 📄 Doc #88 — 2026-10-30
+
+NOTICE OF MOTION BY PROPOSED AMICI CURIAE E.H. AND W.E. FOR LEAVE TO FILE AMICUS BRIEF. Document files by E.H., W.E. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al. (vfr) (Entered: 11/02/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74935682/88/usa-today-co-inc-v-openai-foundation/)
+
+### 📄 Doc #90 — 2026-10-30
+
+***SEALED*** CONTACT INFORMATION FOR PRO SE AMICI E.H. AND W.E. FOR COURT USE ONLY. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al.(vfr) (Entered: 11/02/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74935682/90/usa-today-co-inc-v-openai-foundation/)
 
 ### 📄 Doc #70 — 2026-10-30
 
@@ -578,8 +672,9 @@ STATEMENT OF RELATEDNESS re: that this action be filed as related to 1:25-md-031
 [CourtListener 連結](https://www.courtlistener.com/docket/74935682/3/usa-today-co-inc-v-openai-foundation/)
 
 <details>
-<summary>已過濾的 18 筆程序性 entries（點擊展開）</summary>
+<summary>已過濾的 20 筆程序性 entries（點擊展開）</summary>
 
+- **Doc #—** (2026-11-02): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. (76 in 1:26-cv-08892-SHS, 159 in 1:25-cv-09912-SHS, 165 in 1:26-cv-03625-SHS, 426 in 1:25-cv-03297-SHS-OTW, 697 in 1:24-cv-01515-SHS-OTW…
 - **Doc #76** (2026-10-30): MOTION for Serge A. Voronov to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number NYSDC-33700712. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Mike Kno…
 - **Doc #81** (2026-10-30): NOTICE OF APPEARANCE by Matthew Stewart Warren on behalf of Gregory Leppert. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Warren, Matthew) (Entered: 10/30/2026)
 - **Doc #69** (2026-10-30): NOTICE OF APPEARANCE by Candice Yandam Riviere on behalf of Mike Knoop, Professor Daniel Lowd, Professor Douglas C Schmidt. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Yandam Riviere, Can…
@@ -588,6 +683,7 @@ STATEMENT OF RELATEDNESS re: that this action be filed as related to 1:25-md-031
 - **Doc #—** (2026-10-29): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. (665 in 1:24-cv-01515-SHS-OTW, 147 in 1:25-cv-09904-SHS, 775 in 1:25-cv-04315-SHS-OTW, 37 in 1:26-cv-06966-SHS, 84 in 1:26-cv-01947-SHS,…
 - **Doc #58** (2026-10-28): MOTION for Brendan P. Cullen to Appear Pro Hac Vice . Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Khosla Ventures, LLC. (Attachments: # 1 Affidavit in Suppor…
 - **Doc #59** (2026-10-28): MOTION for Laura K. Oswell to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number NYSDC-33686551. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Khosla Ve…
+- **Doc #87** (2026-10-27): ORDER FOR ADMISSION PRO HAC VICE in case 1:23-cv-08292-SHS-OTW; granting (2116) Motion for Danielle Van Lier to Appear Pro Hac Vice in case 1:25-md-03143-SHS-OTW. (Signed by Magistrate Judge Ona T. Wa…
 - **Doc #53** (2026-10-27): MOTION for John F. Bash to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number NYSDC-33679675. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Rick Santoru…
 - **Doc #—** (2026-10-26): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. (973 in 1:24-cv-03285-SHS-OTW, 52 in 1:26-cv-08892-SHS, 141 in 1:26-cv-03625-SHS, 881 in 1:23-cv-10211-SHS-OTW, 78 in 1:26-cv-01947-SHS,…
 - **Doc #52** (2026-10-26): MOTION for Anna B. Chauvet to Appear Pro Hac Vice . Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by A.I. Progress, Inc.. (Attachments: # 1 Affidavit of Anna B. C…
@@ -603,4 +699,4 @@ STATEMENT OF RELATEDNESS re: that this action be filed as related to 1:25-md-031
 
 ---
 
-*產生時間：2026-11-01 01:53 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 02:15 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

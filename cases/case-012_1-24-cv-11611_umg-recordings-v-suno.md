@@ -1,6 +1,6 @@
 # Case 12 — UMG Recordings, Inc. v. Suno, Inc.
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:09 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:10 UTC
 
 ---
 
@@ -14,7 +14,7 @@
 | Judge Assigned | F. Dennis Saylor IV |
 | Judge Referred | Paul G. Levenson |
 | Date Filed | 2024-06-24 |
-| Date Last Filing | 2026-10-30 |
+| Date Last Filing | 2026-11-23 |
 | Cause | 17:101 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -34,11 +34,65 @@
 
 - ✅ Court 一致：dashboard 寫「D. Mass.」，CourtListener 為「D. Massachusetts」
 - ✅ Judge 一致：dashboard 寫「Saylor IV / Hellerstein / Garnett」，CourtListener 為「F. Dennis Saylor IV」
-- ⚠️ Dashboard progress **落後 172 天**：dashboard 最新日期 2026-05-11，CourtListener 最後 entry 2026-10-30——建議查看新近 entries 並補充 progress
+- ⚠️ Dashboard progress **落後 196 天**：dashboard 最新日期 2026-05-11，CourtListener 最後 entry 2026-11-23——建議查看新近 entries 並補充 progress
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
 **實質性 entries**：172 筆／**已過濾程序性 entries**：28 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #— — 2026-11-23
+
+Notice of Filing of Official Transcript
+
+### 📄 Doc #310 — 2026-11-23
+
+NOTICE of Withdrawal of Appearance by Deeksha Kohli (Kohli, Deeksha) (Entered: 11/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68878608/310/umg-recordings-inc-v-suno-inc/)
+
+### 📄 Doc #308 — 2026-11-23
+
+Transcript of Status Conference (Digital Recording) held on November 10, 2026, before Chief Magistrate Judge Paul G. Levenson. The Transcript may be purchased through the Court Reporter, viewed at the public terminal, or viewed through PACER after it is released. Court Reporter Name and Contact Information: Kristin Kelley at kmob929@gmail.com. Redaction Request due 12/14/2026. Redacted Transcript Deadline set for 12/24/2026. Release of Transcript Restriction set for 2/22/2027. (DRK) (Entered: 11/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68878608/308/umg-recordings-inc-v-suno-inc/)
+
+### 📄 Doc #309 — 2026-11-23
+
+NOTICE is hereby given that an official transcript of a proceeding has been filed by the court reporter in the above-captioned matter. Counsel are referred to the Court's Transcript Redaction Policy, available on the court website at https://www.mad.uscourts.gov/caseinfo/transcripts.htm (DRK) (Entered: 11/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68878608/309/umg-recordings-inc-v-suno-inc/)
+
+### 📄 Doc #307 — 2026-11-23
+
+Magistrate Judge Paul G. Levenson: ELECTRONIC ORDER entered. The Court will hold its Order Regarding Sunos Privilege Log [ECF No. 306] temporarily under seal for 14 days. Because the Order contains references to materials that have not been filed on the public docket, the parties may notify the Court, during this 14-day period, if there is anything within the Order that requires redaction and the grounds for such redaction. After 14 days, the Order will become public absent such notification by the parties. (AT) (Entered: 11/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68878608/307/umg-recordings-inc-v-suno-inc/)
+
+### 📄 Doc #— — 2026-11-23
+
+Order
+
+### 📄 Doc #305 — 2026-11-23
+
+Magistrate Judge Paul G. Levenson: ELECTRONIC ORDER entered. Plaintiff Sony Music Entertainment shall, by December 1, 2026, respond to the following discovery requests as agreed by the parties: Sony's total views/events/units on Meta. Asserted Works plays on the social media platforms (TikTok, YouTube Shorts, Snapchat, and Meta). Missing monthly data from Carfora Exhibit 6 (SONY_SUNO_00040281). (AT) (Entered: 11/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68878608/305/umg-recordings-inc-v-suno-inc/)
+
+### 📄 Doc #304 — 2026-11-19
+
+Joint MOTION to Further Amend the Amended Scheduling Order by Suno, Inc..(Dukanovic, Ivana) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68878608/304/umg-recordings-inc-v-suno-inc/)
+
+### 📄 Doc #— — 2026-11-10
+
+Telephone Conference
+
+### 📄 Doc #303 — 2026-11-10
+
+Electronic Clerk's Notes for proceedings held before Magistrate Judge Paul G. Levenson: Status Conference held on 11/10/2026. The Court heard and considered the parties' arguments on discovery disputes. As to the deposition topic dispute, Mr. Dworkin to supplement his testimony in writing as discussed on the record. As to the composition of works included in AI licensing, Plaintiffs to identify whether the asserted works at issue in this litigation have been included in AI licensing as discussed on the record. As to financial and performance data, parties to submit a joint report to the Court no later than Tuesday, November 17, 2026, regarding status of agreed-upon productions. Plaintiffs' request for Suno's negotiation communications is denied. Parties to continue to confer regarding Sunos request for Plaintiffs negotiation communications. (Court Reporter: Digital Recording.) To order a copy of this Digital Recording, please go to https://forms.mad.uscourts.gov/Audio.html. For a trans …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68878608/303/umg-recordings-inc-v-suno-inc/)
 
 ### 📄 Doc #— — 2026-10-30
 
@@ -49,6 +103,12 @@ Order on Motion to Amend
 District Judge F. Dennis Saylor, IV: ELECTRONIC ORDER entered granting 290 Joint MOTION to Amend the Amended Scheduling Order.AMENDED ORDERED DEADLINES:Deadline for completion of thirdy-party depositions not implicated by § 1201 claim: 11/20/2026.Close of fact discovery related to Plaintiffs' § 1201 claim: 11/20/2026. serve RFAs: 12/4/2026. Trial expert dislcosure and initial expert reports: 1/28/2027. Rebuttal Expert Reports: 2/25/27.Reply Expert Reports: 3/25/27.Trial Expert Depositions: 5/20/27.Dispositive Motions: 6/22/27. (MMM) (Entered: 10/30/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/68878608/302/umg-recordings-inc-v-suno-inc/)
+
+### 📄 Doc #300 — 2026-10-28
+
+Magistrate Judge Paul G. Levenson: ORDER entered. Order Regarding Discovery Disputes (CEH) (Main Document 300 replaced on 11/13/2026) (AT). (Entered: 10/28/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68878608/300/umg-recordings-inc-v-suno-inc/)
 
 ### 📄 Doc #301 — 2026-10-28
 
@@ -906,64 +966,6 @@ NOTICE of Intent to Request Redaction by Brittany N. Lovejoy re 144 Transcript,,
 
 [CourtListener 連結](https://www.courtlistener.com/docket/68878608/162/umg-recordings-inc-v-suno-inc/)
 
-### 📄 Doc #— — 2025-10-30
-
-Motion Hearing
-
-### 📄 Doc #160 — 2025-10-30
-
-Electronic Clerk's Notes for proceedings held before District Judge F. Dennis Saylor, IV: Motion Hearing held by video on 10/30/2025. Case called; Arguments heard; Court takes matter under advisement. (Court Reporter: Richard Romanow at rhr3tubas@aol.com.)(Attorneys present: Moez Kaba for the plaintiff. Andrew Gass and Brittany Lovejoy for the defendants.) (MMM) (Entered: 10/30/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68878608/160/umg-recordings-inc-v-suno-inc/)
-
-### 📄 Doc #159 — 2025-10-29
-
-District Judge F. Dennis Saylor, IV: ORDER entered GRANTING 158 Motion to Seal. Counsel will receive an email within twenty-four (24) hours of this order with instructions for submitting sealed documents for which leave has been granted in accordance with the Local Rules of the U.S. District Court of Massachusetts. Counsel must include - Leave to file granted on (date of order)- in the caption of the document. (MAC) (Entered: 10/29/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68878608/159/umg-recordings-inc-v-suno-inc/)
-
-### 📄 Doc #158 — 2025-10-28
-
-MOTION to Seal by Atlantic Recording Corporation, Atlantic Records Group LLC, Capitol Records, LLC, Rhino Entertainment LLC, Sony Music Entertainment, The All Blacks U.S.A., Inc., UMG Recordings, Inc., Warner Music International Services Limited, Warner Records Inc.. (Attachments: # 1 Affidavit of Mariah Rivera in Support of Plaintiffs' Unopposed Motion to Seal)(Rivera, Mariah) (Entered: 10/28/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68878608/158/1/umg-recordings-inc-v-suno-inc/)
-
-### 📄 Doc #157 — 2025-10-27
-
-SUR-REPLY to Motion re 126 MOTION to Amend 1 Complaint,, filed by Suno, Inc.. (Gass, Andrew) (Entered: 10/27/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68878608/157/umg-recordings-inc-v-suno-inc/)
-
-### 📄 Doc #— — 2025-10-27
-
-Order on Motion for Leave to File Document
-
-### 📄 Doc #156 — 2025-10-27
-
-District Judge F. Dennis Saylor, IV: ELECTRONIC ORDER entered granting 155 MOTION for Leave to File Sur-Reply in Opposition to Plaintiffs' Motion for Leave to Amend. (MMM) (Entered: 10/27/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68878608/156/umg-recordings-inc-v-suno-inc/)
-
-### 📄 Doc #155 — 2025-10-24
-
-MOTION for Leave to File Sur-Reply in Opposition to Plaintiffs' Motion for Leave to Amend by Suno, Inc.. (Attachments: # 1 Exhibit A - Proposed Sur-Reply)(Gass, Andrew) (Entered: 10/24/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68878608/155/1/umg-recordings-inc-v-suno-inc/)
-
-### 📄 Doc #— — 2025-10-24
-
-Order
-
-### 📄 Doc #154 — 2025-10-24
-
-Magistrate Judge Paul G. Levenson: ELECTRONIC ORDER entered GRANTING in part and DENYING in part the discovery requests as set forth in 153 Letter/request (non-motion): The court grants additional discovery such that Plaintiffs shall add to their privilege logs otherwise responsive documents that are withheld as privileged, that pertain to either (i) the decision to bring this action against Defendant or (ii) the decision regarding whether to enter into a go-forward licensing agreement with Defendant, and which occurred between March and June of 2024. Plaintiffs and Defendant shall confer and by October 24, 2025, shall agree on the timing of disclosures as to whether Plaintiffs intend to rely on particular licensing agreements to rebut Factor Four of Defendants fair use defense. Should Plaintiffs propose to rely on any such licensing agreements, Plaintiffs shall produce those agreements and any communications with the corresponding third parties regarding those agreements, upon a sched …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68878608/154/umg-recordings-inc-v-suno-inc/)
-
-### 📄 Doc #— — 2025-10-22
-
-Order on Motion to Seal
-
 <details>
 <summary>已過濾的 28 筆程序性 entries（點擊展開）</summary>
 
@@ -1000,4 +1002,4 @@ Order on Motion to Seal
 
 ---
 
-*產生時間：2026-11-01 01:09 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:10 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

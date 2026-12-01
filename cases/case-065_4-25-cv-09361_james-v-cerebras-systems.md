@@ -1,6 +1,6 @@
 # Case 65 — James v. Cerebras Systems Inc.
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:32 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:44 UTC
 
 ---
 
@@ -14,7 +14,7 @@
 | Judge Assigned | Araceli Martinez-Olguin |
 | Judge Referred | Robert M. Illman |
 | Date Filed | 2025-10-30 |
-| Date Last Filing | 2026-10-27 |
+| Date Last Filing | 2026-11-30 |
 | Cause | 17:501 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Both |
@@ -34,11 +34,63 @@
 
 - ✅ Court 一致：dashboard 寫「N.D. Cal.」，CourtListener 為「N.D. California」
 - ✅ Judge 一致：dashboard 寫「Araceli Martinez-Olguin」，CourtListener 為「Araceli Martinez-Olguin」
-- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-10-27
+- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-11-30
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：99 筆／**已過濾程序性 entries**：34 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：108 筆／**已過濾程序性 entries**：35 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #108 — 2026-11-30
+
+Response ( Non Motion )
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71827684/108/james-v-cerebras-systems-inc/)
+
+### 📄 Doc #107 — 2026-11-25
+
+Transcript Order
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71827684/107/james-v-cerebras-systems-inc/)
+
+### 📄 Doc #106 — 2026-11-25
+
+Proposed Order
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71827684/106/james-v-cerebras-systems-inc/)
+
+### 📄 Doc #— — 2026-11-20
+
+Notice of Appearance/Substitution/Change/Withdrawal of Attorney
+
+### 📄 Doc #104 — 2026-11-20
+
+TRANSCRIPT ORDER for proceedings held on 10/27/2026 before Magistrate Judge Robert M. Illman by Christopher Farnsworth, Gary Morgenstein, for Recorded Proceeding - Oakland. (Fraerman, Alison) (Filed on 11/20/2026) (Entered: 11/20/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71827684/104/james-v-cerebras-systems-inc/)
+
+### 📄 Doc #103 — 2026-11-19
+
+STATUS REPORT re 100 Update Regarding Discovery Disputes by Cerebras Systems Inc.. (Van Nest, Robert) (Filed on 11/19/2026) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71827684/103/james-v-cerebras-systems-inc/)
+
+### 📄 Doc #102 — 2026-11-06
+
+ORDER re 101 Notice of Voluntary Dismissal of Claims and Related Schedule Adjustments. Signed by Judge Araceli Martinez-Olguin on 11/6/2026. (ads, COURT STAFF) (Filed on 11/6/2026) (Entered: 11/06/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71827684/102/james-v-cerebras-systems-inc/)
+
+### 📄 Doc #101 — 2026-11-05
+
+Joint Notice Regarding Clerical Error in Proposed Order Granting Stipulation of Voluntary Dismissal of Claims by Darius H. James and Related Schedule Adjustments by Christopher Farnsworth, Gary Morgenstein re 96 Order on Stipulation filed Jointly with Defendant Cerebras (Attachments: # 1 Proposed Order Exhibit A) (Cuba, Donald) (Filed on 11/5/2026) (Entered: 11/05/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71827684/101/james-v-cerebras-systems-inc/)
+
+### 📄 Doc #100 — 2026-10-27
+
+Minute Entry for proceedings held before Magistrate Judge Robert M. Illman: Discovery Hearing held on 10/27/2026. Defendants will submit updates as discussed no later than November 20, 2026. Discovery Hearing set for 12/1/2026 11:00 AM before Magistrate Judge Robert M. Illman. This proceeding will be held via a Zoom webinar.Webinar Access: All counsel, members of the public, and media may access the webinar information at https://www.cand.uscourts.gov/rmi Court Appearances: Advanced notice is required of counsel or parties who wish to be identified by the court as making an appearance or will be participating in the argument at the hearing. A list of names and emails must be sent to the CRD at rmicrd@cand.uscourts.gov no later than 11/24/2026 at 12:00 PM.Civ LR 77-3(d). Persons granted access to court proceedings held by telephone or videoconference are reminded that photographing, recording, and rebroadcasting of court proceedings, including screenshots or other visual copying of a he …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71827684/100/james-v-cerebras-systems-inc/)
 
 ### 📄 Doc #— — 2026-10-27
 
@@ -74,7 +126,7 @@ Order by Judge Araceli Martinez-Olguin granting 95 Stipulation of Voluntary Dism
 
 STIPULATION WITH PROPOSED ORDER filed by Christopher Farnsworth, Darius H. James, Gary Morgenstein. (Attachments: # 1 Proposed Order)(Duffner, Brendan) (Filed on 10/2/2026) (Entered: 10/02/2026)
 
-[CourtListener 連結](https://www.courtlistener.com/docket/71827684/95/james-v-cerebras-systems-inc/)
+[CourtListener 連結](https://www.courtlistener.com/docket/71827684/95/1/james-v-cerebras-systems-inc/)
 
 ### 📄 Doc #92 — 2026-09-22
 
@@ -567,8 +619,9 @@ Proposed Summons. (Turin, Yevgeniy) (Filed on 10/30/2025) (Entered: 10/30/2025)
 [CourtListener 連結](https://www.courtlistener.com/docket/71827684/2/james-v-cerebras-systems-inc/)
 
 <details>
-<summary>已過濾的 34 筆程序性 entries（點擊展開）</summary>
+<summary>已過濾的 35 筆程序性 entries（點擊展開）</summary>
 
+- **Doc #105** (2026-11-20): NOTICE of Appearance filed by Jalle H. Dafa on behalf of Christopher Farnsworth, Gary Morgenstein (Dafa, Jalle) (Filed on 11/20/2026) (Entered: 11/20/2026)
 - **Doc #99** (2026-10-21): NOTICE of Appearance filed by Claire Celeste Bonelli on behalf of Cerebras Systems Inc. (Bonelli, Claire) (Filed on 10/21/2026) (Entered: 10/21/2026)
 - **Doc #94** (2026-10-01): Order by Judge Araceli Martinez-Olguin granting 93 Motion for Pro Hac Vice as to Elizabeth Hunt. (ads, COURT STAFF) (Filed on 10/1/2026) (Entered: 10/01/2026)
 - **Doc #93** (2026-09-30): MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22531605.) filed by Christopher Farnsworth, Darius H. James, Gary Morgenstein. (Attachments: # 1 Exhibit Certificat…
@@ -608,4 +661,4 @@ Proposed Summons. (Turin, Yevgeniy) (Filed on 10/30/2025) (Entered: 10/30/2025)
 
 ---
 
-*產生時間：2026-11-01 01:32 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:44 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

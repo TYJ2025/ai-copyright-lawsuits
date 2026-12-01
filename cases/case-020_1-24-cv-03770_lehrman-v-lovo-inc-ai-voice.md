@@ -1,6 +1,6 @@
 # Case 20 — Lehrman v. Lovo, Inc.
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:14 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:19 UTC
 
 ---
 
@@ -53,7 +53,7 @@ ORDER granting 67 Motion to Withdraw as Attorney: GRANTED. Attorney Emily Grace 
 
 MOTION for Emily Grace Leen Hockett to Withdraw as Attorney for Plaintiffs. Document filed by John Doe, Paul Lehrman, Linnea Sage. (Attachments: # 1 Affidavit of Service, # 2 Proposed Order Granting Motion to Withdraw as Counsel).(Hockett, Emily) (Entered: 07/29/2026)
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68535780/67/lehrman-v-lovo-inc/)
+[CourtListener 連結](https://www.courtlistener.com/docket/68535780/67/2/lehrman-v-lovo-inc/)
 
 ### 📄 Doc #— — 2026-05-28
 
@@ -73,7 +73,7 @@ ORDER : In light of the bankruptcy filing noted at ECF 65, this case is hereby s
 
 SUGGESTION OF BANKRUPTCY upon the record as to defendant Lovo, Inc. . Document filed by Lovo, Inc. (Attachments: # 1 Exhibit A - Notice of Bankruptcy Case Filing).(Lazaroff, Michael) (Entered: 05/27/2026)
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68535780/65/lehrman-v-lovo-inc/)
+[CourtListener 連結](https://www.courtlistener.com/docket/68535780/65/1/lehrman-v-lovo-inc/)
 
 ### 📄 Doc #64 — 2026-05-22
 
@@ -579,4 +579,4 @@ COMPLAINT against Lovo, Inc.. (Filing Fee $ 405.00, Receipt Number ANYSDC-293627
 
 ---
 
-*產生時間：2026-11-01 01:14 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:19 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

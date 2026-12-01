@@ -1,6 +1,6 @@
 # Case 55 — Gracenote Media Services, LLC v. OpenAI Foundation
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:29 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:39 UTC
 
 ---
 
@@ -13,7 +13,7 @@
 | Court | District Court, S.D. New York (`nysd`) |
 | Judge Assigned | Sidney H. Stein |
 | Date Filed | 2026-03-10 |
-| Date Last Filing | 2026-10-30 |
+| Date Last Filing | 2026-11-23 |
 | Cause | 17:501 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -33,17 +33,117 @@
 
 - ✅ Court 一致：dashboard 寫「S.D.N.Y.」，CourtListener 為「S.D. New York」
 - ✅ Judge 一致：dashboard 寫「Sidney H. Stein」，CourtListener 為「Sidney H. Stein」
-- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-10-30
+- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-11-23
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：129 筆／**已過濾程序性 entries**：31 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：146 筆／**已過濾程序性 entries**：31 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #129 — 2026-11-23
+
+Stipulation and Order
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72384605/129/gracenote-media-services-llc-v-openai-foundation/)
+
+### 📄 Doc #128 — 2026-11-20
+
+Exhibit A - Declaration of Lucky Vidmar in Support
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72384605/101/1/gracenote-media-services-llc-v-openai-foundation/)
+
+### 📄 Doc #127 — 2026-11-13
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72384605/127/gracenote-media-services-llc-v-openai-foundation/)
+
+### 📄 Doc #124 — 2026-11-12
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72384605/124/gracenote-media-services-llc-v-openai-foundation/)
+
+### 📄 Doc #125 — 2026-11-12
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72384605/125/gracenote-media-services-llc-v-openai-foundation/)
+
+### 📄 Doc #126 — 2026-11-12
+
+Order on Motion to File Amicus Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72384605/126/gracenote-media-services-llc-v-openai-foundation/)
+
+### 📄 Doc #122 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72384605/122/gracenote-media-services-llc-v-openai-foundation/)
+
+### 📄 Doc #123 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72384605/123/gracenote-media-services-llc-v-openai-foundation/)
+
+### 📄 Doc #121 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72384605/121/gracenote-media-services-llc-v-openai-foundation/)
+
+### 📄 Doc #120 — 2026-11-06
+
+Order on Motion to File Amicus Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72384605/120/gracenote-media-services-llc-v-openai-foundation/)
+
+### 📄 Doc #119 — 2026-11-06
+
+Order on Motion for Extension of Time AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to F …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72384605/119/gracenote-media-services-llc-v-openai-foundation/)
+
+### 📄 Doc #118 — 2026-11-03
+
+Add Party(ies)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72384605/118/gracenote-media-services-llc-v-openai-foundation/)
+
+### 📄 Doc #116 — 2026-11-02
+
+Exhibit B
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72384605/116/2/gracenote-media-services-llc-v-openai-foundation/)
+
+### 📄 Doc #114 — 2026-11-02
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72384605/114/gracenote-media-services-llc-v-openai-foundation/)
+
+### 📄 Doc #115 — 2026-11-02
+
+File Amicus Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72384605/115/gracenote-media-services-llc-v-openai-foundation/)
+
+### 📄 Doc #117 — 2026-11-02
+
+Remark
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72384605/117/gracenote-media-services-llc-v-openai-foundation/)
+
+### 📄 Doc #— — 2026-11-02
+
+Notice Regarding Pro Hac Vice Motion
 
 ### 📄 Doc #113 — 2026-10-30
 
 Proposed Order Proposed Order
 
-[CourtListener 連結](https://www.courtlistener.com/docket/72384605/86/2/gracenote-media-services-llc-v-openai-foundation/)
+[CourtListener 連結](https://www.courtlistener.com/docket/72384605/113/2/gracenote-media-services-llc-v-openai-foundation/)
 
 ### 📄 Doc #103 — 2026-10-30
 
@@ -776,4 +876,4 @@ AO 121 FORM COPYRIGHT - NOTICE OF SUBMISSION BY ATTORNEY. AO 121 Form Copyright 
 
 ---
 
-*產生時間：2026-11-01 01:29 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:39 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

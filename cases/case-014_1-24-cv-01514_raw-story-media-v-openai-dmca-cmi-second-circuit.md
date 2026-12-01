@@ -1,6 +1,6 @@
 # Case 14 — Raw Story Media, Inc. v. OpenAI Inc.
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:10 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:12 UTC
 
 ---
 
@@ -15,7 +15,7 @@
 | Judge Referred | Ona T. Wang |
 | Date Filed | 2024-02-28 |
 | Date Terminated | 2025-06-18 |
-| Date Last Filing | 2026-10-30 |
+| Date Last Filing | 2026-11-23 |
 | Cause | 17:1201 Digital Millennium Copyright Act |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -35,11 +35,111 @@
 
 - ⚠️ Court 可能不一致：dashboard 寫「S.D.N.Y. 1:24-cv-01514 → 2d Cir. 25-1756（案名 In Re: OpenAI, Inc. Copyright Infringement Litigation）」，CourtListener 為「S.D. New York」
 - ⚠️ Judge 可能不一致：dashboard 寫「McMahon（S.D.N.Y. 原審）／2d Cir. panel: Jacobs、Wesley、E. Lee」，CourtListener 為「Sidney H. Stein」
-- ⚠️ Dashboard progress **落後 226 天**：dashboard 最新日期 2026-03-18，CourtListener 最後 entry 2026-10-30——建議查看新近 entries 並補充 progress
+- ⚠️ Dashboard progress **落後 250 天**：dashboard 最新日期 2026-03-18，CourtListener 最後 entry 2026-11-23——建議查看新近 entries 並補充 progress
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：158 筆／**已過濾程序性 entries**：42 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：164 筆／**已過濾程序性 entries**：36 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #512 — 2026-11-23
+
+Stipulation and Order
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68290709/512/raw-story-media-inc-v-openai-inc/)
+
+### 📄 Doc #511 — 2026-11-20
+
+Exhibit A - Declaration of Lucky Vidmar in Support
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68290709/511/1/raw-story-media-inc-v-openai-inc/)
+
+### 📄 Doc #510 — 2026-11-13
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68290709/510/raw-story-media-inc-v-openai-inc/)
+
+### 📄 Doc #507 — 2026-11-12
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68290709/507/raw-story-media-inc-v-openai-inc/)
+
+### 📄 Doc #508 — 2026-11-12
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68290709/508/raw-story-media-inc-v-openai-inc/)
+
+### 📄 Doc #509 — 2026-11-12
+
+Order on Motion to File Amicus Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68290709/509/raw-story-media-inc-v-openai-inc/)
+
+### 📄 Doc #505 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68290709/505/raw-story-media-inc-v-openai-inc/)
+
+### 📄 Doc #506 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68290709/506/raw-story-media-inc-v-openai-inc/)
+
+### 📄 Doc #504 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68290709/504/raw-story-media-inc-v-openai-inc/)
+
+### 📄 Doc #503 — 2026-11-06
+
+Order on Motion to File Amicus Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68290709/503/raw-story-media-inc-v-openai-inc/)
+
+### 📄 Doc #502 — 2026-11-06
+
+Order on Motion for Extension of Time AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to F …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68290709/502/raw-story-media-inc-v-openai-inc/)
+
+### 📄 Doc #501 — 2026-11-03
+
+Add Party(ies)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68290709/501/raw-story-media-inc-v-openai-inc/)
+
+### 📄 Doc #499 — 2026-11-02
+
+Exhibit B
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68290709/499/2/raw-story-media-inc-v-openai-inc/)
+
+### 📄 Doc #497 — 2026-11-02
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68290709/497/raw-story-media-inc-v-openai-inc/)
+
+### 📄 Doc #498 — 2026-11-02
+
+File Amicus Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68290709/498/raw-story-media-inc-v-openai-inc/)
+
+### 📄 Doc #500 — 2026-11-02
+
+Remark
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68290709/500/raw-story-media-inc-v-openai-inc/)
+
+### 📄 Doc #— — 2026-11-02
+
+Notice Regarding Pro Hac Vice Motion
 
 ### 📄 Doc #496 — 2026-10-30
 
@@ -867,64 +967,8 @@ NOTICE OF FILING OF OFFICIAL TRANSCRIPT Notice is hereby given that an official 
 
 Notice Regarding Pro Hac Vice Motion
 
-### 📄 Doc #— — 2026-01-20
-
-Notice Regarding Pro Hac Vice Motion
-
-### 📄 Doc #— — 2026-01-20
-
-Discovery Hearing
-
-### 📄 Doc #— — 2026-01-16
-
-Set/Reset Deadlines: Brief due by 1/30/2026. Responses due by 2/4/2026 Associated Cases: 1:25-md-03143-SHS-OTW et al.(rro)
-
-### 📄 Doc #349 — 2026-01-16
-
-ORDER: The Court held a discovery status conference for all actions in this matter on Thursday, January 15, 2026. As ORDERED at the January 15 Conference: The Court held a discovery status conference for all actions in this matter on Thursday, January 15, 2026. As ORDERED at the January 15 Conference: News Plaintiffs' motion to compel Microsoft's production of output log data (ECF 1014) is DENIED as premature. The parties are directed to continue meeting and conferring and to provide an update in the January 22, 2026, joint status letter. OpenAI's motion for the Times's profit-and-loss statements (ECF Nos. 1028, 1032) is DENIED. News Plaintiffs' motion to compel OpenAI's production of output log data (ECF 1061) is GRANTED in part. OpenAI is directed to amend their PII redactions and re-produce the sample by January 22, 2026. OpenAI's motion for a protective order regarding Greg Brockman's deposition is DENIED. (ECF 1041). The deposition will be capped at 11 hours, however, Mr. Brockman …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68290709/349/raw-story-media-inc-v-openai-inc/)
-
-### 📄 Doc #— — 2026-01-16
-
-Notice Regarding Pro Hac Vice Motion
-
-### 📄 Doc #346 — 2026-01-15
-
-LETTER MOTION to Seal ECF 1103 addressed to Magistrate Judge Ona T. Wang from Caitlin Sinclaire Blythe, Christopher S. Sun, and Herman H. Yue dated January 15, 2026. Document filed by OpenAI Inc., OpenAI OpCo LLC, OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI GP LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Global, L.L.C., OpenAI Holdings LLC, OpenAI Holdings, LLC, OpenAI LLC, OpenAI LP, OpenAI OpCo LLC(a Delaware limited liability corporation), OpenAI OpCo, L.L.C., OpenAI Startup Fund GP I LLC, OpenAI Startup Fund GP I LLC(a Delaware limited liability company), OpenAI Startup Fund I LP, OpenAI Startup Fund I LP(a Delaware limited partnership), OpenAI Startup Fund Management LLC, OpenAI Startup Fund Management LLC(a Delaware limited liability company), OpenAI, Inc., OpenAI, Inc. Copyright Infringement Litigation, OpenAI, LLC, OpenAI GP LLC, OpenAI Inc., OpenAI LP(a Delaware limited partnership). (Attachments: # 1 Proposed Order )Filed In Associated Cases: 1:25-md- …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68290709/346/1/raw-story-media-inc-v-openai-inc/)
-
-### 📄 Doc #— — 2026-01-15
-
-Minute Entry for proceedings held before Magistrate Judge Ona T. Wang: Discovery Hearing held on 1/15/2026. Associated Cases: 1:25-md-03143-SHS-OTW et al.(Quinn, Diane)
-
-### 📄 Doc #347 — 2026-01-15
-
-DECLARATION of Maile Yeats-Rowe in Support re: (348 in 1:25-cv-04315-SHS-OTW, 1167 in 1:25-md-03143-SHS-OTW, 1159 in 1:23-cv-11195-SHS-OTW, 346 in 1:24-cv-01514-SHS-OTW, 734 in 1:25-cv-03482-SHS-OTW, 949 in 1:23-cv-08292-SHS-OTW, 289 in 1:25-cv-03297-SHS-OTW, 380 in 1:24-cv-01515-SHS-OTW) LETTER MOTION to Seal ECF (1103) addressed to Magistrate Judge Ona T. Wang from Caitlin Sinclaire Blythe, Christopher S. Sun, and Herman H. Yue dated January 15, 2026.. Document filed by OpenAI Inc., OpenAI OpCo LLC, OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI GP LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Global, L.L.C., OpenAI Holdings LLC, OpenAI Holdings, LLC, OpenAI LLC, OpenAI LP, OpenAI OpCo LLC(a Delaware limited liability corporation), OpenAI OpCo, L.L.C., OpenAI Startup Fund GP I LLC, OpenAI Startup Fund GP I LLC(a Delaware limited liability company), OpenAI Startup Fund I LP, OpenAI Startup Fund I LP(a Delaware limited partnership), OpenAI Startup Fund Management L …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68290709/347/raw-story-media-inc-v-openai-inc/)
-
-### 📄 Doc #344 — 2026-01-14
-
-ORDER denying without prejudice (1103) Letter Motion for Discovery in case 1:23-cv-11195-SHS-OTW; denying without prejudice (1061) Letter Motion for Discovery in case 1:25-md-03143-SHS-OTW. The Court is in receipt of News Plaintiffs' motion for an evidentiary hearing concerning the production of the 20 million chat logs, and OpenAI's response, discussed at ECF Nos. 1061 and 1126. News Plaintiffs' motion for an evidentiary hearing is DENIED without prejudice. Parties are directed to meet and confer and come to the January 15, 2026, discovery status conference prepared to discuss: (1) the process behind the "substitution" of "user-deleted data," and how the processes for deletion by users were or were not compliant with the May 13, 2025 Preservation Order; (2) the process behind "PII" redactions; and (3) the basis for excluding conversation logs generated for "litigation-related purposes," and the process involved in doing so. (ECF 1126 at 2). This will be the first issue that the Court  …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68290709/344/raw-story-media-inc-v-openai-inc/)
-
-### 📄 Doc #342 — 2026-01-13
-
-***EX-PARTE***DECLARATION of MAILE YEATS-ROWE in Support re: (1157 in 1:25-md-03143-SHS-OTW, 941 in 1:23-cv-08292-SHS-OTW, 341 in 1:25-cv-04315-SHS-OTW, 374 in 1:24-cv-01515-SHS-OTW, 1152 in 1:23-cv-11195-SHS-OTW, 283 in 1:25-cv-03297-SHS-OTW, 340 in 1:24-cv-01514-SHS-OTW, 728 in 1:25-cv-03482-SHS-OTW) LETTER MOTION to Seal Omnibus addressed to Magistrate Judge Ona T. Wang from Christopher S. Sun, Allison S. Blanco, Caitlin Sinclaire Blythe dated January 12, 2026.. Document filed by OpenAI Inc., OpenAI OpCo LLC, OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI GP LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Global, L.L.C., OpenAI Holdings LLC, OpenAI Holdings, LLC, OpenAI LLC, OpenAI LP, OpenAI OpCo LLC(a Delaware limited liability corporation), OpenAI OpCo, L.L.C., OpenAI Startup Fund GP I LLC, OpenAI Startup Fund GP I LLC(a Delaware limited liability company), OpenAI Startup Fund I LP, OpenAI Startup Fund I LP(a Delaware limited partnership), OpenAI Startup Fund M …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68290709/342/raw-story-media-inc-v-openai-inc/)
-
-### 📄 Doc #340 — 2026-01-12
-
-LETTER MOTION to Seal Omnibus addressed to Magistrate Judge Ona T. Wang from Christopher S. Sun, Allison S. Blanco, Caitlin Sinclaire Blythe dated January 12, 2026. Document filed by OpenAI Inc., OpenAI OpCo LLC, OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI GP LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Global, L.L.C., OpenAI Holdings LLC, OpenAI Holdings, LLC, OpenAI LLC, OpenAI LP, OpenAI OpCo LLC(a Delaware limited liability corporation), OpenAI OpCo, L.L.C., OpenAI Startup Fund GP I LLC, OpenAI Startup Fund GP I LLC(a Delaware limited liability company), OpenAI Startup Fund I LP, OpenAI Startup Fund I LP(a Delaware limited partnership), OpenAI Startup Fund Management LLC, OpenAI Startup Fund Management LLC(a Delaware limited liability company), OpenAI, Inc., OpenAI, LLC, OpenAI GP LLC, OpenAI Inc., OpenAI LP(a Delaware limited partnership). (Attachments: # 1 Proposed Order )Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Blythe, Caitlin) (Entered:  …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68290709/340/1/raw-story-media-inc-v-openai-inc/)
-
 <details>
-<summary>已過濾的 42 筆程序性 entries（點擊展開）</summary>
+<summary>已過濾的 36 筆程序性 entries（點擊展開）</summary>
 
 - **Doc #453** (2026-09-14): NOTICE OF APPEARANCE by Marc Holden Axelbaum on behalf of Benjamin Chess. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Axelbaum, Marc) (Entered: 09/14/2026)
 - **Doc #454** (2026-09-14): NOTICE OF APPEARANCE by Marc Holden Axelbaum on behalf of Ermira Murati. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Axelbaum, Marc) (Entered: 09/14/2026)
@@ -962,15 +1006,9 @@ LETTER MOTION to Seal Omnibus addressed to Magistrate Judge Ona T. Wang from Chr
 - **Doc #—** (2026-01-21): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. (739 in 1:25-cv-03482-SHS-OTW, 385 in 1:24-cv-01515-SHS-OTW, 954 in 1:23-cv-08292-SHS-OTW, 351 in 1:24-cv-01514-SHS-OTW, 594 in 1:24-cv-…
 - **Doc #—** (2026-01-21): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. (384 in 1:24-cv-01515-SHS-OTW, 953 in 1:23-cv-08292-SHS-OTW, 593 in 1:24-cv-03285-SHS-OTW, 1171 in 1:25-md-03143-SHS-OTW, 738 in 1:25-cv…
 - **Doc #351** (2026-01-20): MOTION for Kelly Marlene Hernandez to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number NYSDC-32286113. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by O…
-- **Doc #350** (2026-01-20): MOTION for Victor T. Chiu to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number NYSDC-32284964. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by OpenAI Inc…
-- **Doc #—** (2026-01-20): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. (322 in 1:24-cv-00084-SHS-OTW, 492 in 1:24-cv-04872-SHS-OTW, 1161 in 1:23-cv-11195-SHS-OTW, 382 in 1:24-cv-01515-SHS-OTW, 633 in 1:23-cv…
-- **Doc #—** (2026-01-16): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. (590 in 1:24-cv-03285-SHS-OTW, 1158 in 1:23-cv-11195-SHS-OTW, 948 in 1:23-cv-08292-SHS-OTW, 733 in 1:25-cv-03482-SHS-OTW, 347 in 1:25-cv…
-- **Doc #348** (2026-01-16): MOTION for Emily L. Wang to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number NYSDC-32274446. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by OAI Corpora…
-- **Doc #345** (2026-01-15): MOTION for Daniel T. Nguyen to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number NYSDC-32270151. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by OpenAI I…
-- **Doc #343** (2026-01-13): CERTIFICATE OF SERVICE of ECF 1159 on January 12, 2026. Document filed by OAI Corporation, OAI Corporation LLC, OAI Corporation, LLC, OpenAI GP LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Global, L…
 
 </details>
 
 ---
 
-*產生時間：2026-11-01 01:10 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:12 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

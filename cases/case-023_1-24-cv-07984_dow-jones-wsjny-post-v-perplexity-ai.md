@@ -1,6 +1,6 @@
 # Case 23 — Dow Jones & Company, Inc. v. Perplexity AI, Inc.
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:16 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:20 UTC
 
 ---
 
@@ -13,7 +13,7 @@
 | Court | District Court, S.D. New York (`nysd`) |
 | Judge Assigned | Katherine Polk Failla |
 | Date Filed | 2024-10-21 |
-| Date Last Filing | 2026-10-30 |
+| Date Last Filing | 2026-11-06 |
 | Cause | 17:101 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -33,21 +33,39 @@
 
 - ✅ Court 一致：dashboard 寫「S.D.N.Y.」，CourtListener 為「S.D. New York」
 - ✅ Judge 一致：dashboard 寫「Katherine Polk Failla」，CourtListener 為「Katherine Polk Failla」
-- ℹ️ Dashboard progress 略落後 11 天：dashboard 最新日期 2026-10-19，CourtListener 最後 entry 2026-10-30
+- ℹ️ Dashboard progress 略落後 18 天：dashboard 最新日期 2026-10-19，CourtListener 最後 entry 2026-11-06
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：161 筆／**已過濾程序性 entries**：39 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：162 筆／**已過濾程序性 entries**：38 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #231 — 2026-11-06
+
+MEMO ENDORSEMENT on re: 230 Letter, filed by Encyclopaedia Britannica, Inc., Merriam-Webster, Inc. ENDORSEMENT: Application GRANTED. As before, Perplexity may immediately produce to Britannica the Court's October 29, 2026 Sealed Order (Dkt. #226), and any other Order or document that encapsulates the Court's analysis and adjudication of Dow Jones's follow-on motion to compel (Dkt. #218). Britannica shall treat these documents as Highly Confidential under the protective orders in both the Dow Jones and Britannica cases, without prejudice to Britannica's right to challenge the designation in the future. (Signed by Judge Katherine Polk Failla on 11/6/2026) (rro) (Entered: 11/06/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280523/231/dow-jones-company-inc-v-perplexity-ai-inc/)
+
+### 📄 Doc #230 — 2026-11-05
+
+LETTER addressed to Judge Katherine Polk Failla from Y. Gloria Park dated November 5, 2026 re: Non-Party Britannica's Request for Access to Sealed Documents. Document filed by Encyclopaedia Britannica, Inc., Merriam-Webster, Inc...(Park, Yoonhee) (Entered: 11/05/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280523/230/dow-jones-company-inc-v-perplexity-ai-inc/)
+
+### 📄 Doc #229 — 2026-10-30
+
+MEMO ENDORSEMENT on re: 228 Letter filed by Steven Lieberman. ENDORSEMENT: Application GRANTED. Defendant Perplexity may produce to nonparties The Chicago Tribune and The Times all unredacted briefing and supporting documentation related to Plaintiffs' motions to compel (Dkt. #191, 218), and the documents Defendant has and will produce consistent with the Court's Sealed Orders on September 15, 2026 (See Sept. 15, 2026 Minute Entry; Dkt. #218-1), and October 29, 2026 (Dkt. #226). The non-parties are reminded to treat these productions as Highly Confidential, and to observe the protective orders in this case and their respective cases, without prejudice to the non-parties' right to challenge the designation in the future. (Signed by Judge Katherine Polk Failla on 10/30/2026) (rro) (Entered: 11/02/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280523/229/dow-jones-company-inc-v-perplexity-ai-inc/)
 
 ### 📄 Doc #228 — 2026-10-30
 
-Letter
+LETTER addressed to Judge Katherine Polk Failla from Steven Lieberman dated October 30, 2026 re: Non-Party Chicago Tribune and The Times Request for Access to Sealed Documents. Document filed by Steven Lieberman..(Lieberman, Steven) (Entered: 10/30/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/69280523/228/dow-jones-company-inc-v-perplexity-ai-inc/)
 
-### 📄 Doc #226 — 2026-10-30
+### 📄 Doc #226 — 2026-10-29
 
-Order on Motion to Compel
+***Sealed*** SEALED ORDER terminating 218 Motion to Compel. The Clerk of Court is directed to file this Order under seal. Further, the Clerk of Court is directed to terminate the pending motion at docket entry 218. SO ORDERED. (Signed by Judge Katherine Polk Failla on 10/29/2026) (mml) (Entered: 10/30/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/69280523/226/dow-jones-company-inc-v-perplexity-ai-inc/)
 
@@ -63,17 +81,17 @@ ORDER granting  221  Letter Motion to Seal. Application GRANTED. The Clerk of Co
 
 [CourtListener 連結](https://www.courtlistener.com/docket/69280523/225/dow-jones-company-inc-v-perplexity-ai-inc/)
 
+### 📄 Doc #223 — 2026-10-27
+
+LETTER RESPONSE in Opposition to Motion addressed to Judge Katherine Polk Failla from Andrew H. Schapiro dated October 27, 2026 re: 218 LETTER MOTION to Compel addressed to Judge Katherine Polk Failla from Susan J. Kohlmann dated October 22, 2026. . Document filed by Perplexity AI, Inc.. (Attachments: # 1 Exhibit 1-Email Correspondence Excerpt, # 2 Exhibit 2-Breakdown of Perplexity's October 15 Production).(Schapiro, Andrew) (Entered: 10/27/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280523/223/2/dow-jones-company-inc-v-perplexity-ai-inc/)
+
 ### 📄 Doc #222 — 2026-10-27
 
 ***SEALED***LETTER RESPONSE in Opposition to Motion addressed to Judge Katherine Polk Failla from Andrew H. Schapiro dated October 27, 2026 re: 218 LETTER MOTION to Compel addressed to Judge Katherine Polk Failla from Susan J. Kohlmann dated October 22, 2026. . Document filed by Perplexity AI, Inc.. (Attachments: # 1 Exhibit 1-Email Correspondence Excerpt, # 2 Exhibit 2-Breakdown of Perplexity's October 15 Production)Motion or Order to File Under Seal: 221 .(Schapiro, Andrew) (Entered: 10/27/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/69280523/222/dow-jones-company-inc-v-perplexity-ai-inc/)
-
-### 📄 Doc #223 — 2026-10-27
-
-LETTER RESPONSE in Opposition to Motion addressed to Judge Katherine Polk Failla from Andrew H. Schapiro dated October 27, 2026 re: 218 LETTER MOTION to Compel addressed to Judge Katherine Polk Failla from Susan J. Kohlmann dated October 22, 2026. . Document filed by Perplexity AI, Inc.. (Attachments: # 1 Exhibit 1-Email Correspondence Excerpt, # 2 Exhibit 2-Breakdown of Perplexity's October 15 Production).(Schapiro, Andrew) (Entered: 10/27/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280523/223/dow-jones-company-inc-v-perplexity-ai-inc/)
 
 ### 📄 Doc #221 — 2026-10-27
 
@@ -139,7 +157,7 @@ ORDER granting 203 Letter Motion for Extension of Time. Application GRANTED. The
 
 JOINT LETTER MOTION for Extension of Time to Complete Depositions addressed to Judge Katherine Polk Failla from Andrew H. Schapiro and Gianni P. Servodidio dated September 14, 2026. Document filed by Perplexity AI, Inc.. (Attachments: # 1 Proposed Order Amended Civil Case Management Plan and Scheduling Order).(Schapiro, Andrew) (Entered: 09/14/2026)
 
-[CourtListener 連結](https://www.courtlistener.com/docket/69280523/203/dow-jones-company-inc-v-perplexity-ai-inc/)
+[CourtListener 連結](https://www.courtlistener.com/docket/69280523/203/1/dow-jones-company-inc-v-perplexity-ai-inc/)
 
 ### 📄 Doc #201 — 2026-09-08
 
@@ -949,20 +967,8 @@ CONFIDENTIALITY AND PROTECTIVE ORDER...regarding procedures to be followed that 
 
 [CourtListener 連結](https://www.courtlistener.com/docket/69280523/62/dow-jones-company-inc-v-perplexity-ai-inc/)
 
-### 📄 Doc #60 — 2025-07-31
-
-PROPOSED STIPULATION AND ORDER. Document filed by Dow Jones & Company, Inc., NYP Holdings, Inc...(Katz, Brett) (Entered: 07/31/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280523/60/dow-jones-company-inc-v-perplexity-ai-inc/)
-
-### 📄 Doc #61 — 2025-07-31
-
-PROPOSED STIPULATION AND ORDER. Document filed by Dow Jones & Company, Inc., NYP Holdings, Inc...(Katz, Brett) (Entered: 07/31/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280523/61/dow-jones-company-inc-v-perplexity-ai-inc/)
-
 <details>
-<summary>已過濾的 39 筆程序性 entries（點擊展開）</summary>
+<summary>已過濾的 38 筆程序性 entries（點擊展開）</summary>
 
 - **Doc #224** (2026-10-27): CERTIFICATE OF SERVICE of ECF No. 222. Document filed by Perplexity AI, Inc...(Schapiro, Andrew) (Entered: 10/27/2026)
 - **Doc #220** (2026-10-23): CERTIFICATE OF SERVICE of 218 Plaintiffs' Letter Motion to Compel served on Perplexity AI on 10/22/2026. Document filed by Dow Jones & Company, Inc., NYP Holdings, Inc...(Kohlmann, Susan) (Entered: 10…
@@ -970,13 +976,13 @@ PROPOSED STIPULATION AND ORDER. Document filed by Dow Jones & Company, Inc., NYP
 - **Doc #214** (2026-09-23): ORDER GRANTING MOTION TO ADMIT COUNSEL PRO HAC VICE granting 211 Motion for Andrew M. Gass to Appear Pro Hac Vice. The Clerk of Court is directed to terminate the pending motion at docket entry 211.. …
 - **Doc #—** (2026-09-23): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 212 MOTION for Brett M. Sandford to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33480234. Motion and supporting pap…
 - **Doc #—** (2026-09-23): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 211 MOTION for Andrew M. Gass to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33480220. Motion and supporting papers…
+- **Doc #211** (2026-09-22): MOTION for Andrew M. Gass to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33480220. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Perplexit…
+- **Doc #212** (2026-09-22): MOTION for Brett M. Sandford to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33480234. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Perple…
 - **Doc #206** (2026-09-22): NOTICE OF APPEARANCE by Joseph Richard Wetzel, Jr on behalf of Perplexity AI, Inc...(Wetzel, Joseph) (Entered: 09/22/2026)
 - **Doc #207** (2026-09-22): NOTICE OF APPEARANCE by Sarang Damle on behalf of Perplexity AI, Inc...(Damle, Sarang) (Entered: 09/22/2026)
 - **Doc #208** (2026-09-22): NOTICE OF APPEARANCE by Margaret Graham on behalf of Perplexity AI, Inc...(Graham, Margaret) (Entered: 09/22/2026)
 - **Doc #209** (2026-09-22): NOTICE OF APPEARANCE by Cory Daniel Struble on behalf of Perplexity AI, Inc...(Struble, Cory) (Entered: 09/22/2026)
 - **Doc #210** (2026-09-22): NOTICE OF APPEARANCE by Julia Rose Miller on behalf of Perplexity AI, Inc...(Miller, Julia) (Entered: 09/22/2026)
-- **Doc #211** (2026-09-22): MOTION for Andrew M. Gass to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33480220. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Perplexit…
-- **Doc #212** (2026-09-22): MOTION for Brett M. Sandford to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33480234. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Perple…
 - **Doc #202** (2026-09-14): NOTICE OF APPEARANCE by Katy Akopjan on behalf of Perplexity AI, Inc...(Akopjan, Katy) (Entered: 09/14/2026)
 - **Doc #197** (2026-09-03): CERTIFICATE OF SERVICE of ECF No. 195 served on Dow Jones & Company, Inc. and NYP Holdings, Inc. on September 2, 2026. Document filed by Perplexity AI, Inc...(Schapiro, Andrew) (Entered: 09/03/2026)
 - **Doc #192** (2026-08-28): CERTIFICATE OF SERVICE of ECF Nos. 188 and 191 served on Perplexity AI, Inc. on August 27 and August 28, 2026. Document filed by Dow Jones & Company, Inc., NYP Holdings, Inc...(Kohlmann, Susan) (Enter…
@@ -1002,10 +1008,9 @@ PROPOSED STIPULATION AND ORDER. Document filed by Dow Jones & Company, Inc., NYP
 - **Doc #74** (2025-09-10): NOTICE OF APPEARANCE by Jessica Anne Rose on behalf of Perplexity AI, Inc...(Rose, Jessica) (Entered: 09/10/2025)
 - **Doc #75** (2025-09-10): NOTICE OF APPEARANCE by Dylan I Scher on behalf of Perplexity AI, Inc...(Scher, Dylan) (Entered: 09/10/2025)
 - **Doc #69** (2025-09-01): NOTICE OF APPEARANCE by Andrew H. Schapiro on behalf of Perplexity AI, Inc...(Schapiro, Andrew) (Entered: 09/01/2025)
-- **Doc #57** (2025-05-06): NOTICE OF APPEARANCE by Alison Irene Stein on behalf of Dow Jones & Company, Inc., NYP Holdings, Inc...(Stein, Alison) (Entered: 05/06/2025)
 
 </details>
 
 ---
 
-*產生時間：2026-11-01 01:16 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:20 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

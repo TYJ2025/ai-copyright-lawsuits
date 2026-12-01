@@ -1,6 +1,6 @@
 # Case 147 — SCI SPARK LLC v. AZKIJU
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:50 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 02:10 UTC
 
 ---
 
@@ -13,7 +13,7 @@
 | Court | District Court, W.D. Pennsylvania (`pawd`) |
 | Judge Assigned | W. Scott Hardy |
 | Date Filed | 2026-06-05 |
-| Date Last Filing | 2026-10-20 |
+| Date Last Filing | 2026-11-02 |
 | Cause | 17:501 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | None |
@@ -33,11 +33,15 @@
 
 - ⚠️ Court 可能不一致：dashboard 寫「W.D. Pa.」，CourtListener 為「W.D. Pennsylvania」
 - ⚠️ Judge 可能不一致：dashboard 寫「待分派」，CourtListener 為「W. Scott Hardy」
-- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-10-20
+- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-11-02
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：28 筆／**已過濾程序性 entries**：3 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：29 筆／**已過濾程序性 entries**：3 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #— — 2026-11-02
+
+Order
 
 ### 📄 Doc #46 — 2026-10-20
 
@@ -214,4 +218,4 @@ MOTION for Leave to File Excess Pages by SCI SPARK LLC. (Attachments: # 1 Propos
 
 ---
 
-*產生時間：2026-11-01 01:50 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 02:10 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

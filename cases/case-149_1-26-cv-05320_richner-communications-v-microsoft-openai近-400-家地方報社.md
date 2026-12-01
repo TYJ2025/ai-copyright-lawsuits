@@ -1,6 +1,6 @@
 # Case 149 — Richner Communications, Inc. v. Microsoft Corporation
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:51 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 02:11 UTC
 
 ---
 
@@ -13,7 +13,7 @@
 | Court | District Court, S.D. New York (`nysd`) |
 | Judge Assigned | — |
 | Date Filed | 2026-06-24 |
-| Date Last Filing | 2026-10-30 |
+| Date Last Filing | 2026-11-23 |
 | Cause | 17:501 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -33,11 +33,111 @@
 
 - ⚠️ Court 可能不一致：dashboard 寫「S.D.N.Y. 1:26-cv-05320」，CourtListener 為「S.D. New York」
 - ⚠️ Judge 可能不一致：dashboard 寫「待確認」，CourtListener 為「」
-- ⚠️ Dashboard progress **落後 128 天**：dashboard 最新日期 2026-06-24，CourtListener 最後 entry 2026-10-30——建議查看新近 entries 並補充 progress
+- ⚠️ Dashboard progress **落後 152 天**：dashboard 最新日期 2026-06-24，CourtListener 最後 entry 2026-11-23——建議查看新近 entries 並補充 progress
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：114 筆／**已過濾程序性 entries**：4 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：131 筆／**已過濾程序性 entries**：4 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #122 — 2026-11-23
+
+Stipulation and Order
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73528019/122/richner-communications-inc-v-microsoft-corporation/)
+
+### 📄 Doc #121 — 2026-11-20
+
+Exhibit A - Declaration of Lucky Vidmar in Support
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73528019/121/1/richner-communications-inc-v-microsoft-corporation/)
+
+### 📄 Doc #120 — 2026-11-13
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73528019/120/richner-communications-inc-v-microsoft-corporation/)
+
+### 📄 Doc #117 — 2026-11-12
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73528019/117/richner-communications-inc-v-microsoft-corporation/)
+
+### 📄 Doc #118 — 2026-11-12
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73528019/118/richner-communications-inc-v-microsoft-corporation/)
+
+### 📄 Doc #119 — 2026-11-12
+
+Order on Motion to File Amicus Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73528019/119/richner-communications-inc-v-microsoft-corporation/)
+
+### 📄 Doc #115 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73528019/115/richner-communications-inc-v-microsoft-corporation/)
+
+### 📄 Doc #116 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73528019/116/richner-communications-inc-v-microsoft-corporation/)
+
+### 📄 Doc #114 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73528019/114/richner-communications-inc-v-microsoft-corporation/)
+
+### 📄 Doc #113 — 2026-11-06
+
+Order on Motion to File Amicus Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73528019/113/richner-communications-inc-v-microsoft-corporation/)
+
+### 📄 Doc #112 — 2026-11-06
+
+Order on Motion for Extension of Time AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to F …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73528019/112/richner-communications-inc-v-microsoft-corporation/)
+
+### 📄 Doc #111 — 2026-11-03
+
+Add Party(ies)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73528019/111/richner-communications-inc-v-microsoft-corporation/)
+
+### 📄 Doc #109 — 2026-11-02
+
+Exhibit B
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73528019/109/2/richner-communications-inc-v-microsoft-corporation/)
+
+### 📄 Doc #107 — 2026-11-02
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73528019/107/richner-communications-inc-v-microsoft-corporation/)
+
+### 📄 Doc #108 — 2026-11-02
+
+File Amicus Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73528019/108/richner-communications-inc-v-microsoft-corporation/)
+
+### 📄 Doc #110 — 2026-11-02
+
+Remark
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73528019/110/richner-communications-inc-v-microsoft-corporation/)
+
+### 📄 Doc #— — 2026-11-02
+
+Notice Regarding Pro Hac Vice Motion
 
 ### 📄 Doc #106 — 2026-10-30
 
@@ -709,4 +809,4 @@ STATEMENT OF RELATEDNESS re: that this action be filed as related to 25-md-3143.
 
 ---
 
-*產生時間：2026-11-01 01:51 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 02:11 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

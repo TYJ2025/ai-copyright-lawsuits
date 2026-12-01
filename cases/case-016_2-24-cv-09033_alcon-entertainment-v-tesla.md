@@ -1,6 +1,6 @@
 # Case 16 — Alcon Entertainment, LLC v. Tesla, Inc.
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:13 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:15 UTC
 
 ---
 
@@ -11,10 +11,10 @@
 | Case Name | Alcon Entertainment, LLC v. Tesla, Inc. |
 | Docket Number | `2:24-cv-09033` |
 | Court | District Court, C.D. California (`cacd`) |
-| Judge Assigned | George H Wu |
+| Judge Assigned | George H. Wu |
 | Judge Referred | Rozella A. Oliver |
 | Date Filed | 2024-10-21 |
-| Date Last Filing | 2026-10-30 |
+| Date Last Filing | 2026-11-24 |
 | Cause | 17:501 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -33,28 +33,164 @@
 **自動比對結果：**
 
 - ✅ Court 一致：dashboard 寫「C.D. Cal.」，CourtListener 為「C.D. California」
-- ✅ Judge 一致：dashboard 寫「George H. Wu」，CourtListener 為「George H Wu」
-- ℹ️ Dashboard progress 略落後 1 天：dashboard 最新日期 2026-10-29，CourtListener 最後 entry 2026-10-30
+- ✅ Judge 一致：dashboard 寫「George H. Wu」，CourtListener 為「George H. Wu」
+- ℹ️ Dashboard progress 略落後 26 天：dashboard 最新日期 2026-10-29，CourtListener 最後 entry 2026-11-24
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：162 筆／**已過濾程序性 entries**：38 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：157 筆／**已過濾程序性 entries**：43 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #272 — 2026-11-24
+
+Proof of Service (subsequent documents)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/272/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #273 — 2026-11-24
+
+Proof of Service (subsequent documents)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/273/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #271 — 2026-11-24
+
+Sealed Document
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/271/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #270 — 2026-11-24
+
+Sealed Document
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/270/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #269 — 2026-11-23
+
+Leave to File Document Under Seal
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/269/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #268 — 2026-11-23
+
+Leave to File Document Under Seal
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/268/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #267 — 2026-11-20
+
+Kosove Tr. Excerpts
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/267/1/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #266 — 2026-11-20
+
+Order
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/266/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #264 — 2026-11-20
+
+NOTICE OF MOTION AND MOTION for Summary Judgment filed by Defendants Elon Musk, Tesla, Inc.. Motion set for hearing on 1/25/2027 at 08:30 AM before Judge George H Wu. (Attachments: # 1 Redacted Document Tesla's Statement of Uncontroverted Facts_Redacted, # 2 Redacted Document Decl of Tesla Employee - Slip Sheet, # 3 Exhibit Tesla Employee Exhibit A, # 4 Redacted Document Tesla Employee Exhibits B and C [Slip Sheet], # 5 Declaration of Michael Robert Gale Declaration ISO MSJ, # 6 Redacted Document Exhibit D - September 29 2026 Gale Expert Report - Redacted, # 7 Redacted Document Exhibit E - Gale Rebuttal Report_Redacted, # 8 Redacted Document A. Johnson Decl. ISO Tesla MSJ - REDACTED, # 9 Exhibit F, # 10 Exhibit G, # 11 Redacted Document Exhibit H - 2026.07.20 Alcon - Pltf Objcs & Resps to Dft Tesla ROGS Set 2 (w-Ex. A + Verification) Nos. 11-18_Redacted, # 12 Exhibit I - 2029.09.29 Alcon - Pltf Expert Report of Howard Rodman (w-exs. 1-3), # 13 Exhibit J - 2026.10.29 Alcon - Second Decl …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/264/31/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #262 — 2026-11-19
+
+NOTICE OF MOTION AND MOTION for Summary Judgment filed by Defendant Elon Musk. Motion set for hearing on 1/25/2027 at 08:30 AM before Judge George H Wu. (Attachments: # 1 Dft Musk SUF ISO MSJ - Redacted, # 2 Declaration of Arwen Johnson ISO Dft Musk MSJ - Redacted, # 3 Tr. Excertps von Holzhausen - Redacted, # 4 Exhibit AA to Johnson Declaration - Redacted, # 5 Exhibit CC to Johnson Declaration - Redacted, # 6 Exhibit DD to Johnson Declaration - Redacted, # 7 Exhibit EE to Johnson Declaration - Redacted, # 8 Declaration of David Lee ISO Dft Musk MSJ - Redacted, # 9 Exhibit A to Lee Declaration - Redacted, # 10 Exhibit C to Lee Declaration - Redacted, # 11 Exhibit D to Lee Declaration - Redacted, # 12 Exhibit G to Lee Declaration - Redacted, # 13 Exhibit H to Lee Declaration - Redacted, # 14 Exhibit I to Lee Declaration - Redacted, # 15 Exhibit J to Lee Declaration, # 16 Proposed Order) (Johnson, Arwen) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/262/16/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #260 — 2026-11-19
+
+APPLICATION to file document under seal filed by Defendant Tesla, Inc.. (Attachments: # 1 Proposed Order)(Lee, Lennette) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/260/1/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #258 — 2026-11-19
+
+APPLICATION to file document under seal filed by Defendant Elon Musk. (Attachments: # 1 Proposed Order)(Johnson, Arwen) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/258/1/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #261 — 2026-11-19
+
+SEALED DECLARATION IN SUPPORT OF APPLICATION to file document under seal 260 filed by Defendant Tesla, Inc.. (Attachments: # 1 Unredacted Document 2026.11.19 - Defs. MSJ FINAL - SEALED, # 2 Unredacted Document Tesla's Statement of Uncontroverted Facts - SEALED, # 3 Unredacted Document Exhibit B - FULLY-SEALED, # 4 Unredacted Document Exhibit C - FULLY-SEALED, # 5 Unredacted Document Exhibit D, # 6 Unredacted Document Exhibit E, # 7 Unredacted Document Exhibit H, # 8 Unredacted Document Exhibit AA - FULLY-SEALED, # 9 Unredacted Document Exhibit BB - FULLY-SEALED, # 10 Unredacted Document Exhibit CC - FULLY-SEALED, # 11 Unredacted Document Exhibit DD - FULLY-SEALED, # 12 Unredacted Document Exhibit EE - FULLY-SEALED, # 13 Unredacted Document Exhibit FF - FULLY-SEALED, # 14 Unredacted Document Exhibit HH, # 15 Unredacted Document Tesla Employee Para. 12, # 16 Unredacted Document Tesla Employee Para. 3, # 17 Unredacted Document Tesla Employee Para. 11, # 18 Unredacted Document Von Holzhaus …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/261/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #259 — 2026-11-19
+
+SEALED DECLARATION IN SUPPORT OF APPLICATION to file document under seal 258 filed by Defendant Elon Musk. (Attachments: # 1 Dft Musk MSJ HIGHLIGHT-UNDER SEAL, # 2 Dft Musk SUF HIGHLIGHT-UNDER SEAL, # 3 Declaration of Arwen Johnson ISO Musk MSJ HIGHLIGHT-UNDER SEAL, # 4 Tr. Excerpts Adametz UNDER SEAL, # 5 Tr. Excerpts Chang UNDER SEAL, # 6 Tr. Excerpts Kim UNDER SEAL, # 7 Tr. Excerpts Singer Vol. 1 UNDER SEAL, # 8 Tr. Excerpts Singer Vol. 2 UNDER SEAL, # 9 Tr. Excerpts Tanaka UNDER SEAL, # 10 Tr. Excerpts von Holzhausen UNDER SEAL, # 11 Tr. Excerpts Yoo UNDER SEAL, # 12 Exhibit AA to Johnson Declaration UNDER SEAL, # 13 Exhibit BB to Johnson Declaration UNDER SEAL, # 14 Exhibit CC to Johnson Declaration UNDER SEAL, # 15 Exhibit DD to Johnson Declaration UNDER SEAL, # 16 Exhibit EE to Johnson Declaration UNDER SEAL, # 17 Exhibit FF to Johnson Declaration UNDER SEAL, # 18 Declaration of David Lee ISO Musk MSJ UNDER SEAL, # 19 Exhibit A to Lee Declaration Unredacted-UNDER SEAL, # 20 Exhi …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/259/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #257 — 2026-11-19
+
+NOTICE OF MOTION AND MOTION to Exclude THE OPINIONS AND TESTIMONY OF PLAINTIFFS RETAINED EXPERT JEFFREY SEDLIK UNDER DAUBERT AND FRE 702 filed by Defendants Elon Musk, Tesla, Inc.. Motion set for hearing on 1/25/2027 at 08:30 AM before Judge George H Wu. (Attachments: # 1 Declaration of Arwen R. Johnson, # 2 Exhibit A to A. Johnson Declaration, # 3 Exhibit B to A. Johnson Declaration, # 4 Exhibit C to A. Johnson Declaration, # 5 Exhibit D to A. Johnson Declaration, # 6 Exhibit E to A. Johnson Declaration, # 7 Proposed Order) (Johnson, Arwen) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/257/7/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #256 — 2026-11-19
+
+NOTICE OF MOTION AND MOTION to Exclude THE OPINIONS AND TESTIMONY OF PLAINTIFFS RETAINED EXPERT HOWARD A. RODMAN UNDER DAUBERT AND FRE 702 filed by Defendants Elon Musk, Tesla, Inc.. Motion set for hearing on 1/25/2027 at 08:30 AM before Judge George H Wu. (Attachments: # 1 Declaration of Arwen R. Johnson, # 2 Exhibit A to A. Johnson Declaration, # 3 Exhibit B to A. Johnson Declaration, # 4 Exhibit C to A. Johnson Declaration, # 5 Exhibit D to A. Johnson Declaration, # 6 Proposed Order) (Johnson, Arwen) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/256/6/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #255 — 2026-11-10
+
+ORDER GRANTING JOINT STIPULATION AND REQUEST FOR EXTENSION OF DEADLINE FOR THE COURT TO HEAR MOTIONS AND ENTER DEADLINES FOR THOSE MOTIONS 253 by Judge George H Wu. Hearings on said motions are set for January 25, 2027 at 8:30 a.m. There will be no further continuance of these dates. (SEE DOCUMENT FOR FURTHER DETAILS.) (rolm) (Entered: 11/12/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/255/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #254 — 2026-11-09
+
+ORDER GRANTING JOINT STIPULATION AND REQUEST FOR EXTENSION OF FACT DISCOVERY CUTOFF 252 by Judge George H Wu. The Court, having reviewed the Parties' Joint Stipulation and Request for Extension of Fact Discovery Cutoff ("Stipulation") and the declaration submitted in support thereof, finds that sufficient good cause has been shown for the requested relief. Therefore, the Stipulation is GRANTED. The Court ORDERS as follows: 1. The fact discovery cutoff set in Dkt. 209 as to the deposition of Franz von Holzhausen shall be extended from November 6, 2026, to November 16, 2026. (aco) (Entered: 11/10/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/254/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #253 — 2026-11-09
+
+Joint STIPULATION for Order REQUESTING EXTENSION OF DEADLINE FOR THE COURT TO HEAR MOTIONS AND ENTER DEADLINES FOR THOSE MOTIONS filed by Defendants Elon Musk, Tesla, Inc.. (Attachments: # 1 Declaration of Arwen Johnson, # 2 Declaration of Edward M. Anderson, # 3 Proposed Order)(Johnson, Arwen) (Entered: 11/09/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/253/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #252 — 2026-11-06
+
+Joint STIPULATION to Extend Discovery Cut-Off Date to November 16, 2026 filed by Defendants JOINT STIPULATION AND REQUEST FOR EXTENSION OF FACT DISCOVERY CUTOFF 209 Elon Musk, Tesla, Inc.. (Attachments: # 1 Declaration of Arwen Johnson ISO Joint Stipulation, # 2 Proposed Order Granting Joint Stipulation)(Johnson, Arwen) (Entered: 11/06/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/252/2/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #251 — 2026-11-03
+
+ORDER IN RESPONSE TO NOTICE TO FILER OF DEFICIENCIES IN FILED DOCUMENT 244 by Judge George H Wu. IT IS HEREBY ORDERED: The document is stricken. ECF No. 244 is stricken for the reason(s) stated in the Notice (ECF No. 249) filed on November 3, 2026. (rolm) (Entered: 11/03/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/251/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #250 — 2026-11-03
+
+ORDER by Magistrate Judge Rozella A. Oliver: granting in part and denying in part 205 Plaintiff's Motion to Compel Depositions of Elon Musk and Franz Von Holzhausen. See document for details. (RAO) (Entered: 11/03/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/250/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #— — 2026-11-03
+
+Appear Pro Hac Vice
+
+### 📄 Doc #247 — 2026-11-02
+
+STATUS REPORT JOINTLY SUBMITTED BY PLAINTIFF AND DEFENDANTS ELON MUSK AND TESLA, INC. Per October 30, 2026 Order Dkt 246 filed by Plaintiff Alcon Entertainment, LLC. (Anderson, Edward) (Entered: 11/02/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/247/alcon-entertainment-llc-v-tesla-inc/)
+
+### 📄 Doc #246 — 2026-10-30
+
+(In Chambers) Order by Magistrate Judge Rozella A. Oliver. The Court has reviewed the parties' October 28, 2026 status report 242 and believes the parties are close to reaching a compromise based on their representations, particularly with respect to Alcon's request in the alternative for a denial of a deposition of Musk to be without prejudice to renewal after the parties meet and confer on Tesla's anticipated motion for summary judgment and Tesla's representation that it will not bring a Rule 56 motion dependent on Musk's subjective intentionality. The Court therefore directs one final meet and confer effort and joint status report to be filed by November 2, 2026. The parties should continue efforts to schedule the 2-hour deposition of von Holzhausen. (TEXT ONLY ENTRY) (RAO) (Entered: 10/30/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/69280385/246/alcon-entertainment-llc-v-tesla-inc/)
 
 ### 📄 Doc #— — 2026-10-30
 
 Order
-
-### 📄 Doc #245 — 2026-10-30
-
-Appear Pro Hac Vice (G-64)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/245/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #244 — 2026-10-30
-
-Appear Pro Hac Vice (G-64)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/244/alcon-entertainment-llc-v-tesla-inc/)
 
 ### 📄 Doc #242 — 2026-10-28
 
@@ -822,173 +958,15 @@ Joint STIPULATION for Order Setting Briefing Schedule for Tesla, Inc. and Elon M
 
 [CourtListener 連結](https://www.courtlistener.com/docket/69280385/86/1/alcon-entertainment-llc-v-tesla-inc/)
 
-### 📄 Doc #85 — 2025-10-31
-
-ORDER GRANTING JOINT STIPULATION FOR ORDER EXTENDING TIME FOR DEFENDANTS TO RESPOND TO PLAINTIFF'S THIRD AMENDED COMPLAINT by Judge George H Wu. Having considered the Parties' Joint Stipulation for an Order Extending Time for Defendants to Respond to Plaintiff's Third Amended Complaint (the Stipulation), and good cause appearing, it is hereby ORDERED as follows: 1. The Stipulation is GRANTED. 2. Defendants' deadline to respond to Plaintiff's Third Amended Complaint (Dkt. No. 81) is extended from November 6, 2025, to December 8, 2025. RE: Joint STIPULATION for Extension of Time to File Answer, 84 . (aco) (Entered: 11/03/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/85/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #84 — 2025-10-31
-
-Joint STIPULATION for Extension of Time to File Answer to December 8, 2025 re Amended Complaint/Petition 81 filed by Defendants Elon Musk, Tesla, Inc., Warner Bros Discovery Inc. (Attachments: # 1 Proposed Order re Joint Stipulation for Extension of Time to Respond to Third Amended Complaint)(Cheng, Vivian) (Entered: 10/31/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/84/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #83 — 2025-10-17
-
-ORDER GRANTING JOINT STIPULATION FOR ORDER EXTENDING TIME FOR DEFENDANTS TO RESPOND TO PLAINTIFF'S THIRD AMENDED COMPLAINT by Judge George H Wu. It is hereby ORDERED as follows: 1. The Stipulation is GRANTED. 2. Defendants' deadline to respond to Plaintiff's Third Amended Complaint (Dkt. No. 81) is extended from October 23, 2025, to November 6, 2025. RE: Joint STIPULATION Extending Time to Answer the complaint, 82 . (aco) (Entered: 10/20/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/83/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #82 — 2025-10-16
-
-Joint STIPULATION Extending Time to Answer the complaint as to All Defendants, re Amended Complaint/Petition 81 filed by Defendants Warner Bros Discovery Inc, Elon Musk, Tesla, Inc.. (Attachments: # 1 Proposed Order)(Attorney Vivian C. Cheng added to party Elon Musk(pty:dft))(Cheng, Vivian) (Entered: 10/16/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/82/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #81 — 2025-10-02
-
-THIRD AMENDED COMPLAINT against Defendants All Defendants amending Amended Complaint/Petition, 70, filed by Plaintiff Alcon Entertainment, LLC(Anderson, Edward) (Entered: 10/02/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/81/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #80 — 2025-09-11
-
-MINUTES OF DEFENDANTS TESLA, INC. AND ELON MUSK'S MOTION TO DISMISS SECOND AMENDED COMPLAINT 73 ; and DEFENDANT WARNER BROS. DISCOVERY, INC.'S MOTION TO DISMISS SECOND AMENDED COMPLAINT 74 Hearing held before Judge George H Wu. The Court's Tentative Rulings on Defendants' Motions [73, 74], was issued on September 9, 2025 78 . Court and counsel confer. Based on the Tentative Ruling, and for reasons stated on the record, Defendants' Motions are GRANTED with leave to amend. Plaintiff will have until October 2, 2025 to file a Third Amended Complaint. Defendants' responses are due by no later than October 23, 2025.; granting 74 MOTION to Dismiss Case; granting 73 MOTION to Dismiss Case. Court Reporter: Terri A. Hourigan. (aco) (Entered: 09/11/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/80/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #— — 2025-09-09
-
-Text Only Scheduling Notice
-
-### 📄 Doc #79 — 2025-09-09
-
-TEXT-ONLY ENTRY - IN CHAMBERS: by Senior District Judge George H. Wu: The parties are advised that the MOTIONS HEARING 73 74, set for Thursday, September 11, 2025 at 8:30 a.m. will be held in-person. THERE IS NO PDF DOCUMENT ASSOCIATED WITH THIS ENTRY. (jag) TEXT ONLY ENTRY (Entered: 09/09/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/79/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #78 — 2025-09-09
-
-MINUTES IN CHAMBERS - TENTATIVE RULINGS ON DEFENDANTS TESLA, INC. AND ELON MUSK'S MOTION TO DISMISS SECOND AMENDED COMPLAINT 73 ; and DEFENDANT WARNER BROS. DISCOVERY, INC.'S MOTION TO DISMISS SECOND AMENDED COMPLAINT 74 by Judge George H Wu. Attached hereto is the Court's Tentative Rulings on Defendants' Motions [73, 74], set for hearing on September 11, 2025 at 8:30 a.m. (aco) (Entered: 09/09/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/78/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #77 — 2025-09-03
-
-NOTICE OF ERRATA filed by Plaintiff Alcon Entertainment, LLC. correcting MEMORANDUM in Opposition to Motion, 75 correcting 3 errata items in Declaration of Edward M. Anderson (Anderson, Edward) (Entered: 09/03/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/77/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #76 — 2025-08-28
-
-REPLY In Support NOTICE OF MOTION AND MOTION to Dismiss Case 73, NOTICE OF MOTION AND MOTION to Dismiss Case 74 filed by Defendants Elon Musk, Tesla, Inc., Warner Bros Discovery Inc. (McCallion, Kristen) (Entered: 08/28/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/76/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #75 — 2025-08-21
-
-MEMORANDUM in Opposition to NOTICE OF MOTION AND MOTION to Dismiss Case 74, NOTICE OF MOTION AND MOTION to Dismiss Case 73 filed by Plaintiff Alcon Entertainment, LLC. (Attachments: # 1 Declaration of Regina Yeh, # 2 Declaration of Edward M. Anderson, # 3 Exhibit 1, # 4 Exhibit 2, # 5 Exhibit 3, # 6 Exhibit 4)(Anderson, Edward) (Entered: 08/21/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/75/6/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #73 — 2025-07-30
-
-NOTICE OF MOTION AND MOTION to Dismiss Case filed by Defendants Elon Musk, Tesla, Inc.. Motion set for hearing on 9/11/2025 at 08:30 AM before Judge George H Wu. (Attachments: # 1 Memorandum ISO Motion to Dismiss Second Amended Complaint, # 2 Proposed Order Granting Motion to Dismiss Second Amended Complaint) (McCallion, Kristen) (Entered: 07/30/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/73/2/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #74 — 2025-07-30
-
-NOTICE OF MOTION AND MOTION to Dismiss Case filed by Defendant Warner Bros Discovery Inc. Motion set for hearing on 9/11/2025 at 08:30 AM before Judge George H Wu. (Attachments: # 1 Memorandum ISO Motion to Dismiss Second Amended Complaint, # 2 Proposed Order Granting Motion to Dismiss Second Amended Complaint) (McCallion, Kristen) (Entered: 07/30/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/74/2/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #72 — 2025-06-27
-
-ORDER GRANTING JOINT STIPULATION TO EXTEND TIME FOR DEFENDANTS TO RESPOND TO PLAINTIFF'S SECOND AMENDED COMPLAINT by Judge George H Wu. Having considered the Parties' Joint Stipulation to Extend Time for Defendants to Respond to Plaintiff's Second Amended Complaint (the Stipulation), and good cause appearing, it is hereby ORDERED as follows: 1. The Stipulation is GRANTED. 2. Defendants' deadline to respond to Plaintiff's Second Amended Complaint (Dkt. No. 70) is extended from June 30, 2025, to July 30, 2025. RE: Joint STIPULATION Extending Time to Answer the complaint, 71 . (aco) (Entered: 06/30/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/72/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #71 — 2025-06-26
-
-Joint STIPULATION Extending Time to Answer the complaint as to All Defendants, re Amended Complaint/Petition, 70 filed by Defendants Warner Bros Discovery Inc, Elon Musk, Tesla, Inc.. (Attachments: # 1 Proposed Order Granting Joint Stipulation for Order Extending Defendants' Deadline to Respond to Plaintiff's Second Amended Complaint)(Marchese, Christopher) (Entered: 06/26/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/71/1/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #70 — 2025-06-16
-
-SECOND AMENDED COMPLAINT against Defendants All Defendants amending Amended Complaint/Petition 37, filed by Plaintiff Alcon Entertainment, LLC (Attachments: # 1 Appendix 1, # 2 Appendix 2, # 3 Exhibit A, # 4 Exhibit B, # 5 Exhibit C, # 6 Exhibit D, # 7 Exhibit E, # 8 Exhibit F, # 9 Exhibit G, # 10 Exhibit H, # 11 Exhibit I, # 12 Exhibit J, # 13 Exhibit K)(Anderson, Edward) (Entered: 06/16/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/70/13/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #69 — 2025-05-30
-
-ORDER FURTHER EXTENDING PLAINTIFF'S DEADLINE TO FILE A SECOND AMENDED COMPLAINT BY FOURTEEN DAYS FROM JUNE 2, 2025 TO JUNE 16, 2025 TO FACILITATE FURTHER SETTLEMENT DISCUSSIONS by Judge George H Wu. It is hereby ORDERED as follows: 1. The Stipulation is GRANTED. 2. Plaintiff's deadline to file a Second Amended Complaint is extended from June 2, 2025 to June 16, 2025. RE: Joint STIPULATION for Extension of Time to Amend 68 . (aco) (Entered: 06/02/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/69/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #68 — 2025-05-29
-
-Joint STIPULATION for Extension of Time to Amend Amended Complaint/Petition 37 filed by Plaintiff Alcon Entertainment, LLC. (Attachments: # 1 Proposed Order)(Anderson, Edward) (Entered: 05/29/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/68/1/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #67 — 2025-05-13
-
-ORDER EXTENDING PLAINTIFF'S DEADLINE TO FILE A SECOND AMENDED COMPLAINT BY FOURTEEN DAYS FROM MAY 19, 2025 TO JUNE 2, 2025 TO FACILITATE FURTHER SETTLEMENT DISCUSSIONS by Judge George H Wu. It is hereby ORDERED as follows: 1. The Stipulation is GRANTED. 2. Plaintiff's deadline to file a Second Amended Complaint is extended from May 19, 2025 to June 2, 2025. RE: Joint STIPULATION for Extension of Time to Amend Amended Complaint 66 . (aco) (Entered: 05/14/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/67/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #66 — 2025-05-12
-
-Joint STIPULATION for Extension of Time to Amend Amended Complaint/Petition 37 filed by Plaintiff Alcon Entertainment, LLC. (Attachments: # 1 Proposed Order)(Anderson, Edward) (Entered: 05/12/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/66/1/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #65 — 2025-05-02
-
-STATUS REPORT On Court-Ordered Mediation filed by Plaintiff Alcon Entertainment, LLC. (Anderson, Edward) (Entered: 05/02/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/65/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #64 — 2025-04-10
-
-TRANSCRIPT ORDER as to Plaintiff Alcon Entertainment, LLC for Court Reporter. Court will contact Edward M. Anderson at edward@andersonyehlaw.com with further instructions regarding this order. Transcript preparation will not begin until payment has been satisfied with the court reporter. (Anderson, Edward) (Entered: 04/10/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/64/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #63 — 2025-04-07
-
-TRANSCRIPT ORDER as to Defendants Elon Musk, Tesla, Inc., Warner Bros Discovery Inc for Court Reporter. Court will contact Kristen Coolidge at coolidge@fr.com with further instructions regarding this order. Transcript preparation will not begin until payment has been satisfied with the court reporter. (Marchese, Christopher) (Entered: 04/07/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/63/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #62 — 2025-04-07
-
-MINUTES OF DEFENDANTS TESLA, INC. AND ELON MUSK'S MOTION TO DISMISS FIRST AMENDED COMPLAINT 48 ; and DEFENDANT WARNER BROS. DISCOVERY, INC.'S MOTION TO DISMISS FIRST AMENDED COMPLAINT 49 held before Judge George H Wu. Based on the Tentative Ruling, and for reasons stated on the record, Defendant's Motions are GRANTED with leave to amend. Court and counsel discuss settlement. The parties will have 21 days from the date of this order to mediate. If settlement is not reached, the Second Amended Complaint will be filed 21 days after the mediation deadline. Court Reporter: Sheri Kleeger. (lom) (Entered: 04/07/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/62/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #61 — 2025-04-04
-
-MINUTE ORDER - IN CHAMBERS by Judge George H Wu: Attached hereto is the Courts Tentative Rulings on Defendants Motions 48 49, set for hearing on April 7, 2025 at 8:30 a.m. (jag) (Entered: 04/07/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/61/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #60 — 2025-04-03
-
-TEXT-ONLY ENTRY - IN CHAMBERS: by Senior District Judge George H. Wu: The parties are advised that the MOTIONS HEARING 48 49, set for Monday, April 7, 2025 at 8:30 a.m. will be held in-person. THERE IS NO PDF DOCUMENT ASSOCIATED WITH THIS ENTRY. (jag) TEXT ONLY ENTRY (Entered: 04/03/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/69280385/60/alcon-entertainment-llc-v-tesla-inc/)
-
-### 📄 Doc #— — 2025-04-03
-
-Text Only Scheduling Notice
-
 <details>
-<summary>已過濾的 38 筆程序性 entries（點擊展開）</summary>
+<summary>已過濾的 43 筆程序性 entries（點擊展開）</summary>
 
+- **Doc #265** (2026-11-20): CERTIFICATE OF SERVICE filed by Defendants Elon Musk, Tesla, Inc., re Sealed Declaration in SupportDeclaration,,,,, 261 served on 11/20/2026. (Johnson, Arwen) (Entered: 11/20/2026)
+- **Doc #263** (2026-11-20): CERTIFICATE OF SERVICE filed by Defendant Elon Musk, re Sealed Declaration in SupportDeclaration,,,,,, 259 served on 11/20/2026. (Johnson, Arwen) (Entered: 11/20/2026)
+- **Doc #249** (2026-11-03): NOTICE of Deficiency in Electronically Filed Pro Hac Vice Application RE: APPLICATION of Non-Resident Attorney Lauren Myers to Appear Pro Hac Vice on behalf of Defendants Elon Musk, Tesla, Inc. (Pro H…
+- **Doc #248** (2026-11-03): ORDER by Judge George H Wu: granting 245 Non-Resident Attorney Sarah Landry-Reed APPLICATION to Appear Pro Hac Vice on behalf of Defendants Elon Musk, Tesla, Inc., designating Arwen R. Johnson as loca…
+- **Doc #245** (2026-10-30): APPLICATION of Non-Resident Attorney Sarah Landry-Reed to Appear Pro Hac Vice on behalf of Defendants Elon Musk, Tesla, Inc. (Pro Hac Vice Fee - $450 Fee Paid, Receipt No. ACACDC-43705448) filed by de…
+- **Doc #244** (2026-10-30): [DOCUMENT STRICKEN PER ORDER ON 11/3/26 SEE DOCKET NO. 251] APPLICATION of Non-Resident Attorney Lauren Myers to Appear Pro Hac Vice on behalf of Defendants Elon Musk, Tesla, Inc. (Pro Hac Vice Fee - …
 - **Doc #243** (2026-10-29): Notice of Appearance or Withdrawal of Counsel: for attorney Kelly L Perigoe counsel for Defendants Elon Musk, Tesla, Inc.. Adding Kelly L. Perigoe as counsel of record for Defendants for the reason in…
 - **Doc #241** (2026-10-28): Notice of Appearance or Withdrawal of Counsel: for attorney David Arthur Turner counsel for Plaintiff Alcon Entertainment, LLC. Adding Nicholas J. Pappas as counsel of record for Plaintiff Alcon Enter…
 - **Doc #240** (2026-10-28): Notice of Appearance or Withdrawal of Counsel: for attorney David Arthur Turner counsel for Plaintiff Alcon Entertainment, LLC. Adding David A. Turner as counsel of record for Plaintiff Alcon Entertai…
@@ -1026,10 +1004,9 @@ Text Only Scheduling Notice
 - **Doc #112** (2026-03-13): Notice of Appearance or Withdrawal of Counsel: for attorney Christopher S. Marchese counsel for Defendants Elon Musk, Tesla, Inc.. Adding David Lee as counsel of record for Tesla, Inc. and Elon Musk f…
 - **Doc #111** (2026-03-13): Notice of Appearance or Withdrawal of Counsel: for attorney Christopher S. Marchese counsel for Defendants Elon Musk, Tesla, Inc.. Adding Helen Trac as counsel of record for Tesla, Inc. and Elon Musk …
 - **Doc #92** (2026-01-15): Notice of Appearance or Withdrawal of Counsel: for attorney Christopher S. Marchese counsel for Defendants Elon Musk, Tesla, Inc.. Krista M. Carter is no longer counsel of record for the aforementione…
-- **Doc #59** (2025-04-01): ORDER by Judge George H Wu: granting 58 Non-Resident Attorney John S. Goetz APPLICATION to Appear Pro Hac Vice on behalf of Defendants Elon Musk, Tesla, Inc., Warner Bros Discovery Inc, designating Ch…
 
 </details>
 
 ---
 
-*產生時間：2026-11-01 01:13 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:15 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

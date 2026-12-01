@@ -1,6 +1,6 @@
 # Case 38 — Nazemian v. NVIDIA Corporation
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:21 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:29 UTC
 
 ---
 
@@ -14,7 +14,7 @@
 | Judge Assigned | Jon S. Tigar |
 | Judge Referred | Sallie Kim |
 | Date Filed | 2024-03-08 |
-| Date Last Filing | 2026-10-30 |
+| Date Last Filing | 2026-11-30 |
 | Cause | 17:501 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Both |
@@ -34,15 +34,219 @@
 
 - ✅ Court 一致：dashboard 寫「N.D. Cal.」，CourtListener 為「N.D. California」
 - ✅ Judge 一致：dashboard 寫「Jon S. Tigar」，CourtListener 為「Jon S. Tigar」
-- ⚠️ Dashboard progress **落後 175 天**：dashboard 最新日期 2026-05-08，CourtListener 最後 entry 2026-10-30——建議查看新近 entries 並補充 progress
+- ⚠️ Dashboard progress **落後 206 天**：dashboard 最新日期 2026-05-08，CourtListener 最後 entry 2026-11-30——建議查看新近 entries 並補充 progress
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：188 筆／**已過濾程序性 entries**：12 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：187 筆／**已過濾程序性 entries**：13 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #— — 2026-11-30
+
+Notice of Appearance/Substitution/Change/Withdrawal of Attorney
+
+### 📄 Doc #503 — 2026-11-25
+
+NOTICE by Nvidia Corporation re 480 MOTION for the Court to Issue a Letter of Request (Letter Rogatory) Under the Hague Convention (McCracken, Rachael) (Filed on 11/25/2026) (Entered: 11/25/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/503/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #500 — 2026-11-24
+
+Statement re 490 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Joint Status Report by Nvidia Corporation. (Attachments: # 1 Declaration of Ron Hagiz, # 2 Proposed Order)(Hagiz, Ron) (Filed on 11/24/2026) (Entered: 11/24/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/500/2/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #499 — 2026-11-24
+
+AMENDED COMPLAINT Second Consolidated Amended Complaint against Nvidia Corporation. Filed by Abdi Nazemian, Stewart ONan, Brian Keene, Susan Orlean, Andre Dubus, III. (Attachments: # 1 Exhibit A)(Nath, Rohit) (Filed on 11/24/2026) (Entered: 11/24/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/499/1/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #502 — 2026-11-24
+
+STIPULATION WITH PROPOSED ORDER Joint Stipulation and [Proposed] Order To Extend Time for Defendant To Respond To Second Amended Complaint filed by Nvidia Corporation. (McCracken, Rachael) (Filed on 11/24/2026) (Entered: 11/24/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/502/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #501 — 2026-11-24
+
+EXHIBITS re 490 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Joint Status Report : re Dkt. [490-2] filed byNvidia Corporation. (Related document(s) 490 ) (Hagiz, Ron) (Filed on 11/24/2026) (Entered: 11/24/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/501/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #498 — 2026-11-24
+
+Transcript of Proceedings held on November 19, 2026, before Judge Jon S. Tigar. Court Reporter/Transcriber Velvet Quill Communications, telephone number info@velvetquill.com. Per General Order No. 59 and Judicial Conference policy, this transcript may be viewed only at the Clerk's Office public terminal or may be purchased through the Court Reporter/Transcriber until the deadline for the Release of Transcript Restriction. After that date it may be obtained through PACER. Any Notice of Intent to Request Redaction, if required, is due no later than 5 business days from date of this filing. (Re 488 Transcript Order ) Release of Transcript Restriction set for 2/22/2027. (Related documents(s) 488 ) (Bazier, Jaquetta) (Filed on 11/24/2026) (Entered: 11/24/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/498/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #497 — 2026-11-23
+
+REPLY (re 479 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Plaintiffs' Motion for the Court to Issue a Letter Request Under the Hague Convention ) in Opposition to NVIDIAs Statement at Dkt. 485 filed byAndre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Salzman, Dylan) (Filed on 11/23/2026) (Entered: 11/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/497/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #495 — 2026-11-23
+
+ORDER ON MOTION TO MODIFY THE SCHEDULING ORDER AND FOR LEAVE TO AMEND AND MOTIONS FOR RELIEF FROM NONDISPOSITIVE ORDER OF MAGISTRATE JUDGE by Judge Jon S. Tigar re: 368 MOTION to Modify the Scheduling Order and for Leave to File Second Consolidated Amended Complaint re 367 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed filed by Abdi Nazemian, Susan Orlean, Andre Dubus, III, Brian Keene, Stewart ONan, 441 MOTION for Relief from Nondispositive Pretrial Order of Magistrate Judge filed by Nvidia Corporation and 461 MOTION for Relief from Nondispositive Pretrial Order of Magistrate Judge re 455 Order on Administrative Motion to Consider Whether Another Partys Material Should Be Sealed (Redacted) filed by Abdi Nazemian, Susan Orlean, Andre Dubus, III, Brian Keene, Stewart ONan. Amended Complaint due by 11/30/2026. (dms, COURT STAFF) (Filed on 11/23/2026) (Entered: 11/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/495/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #496 — 2026-11-23
+
+ORDER RE: ORDER ON MOTION TO MODIFY THE SCHEDULING ORDER AND FOR LEAVE TO AMEND AND MOTIONS FOR RELIEF FROM NONDISPOSITIVE ORDER OF MAGISTRATE JUDGE by Judge Jon S. Tigar re 495 ORDER ON MOTION TO MODIFY THE SCHEDULING ORDER AND FOR LEAVE TO AMEND AND MOTIONS FOR RELIEF FROM NONDISPOSITIVE ORDER OF MAGISTRATE JUDGE. Stipulated Proposed Redacted Order or Stipulation due by 11/30/2026. (dms, COURT STAFF) (Filed on 11/23/2026) (Entered: 11/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/496/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #492 — 2026-11-20
+
+Statement re 482 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed by Nvidia Corporation. (Attachments: # 1 Declaration of Nima Hefazi, # 2 Proposed Order)(Hefazi, Nima) (Filed on 11/20/2026) (Entered: 11/20/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/492/2/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #493 — 2026-11-20
+
+TRANSCRIPT ORDER for proceedings held on November 19, 2026 before Judge Jon S. Tigar by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean, for Recorded Proceeding - Oakland. (Saveri, Joseph) (Filed on 11/20/2026) (Entered: 11/20/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/493/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #494 — 2026-11-20
+
+EXHIBITS re 482 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Dkt. [482-1] filed byNvidia Corporation. (Related document(s) 482 ) (Hefazi, Nima) (Filed on 11/20/2026) (Entered: 11/20/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/494/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #490 — 2026-11-19
+
+Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Joint Status Report filed by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Attachments: # 1 Declaration of William W. Castillo Guardado ISO Plaintiffs' Admin Motion to Consider Whether Another Party's Material Should Be Sealed, # 2 Joint Status Report, # 3 Proposed Order)(Rice, Diane) (Filed on 11/19/2026) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/490/3/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #491 — 2026-11-19
+
+STATUS REPORT Joint Status Report re November 30, 2026 Discovery Hearing by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Rice, Diane) (Filed on 11/19/2026) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/491/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #489 — 2026-11-19
+
+TRANSCRIPT ORDER for proceedings held on November 19, 2026 before Judge Jon S. Tigar by Nvidia Corporation, for Recorded Proceeding - Oakland. (McCracken, Rachael) (Filed on 11/19/2026) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/489/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #487 — 2026-11-19
+
+Minute Entry for proceedings held before Judge Jon S. Tigar: Motion Hearing held on 11/19/2026. Arguments heard from the parties. Motion taken under submission. Written order to be issued. Zoom Recording Time: 2:00 - 2:30 PM. Plaintiff Attorney: Rohit Nath; Dylan Salzman; Bryan Clobes; Diane Rice; William Castillo Guardado; Nada Djordevic. Defendant Attorney: Kevin Johnson; Scott Anderson; Brian Biddinger; Rachael McCraken. (This is a text-only entry generated by the court. There is no document associated with this entry.) (dms, COURT STAFF) (Date Filed: 11/19/2026) Modified on 11/19/2026 to add Transcriber Velvet Quill Communications, Email: info@velvetquill.com (kmm2, COURT STAFF). (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/487/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #488 — 2026-11-19
+
+TRANSCRIPT ORDER for proceedings held on November 19, 2026 before Judge Jon S. Tigar by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean, for Recorded Proceeding - Oakland. (Nath, Rohit) (Filed on 11/19/2026) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/488/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #— — 2026-11-19
+
+1 - Terminate Deadlines and Hearings AND Motion Hearing
+
+### 📄 Doc #485 — 2026-11-18
+
+Statement re 479 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Plaintiffs' Motion for the Court to Issue a Letter Request Under the Hague Convention by Nvidia Corporation. (Attachments: # 1 Declaration of Ron Hagiz, # 2 Proposed Order)(Hagiz, Ron) (Filed on 11/18/2026) (Entered: 11/18/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/485/2/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #486 — 2026-11-18
+
+EXHIBITS re 479 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Plaintiffs' Motion for the Court to Issue a Letter Request Under the Hague Convention filed byNvidia Corporation. (Attachments: # 1 Exhibit B (sealed), # 2 Exhibit E (sealed))(Related document(s) 479 ) (Hagiz, Ron) (Filed on 11/18/2026) (Entered: 11/18/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/486/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #484 — 2026-11-17
+
+STIPULATION re 477 Order, Set Deadlines (Joint) filed by Nvidia Corporation. (McCracken, Rachael) (Filed on 11/17/2026) (Entered: 11/17/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/484/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #482 — 2026-11-13
+
+Administrative Motion to Consider Whether Another Party's Material Should Be Sealed filed by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Attachments: # 1 JLB (under seal), # 2 Proposed Order)(Shaver, Anne) (Filed on 11/13/2026) (Entered: 11/13/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/482/2/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #483 — 2026-11-13
+
+Joint Discovery Letter Brief filed by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Attachments: # 1 Exhibit A to JLB)(Shaver, Anne) (Filed on 11/13/2026) (Entered: 11/13/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/483/1/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #480 — 2026-11-11
+
+MOTION for the Court to Issue a Letter of Request (Letter Rogatory) Under the Hague Convention filed by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. Responses due by 11/25/2026. Replies due by 12/2/2026. (Attachments: # 1 Declaration of Dylan B. Salzman, # 2 Declaration of Aysel Korkmaz, # 3 Proposed Order, # 4 Exhibit A, # 5 Exhibit B, # 6 Exhibit C, # 7 Exhibit D, # 8 Exhibit E)(Salzman, Dylan) (Filed on 11/11/2026) (Entered: 11/11/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/480/8/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #479 — 2026-11-11
+
+Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Plaintiffs' Motion for the Court to Issue a Letter Request Under the Hague Convention filed by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Attachments: # 1 Declaration of Dylan B. Salzman, # 2 Declaration of Aysel Korkmaz, # 3 Proposed Order, # 4 Plaintiffs' Motion for the Court to Issue a Letter of Request Under the Hague Convention, # 5 Exhibit B, # 6 Exhibit C, # 7 Exhibit D, # 8 Exhibit E)(Salzman, Dylan) (Filed on 11/11/2026) (Entered: 11/11/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/479/3/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #481 — 2026-11-11
+
+NOTICE by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean re 480 MOTION for the Court to Issue a Letter of Request (Letter Rogatory) Under the Hague Convention Plaintiffs' Notice Regarding Hearing on Plaintiffs' Motion to Issue Letters Rogatory (Salzman, Dylan) (Filed on 11/11/2026) (Entered: 11/11/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/481/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #478 — 2026-11-10
+
+Joint Discovery Letter Brief re ESI Certification filed by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Attachments: # 1 Exhibit A, # 2 Exhibit B)(Rice, Diane) (Filed on 11/10/2026) (Entered: 11/10/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/478/2/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #477 — 2026-11-10
+
+ORDER RE: ORDER DENYING MOTIONS FOR RELIEF by Judge Jon S. Tigar re 476 Order. Stipulated Proposed Redacted document or Stipulation due by 11/17/2026. (dms, COURT STAFF) (Filed on 11/10/2026) (Entered: 11/10/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/477/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #476 — 2026-11-10
+
+ORDER DENYING MOTIONS FOR RELIEF by Judge Jon S. Tigar re 345 MOTION for Relief from Nondispositive Pretrial Order of Magistrate Judge filed by Abdi Nazemian, Susan Orlean, Andre Dubus, III, Brian Keene, Stewart ONan and 446 ADMINISTRATIVE MOTION RELIEF FROM LOCAL RULES 7-3(d) AND 72-2 filed by Abdi Nazemian, Susan Orlean, Andre Dubus, III, Brian Keene, Stewart ONan. (dms, COURT STAFF) (Filed on 11/10/2026) (Entered: 11/10/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/476/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #475 — 2026-11-10
+
+ORDER ON ADMINISTRATIVE MOTIONS TO FILE UNDER SEAL by Judge Jon S. Tigar re 460 Amended Administrative Motion to Consider Whether Another Party's Material Should Be Sealed CORRECTION OF DOCKET # 457 filed by Abdi Nazemian, Susan Orlean, Andre Dubus, III, Brian Keene, Stewart ONan, 465 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Plaintiffs' Reply in Support of Plaintiffs Administrative Motion for Relief From Local Rules 7-3(d) and 72-2 filed by Abdi Nazemian, Susan Orlean, Andre Dubus, III, Brian Keene, Stewart ONan, and 470 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Plaintiffs' Reply in Support of Plaintiffs' Motion for Relief from Nondispsitive Pretrial Order of Magistrate Judge filed by Abdi Nazemian, Susan Orlean, Andre Dubus, III, Brian Keene, Stewart ONan. (dms, COURT STAFF) (Filed on 11/10/2026) (Entered: 11/10/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/475/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #474 — 2026-11-06
+
+Administrative Motion to File Under Seal / NVIDIA Corporation's Statement in Response re 470 filed by Nvidia Corporation. (Attachments: # 1 Declaration of Nima Hefazi, # 2 Proposed Order, # 3 Plaintiffs' Reply in Support of Plaintiffs' Motion for Relief From Nondispositive Pretrial Order of Magistrate Judge (sealed))(Hefazi, Nima) (Filed on 11/6/2026) (Entered: 11/06/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/474/2/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #473 — 2026-11-05
+
+Administrative Motion to Consider Whether Another Party's Material Should Be Sealed / Defendant's Statement in Response to ECF No. 465 filed by Nvidia Corporation. (Attachments: # 1 Declaration of Ron Hagiz, # 2 Proposed Order, # 3 Dkt. 465 Pltfs' Reply and Exhibit - SEALED)(Hagiz, Ron) (Filed on 11/5/2026) (Entered: 11/05/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/473/2/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #472 — 2026-11-03
+
+CLERK'S NOTICE CONTINUING NOVEMBER DISCOVERY HEARING: Discovery Hearing continued to 11/30/2026 at 2:30 PM in San Francisco - Videoconference Only before Magistrate Judge Sallie Kim. This proceeding will be held via a Zoom webinar.Webinar Access: All counsel, members of the public, and media may access the webinar information at https://www.cand.uscourts.gov/sk Court Appearances: Advanced notice is required of counsel or parties who wish to be identified by the court as making an appearance or will be participating in the argument at the hearing. A list of names and emails must be sent to the CRD at skcrd@cand.uscourts.gov no later than November 24, 2026 at 2:00 PM PST.Civ LR 77-3(d). Persons granted access to court proceedings held by telephone or videoconference are reminded that photographing, recording, and rebroadcasting of court proceedings, including screenshots or other visual copying of a hearing, is absolutely prohibited.Zoom Guidance and Setup: https://cand.uscourts.gov/zoom …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/472/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #— — 2026-11-03
+
+Clerk's Notice AND ~Util - Teleconference Zoom
 
 ### 📄 Doc #470 — 2026-10-30
 
-Proposed Order
+Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Plaintiffs' Reply in Support of Plaintiffs' Motion for Relief from Nondispsitive Pretrial Order of Magistrate Judge filed by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Attachments: # 1 Declaration of Dylan B. Salzman, # 2 Proposed Order, # 3 Plaintiffs' Reply in Support of Plaintiffs' Motion for Relief from Nondispositive Pretrial Order of Magistrate Judge)(Salzman, Dylan) (Filed on 10/30/2026) (Entered: 10/30/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/68325563/470/2/nazemian-v-nvidia-corporation/)
 
@@ -54,13 +258,13 @@ Administrative Motion to Consider Whether Another Party's Material Should Be Sea
 
 ### 📄 Doc #469 — 2026-10-30
 
-Reply to Opposition/Response
+REPLY (re 441 MOTION for Relief from Nondispositive Pretrial Order of Magistrate Judge ) with Request for Oral Argument filed byNvidia Corporation. (Roddy, Valerie) (Filed on 10/30/2026) (Entered: 10/30/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/68325563/469/nazemian-v-nvidia-corporation/)
 
 ### 📄 Doc #471 — 2026-10-30
 
-Reply to Opposition/Response
+REPLY (re 461 MOTION for Relief from Nondispositive Pretrial Order of Magistrate Judge re 455 Order on Administrative Motion to Consider Whether Another Partys Material Should Be Sealed (Redacted) ) Plaintiffs' Reply in Support of Plaintiffs' Motion for Relief from Nondispositive Pretrial Order of Magistrate Judge (Redacted) filed byAndre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Nath, Rohit) (Filed on 10/30/2026) (Entered: 10/30/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/68325563/471/nazemian-v-nvidia-corporation/)
 
@@ -166,6 +370,12 @@ ORDER. The Court orders Defendant to file a response to 447 Plaintiff's Motion f
 
 Order
 
+### 📄 Doc #447 — 2026-10-15
+
+MOTION Plaintiffs' Motion for Relief from Nondispositive Pretrial Order of Magistrate Judge re 425 Order filed by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. Responses due by 10/29/2026. Replies due by 11/5/2026. (Attachments: # 1 Declaration of D. Salzman, # 2 Exhibit A, # 3 Exhibit B, # 4 Exhibit C, # 5 Exhibit D, # 6 Proposed Order)(Salzman, Dylan) (Filed on 10/15/2026) (Entered: 10/15/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/447/6/nazemian-v-nvidia-corporation/)
+
 ### 📄 Doc #449 — 2026-10-15
 
 OPPOSITION/RESPONSE (re: 442 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed Attachments: # 1 Declaration of Ron Hagiz, # 2 Proposed Order, # 3 Dkt. 442 Pltfs' Admin Motion and Exhibits - Sealed)(Hagiz, Ron) (Filed on 10/15/2026) Modified on 10/20/2026 (dms, COURT STAFF). (Entered: 10/15/2026)
@@ -177,12 +387,6 @@ OPPOSITION/RESPONSE (re: 442 Administrative Motion to Consider Whether Another P
 ADMINISTRATIVE MOTION RELIEF FROM LOCAL RULES 7-3(d) AND 72-2 filed by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. Responses due by 10/19/2026. (Attachments: # 1 Declaration of Dylan Salzman, # 2 Exhibit A, # 3 Exhibit B, # 4 Exhibit C, # 5 Exhibit D, # 6 Exhibit E, # 7 Proposed Order)(Salzman, Dylan) (Filed on 10/15/2026) (Entered: 10/15/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/68325563/446/7/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #447 — 2026-10-15
-
-MOTION Plaintiffs' Motion for Relief from Nondispositive Pretrial Order of Magistrate Judge re 425 Order filed by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. Responses due by 10/29/2026. Replies due by 11/5/2026. (Attachments: # 1 Declaration of D. Salzman, # 2 Exhibit A, # 3 Exhibit B, # 4 Exhibit C, # 5 Exhibit D, # 6 Proposed Order)(Salzman, Dylan) (Filed on 10/15/2026) (Entered: 10/15/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/447/nazemian-v-nvidia-corporation/)
 
 ### 📄 Doc #448 — 2026-10-15
 
@@ -220,6 +424,12 @@ ORDER GRANTING DEFENDANT'S ADMINISTRATIVE MOTION TO SEAL OPPOSITION TO PLAINTIFF
 
 [CourtListener 連結](https://www.courtlistener.com/docket/68325563/443/nazemian-v-nvidia-corporation/)
 
+### 📄 Doc #441 — 2026-10-08
+
+MOTION for Relief from Nondispositive Pretrial Order of Magistrate Judge filed by Nvidia Corporation. Responses due by 10/22/2026. Replies due by 10/29/2026. (Attachments: # 1 Declaration of Valerie Roddy, # 2 Exhibit 1, # 3 Exhibit 2, # 4 Proposed Order)(Roddy, Valerie) (Filed on 10/8/2026) (Entered: 10/08/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/441/4/nazemian-v-nvidia-corporation/)
+
 ### 📄 Doc #442 — 2026-10-08
 
 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Plaintiffs' Motion for Relief from Nondispositive Pretrial Order of Magistrate Judge filed by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Attachments: # 1 Declaration of Dylan B. Salzman, # 2 Proposed Order, # 3 Plaintiffs' Motion for Relief from Nondispositive Pretrial Order of Magistrate Judge (SEALED), # 4 Plaintiffs' Motion for Relief from Nondispositive Pretrial Order of Magistrate Judge (Redacted), # 5 Declaration of Dylan B. Salzman in Support of Plaintiffs' Motion for Relief from Nondispositive Pretrial Order of Magistrate Judge, # 6 Exhibit A (Sealed), # 7 Exhibit A (Public), # 8 Exhibit B (Sealed), # 9 Exhibit B (Public), # 10 Exhibit C (Sealed), # 11 Exhibit C (Public), # 12 Exhibit D (Sealed), # 13 Exhibit D (Public), # 14 Proposed Order)(Salzman, Dylan) (Filed on 10/8/2026) (Entered: 10/08/2026)
@@ -231,12 +441,6 @@ Administrative Motion to Consider Whether Another Party's Material Should Be Sea
 OPPOSITION/RESPONSE (re: 434 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed / Defendant NVIDIA Corporation's Statement in Response to Plaintiffs' Administrative Motion to Consider Whether Another Party's Material Should Be Filed Under Seal: Plaintiffs' Administrative Motion for Relief from Local Rules 7-3(D) And 72-2 (ECF No. 434) filed by Nvidia Corporation. (Attachments: # 1 Declaration of Ron Hagiz, # 2 Proposed Order, # 3 Plaintiffs' Administrative Motion for Relief from Local Rules 7-3(D) and 72-2 (Sealed)(Hagiz, Ron) (Filed on 10/8/2026) Modified on 10/20/2026 (dms, COURT STAFF). (Entered: 10/08/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/68325563/440/2/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #441 — 2026-10-08
-
-MOTION for Relief from Nondispositive Pretrial Order of Magistrate Judge filed by Nvidia Corporation. Responses due by 10/22/2026. Replies due by 10/29/2026. (Attachments: # 1 Declaration of Valerie Roddy, # 2 Exhibit 1, # 3 Exhibit 2, # 4 Proposed Order)(Roddy, Valerie) (Filed on 10/8/2026) (Entered: 10/08/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/441/nazemian-v-nvidia-corporation/)
 
 ### 📄 Doc #439 — 2026-10-07
 
@@ -282,7 +486,7 @@ Order by Magistrate Judge Sallie Kim granting 433 Stipulation Regarding Plaintif
 
 STIPULATION WITH PROPOSED ORDER re 425 Order re Plaintiffs' Issue No. 6 filed by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Attachments: # 1 Proposed Order)(Salzman, Dylan) (Filed on 9/30/2026) (Entered: 09/30/2026)
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/433/nazemian-v-nvidia-corporation/)
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/433/1/nazemian-v-nvidia-corporation/)
 
 ### 📄 Doc #432 — 2026-09-29
 
@@ -366,15 +570,15 @@ ORDER CONTINUING CASE MANAGEMENT CONFERENCE. Signed by Judge Jon S. Tigar on 09/
 
 [CourtListener 連結](https://www.courtlistener.com/docket/68325563/420/nazemian-v-nvidia-corporation/)
 
-### 📄 Doc #— — 2026-09-18
-
-Electronic filing error. Incorrect event used. Please re-file in its entirety using correct event. Re: 416 Redacted Document, filed by Abdi Nazemian, Brian Keene, Stewart ONan (dso, COURT STAFF) (Filed on 9/18/2026)
-
 ### 📄 Doc #419 — 2026-09-18
 
 STATUS REPORT (Joint) by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Attachments: # 1 Exhibit A, # 2 Exhibit B)(Salzman, Dylan) (Filed on 9/18/2026) (Entered: 09/18/2026)
 
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/419/nazemian-v-nvidia-corporation/)
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/419/2/nazemian-v-nvidia-corporation/)
+
+### 📄 Doc #— — 2026-09-18
+
+Electronic filing error. Incorrect event used. Please re-file in its entirety using correct event. Re: 416 Redacted Document, filed by Abdi Nazemian, Brian Keene, Stewart ONan (dso, COURT STAFF) (Filed on 9/18/2026)
 
 ### 📄 Doc #— — 2026-09-18
 
@@ -674,6 +878,12 @@ STIPULATION WITH PROPOSED ORDER Joint Stipulation and [Proposed] Order re Case S
 
 [CourtListener 連結](https://www.courtlistener.com/docket/68325563/370/nazemian-v-nvidia-corporation/)
 
+### 📄 Doc #368 — 2026-07-31
+
+MOTION to Modify the Scheduling Order and for Leave to File Second Consolidated Amended Complaint re 367 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed filed by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. Motion Hearing set for 11/19/2026 02:00 PM in Oakland, - Videoconference Only before Judge Jon S. Tigar. Responses due by 8/14/2026. Replies due by 8/21/2026. (Attachments: # 1 Declaration of Dylan B. Salzman, # 2 Exhibit 1, # 3 Exhibit 2, # 4 Exhibit 3, # 5 Exhibit 4, # 6 Exhibit 5, # 7 Exhibit 6, # 8 Exhibit 7, # 9 Exhibit 8, # 10 Exhibit 9, # 11 Exhibit 10, # 12 Exhibit 11, # 13 Exhibit 12, # 14 Exhibit 13, # 15 Exhibit 14, # 16 Exhibit 15, # 17 Exhibit 16, # 18 Exhibit 17, # 19 Exhibit 18, # 20 Exhibit 19)(Nath, Rohit) (Filed on 7/31/2026) (Entered: 07/31/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68325563/368/20/nazemian-v-nvidia-corporation/)
+
 ### 📄 Doc #369 — 2026-07-31
 
 Statement re 359 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed re Joint Letter Brief by Nvidia Corporation. (Attachments: # 1 Declaration of Ron Hagiz, # 2 Proposed Order)(Hagiz, Ron) (Filed on 7/31/2026) (Entered: 07/31/2026)
@@ -685,12 +895,6 @@ Statement re 359 Administrative Motion to Consider Whether Another Party's Mater
 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed filed by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Attachments: # 1 Declaration of D. Salzman in Support of Plaintiffs' Administrative Motion to Consider Whether Another Party's Material Should be Filed Under Seal, # 2 Proposed Order, # 3 Plaintiffs' Notice of Motion and Motion to Modify the Scheduling Order and for Leave to File a Second Consolidated Amended Complaint, # 4 Declaration of D. Salzman in Support of Plaintiffs' Motion to Modify the Scheduling Order and for Leave to File Second Consolidated Amended Complaint, # 5 Exhibit 1, # 6 Exhibit 2, # 7 Exhibit 3, # 8 Exhibit 4, # 9 Exhibit 5, # 10 Exhibit 6, # 11 Exhibit 7, # 12 Exhibit 8, # 13 Exhibit 9, # 14 Exhibit 10, # 15 Exhibit 11, # 16 Exhibit 12, # 17 Exhibit 13, # 18 Exhibit 14, # 19 Exhibit 15, # 20 Exhibit 16, # 21 Exhibit 17, # 22 Exhibit 18, # 23 Exhibit 19)(Nath, Rohit) (Filed on 7/31/2026) (Entered: 07 …(truncated)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/68325563/367/4/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #368 — 2026-07-31
-
-MOTION to Modify the Scheduling Order and for Leave to File Second Consolidated Amended Complaint re 367 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed filed by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. Motion Hearing set for 11/19/2026 02:00 PM in Oakland, - Videoconference Only before Judge Jon S. Tigar. Responses due by 8/14/2026. Replies due by 8/21/2026. (Attachments: # 1 Declaration of Dylan B. Salzman, # 2 Exhibit 1, # 3 Exhibit 2, # 4 Exhibit 3, # 5 Exhibit 4, # 6 Exhibit 5, # 7 Exhibit 6, # 8 Exhibit 7, # 9 Exhibit 8, # 10 Exhibit 9, # 11 Exhibit 10, # 12 Exhibit 11, # 13 Exhibit 12, # 14 Exhibit 13, # 15 Exhibit 14, # 16 Exhibit 15, # 17 Exhibit 16, # 18 Exhibit 17, # 19 Exhibit 18, # 20 Exhibit 19)(Nath, Rohit) (Filed on 7/31/2026) (Entered: 07/31/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/368/nazemian-v-nvidia-corporation/)
 
 ### 📄 Doc #366 — 2026-07-31
 
@@ -906,219 +1110,10 @@ Minute Entry for proceedings held before Judge Jon S. Tigar: Further Case Manage
 
 [CourtListener 連結](https://www.courtlistener.com/docket/68325563/331/nazemian-v-nvidia-corporation/)
 
-### 📄 Doc #— — 2026-06-12
-
-Case Management Conference - Further AND ~Util - Set Deadlines/Hearings AND ~Util - Teleconference Zoom
-
-### 📄 Doc #330 — 2026-06-12
-
-EXHIBITS re 314 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed and Statement in Response 329 (Joint Letter Brief) filed byNVIDIA Corporation. (Related document(s) 314 ) (Hagiz, Ron) (Filed on 6/12/2026) (Entered: 06/12/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/330/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #327 — 2026-06-12
-
-Statement re 312 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed by NVIDIA Corporation. (Attachments: # 1 Declaration of Ron Hagiz, # 2 Proposed Order)(Hagiz, Ron) (Filed on 6/12/2026) (Entered: 06/12/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/327/2/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #329 — 2026-06-12
-
-Statement re 314 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed by NVIDIA Corporation. (Attachments: # 1 Declaration of Ron Hagiz, # 2 Proposed Order)(Hagiz, Ron) (Filed on 6/12/2026) (Entered: 06/12/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/329/2/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #328 — 2026-06-12
-
-EXHIBITS re 312 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed and Statement in Response 327 (Joint Case Management Statement) filed byNVIDIA Corporation. (Related document(s) 312 ) (Hagiz, Ron) (Filed on 6/12/2026) (Entered: 06/12/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/328/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #326 — 2026-06-11
-
-CASE MANAGEMENT ORDER by Judge Jon S. Tigar re 312 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed filed by Abdi Nazemian, Susan Orlean, Andre Dubus, III, Brian Keene, Stewart ONan. (dms, COURT STAFF) (Filed on 6/11/2026) (Entered: 06/11/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/326/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #325 — 2026-06-10
-
-Discovery Letter Brief Regarding Discovery Cutoff Date (REDACTED) filed by NVIDIA Corporation. (Attachments: # 1 Exhibit A, # 2 Exhibit B (redacted))(McCracken, Rachael) (Filed on 6/10/2026) (Entered: 06/10/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/325/2/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #324 — 2026-06-10
-
-Administrative Motion to File Under Seal Letter Brief Regarding Discovery Cutoff Date filed by NVIDIA Corporation. (Attachments: # 1 Declaration of Rachael McCracken, # 2 Proposed Order, # 3 Letter Brief (sealed), # 4 Exhibit B (sealed))(McCracken, Rachael) (Filed on 6/10/2026) (Entered: 06/10/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/324/2/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #323 — 2026-06-10
-
-REDACTION to 322 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed Regarding Plaintiffs' Letter Brief re 318 by Abdi Nazemian, Stewart ONan, Brian Keene, Susan Orlean, Andre Dubus, III. (Attachments: # 1 Exhibit 1)(Salzman, Dylan) (Filed on 6/10/2026) (Entered: 06/10/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/323/1/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #322 — 2026-06-10
-
-Administrative Motion to Consider Whether Another Party's Material Should Be Sealed Regarding Plaintiffs' Letter Brief re 318 filed by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Attachments: # 1 Declaration of Dylan B. Salzman, # 2 Proposed Order, # 3 Plaintiffs' Letter Brief Regarding Nvidia's Self-Imposed Timeframe Limitation on Discovery, # 4 Exhibit 1)(Salzman, Dylan) (Filed on 6/10/2026) (Entered: 06/10/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/322/2/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #321 — 2026-06-09
-
-Answer to Amended Complaint by NVIDIA Corporation. (Johnson, Kevin) (Filed on 6/9/2026) (Entered: 06/09/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/321/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #319 — 2026-06-08
-
-Administrative Motion to Consider Whether Another Party's Material Should Be Sealed Re: Joint Status Report filed by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Attachments: # 1 Declaration of William W. Castillo Guardado ISO Plaintiffs' Admin Motion to Consider Whether Another Party's Material Should Be Sealed, # 2 Proposed Order, # 3 Joint Status Report)(Castillo Guardado, William) (Filed on 6/8/2026) (Entered: 06/08/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/319/2/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #320 — 2026-06-08
-
-STATUS REPORT Joint Status Report re June 15, 2026 Discovery Hearing by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Rice, Diane) (Filed on 6/8/2026) (Entered: 06/08/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/320/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #318 — 2026-06-08
-
-ORDER DENYING DEFENDANT'S REQUEST FOR A TELEPHONIC CONFERENCE. Signed by Judge Sallie Kim on June 8, 2026. (sklc2, COURT STAFF) (Filed on 6/8/2026) (Entered: 06/08/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/318/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #317 — 2026-06-06
-
-RESPONSE re 316 Notice (Other) Plaintiffs' Response to NVIDIA's Request for a Telephonic Conference by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Nath, Rohit) (Filed on 6/6/2026) (Entered: 06/06/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/317/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #316 — 2026-06-05
-
-NOTICE by NVIDIA Corporation of Request for Telephonic Conference Pursuant to the Standing Order for Judge Kim (Attachments: # 1 Declaration of Rachael L. McCracken)(McCracken, Rachael) (Filed on 6/5/2026) (Entered: 06/05/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/316/1/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #314 — 2026-06-05
-
-Administrative Motion to Consider Whether Another Party's Material Should Be Sealed filed by Brian Keene, Abdi Nazemian, Stewart ONan. (Attachments: # 1 Declaration of Dylan Salzman, # 2 Proposed Order, # 3 Joint Letter Brief - Under Seal)(Nath, Rohit) (Filed on 6/5/2026) (Entered: 06/05/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/314/2/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #312 — 2026-06-05
-
-Administrative Motion to Consider Whether Another Party's Material Should Be Sealed filed by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Attachments: # 1 Declaration of Dylan Salzman, # 2 Proposed Order, # 3 Unredacted Version of Joint Case Management Statement)(Salzman, Dylan) (Filed on 6/5/2026) (Entered: 06/05/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/312/2/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #315 — 2026-06-05
-
-Letter Brief re 314 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed Redacted Joint Letter Brief filed byBrian Keene, Abdi Nazemian, Stewart ONan. (Related document(s) 314 ) (Nath, Rohit) (Filed on 6/5/2026) (Entered: 06/05/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/315/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #313 — 2026-06-05
-
-JOINT CASE MANAGEMENT STATEMENT (Redacted) filed by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Nath, Rohit) (Filed on 6/5/2026) (Entered: 06/05/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/313/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #311 — 2026-05-26
-
-ORDER GRANTING PLAINTIFFS ADMINISTRATIVE MOTION TO CONSIDER WHETHER ANOTHER PARTYS MATERIAL SHOULD BE SEALED. Signed by Judge Sallie Kim on 5/26/2026. (bxl, COURT STAFF) (Filed on 5/26/2026) (Entered: 05/26/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/311/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #310 — 2026-05-20
-
-Transcript of Proceedings held on 05/18/26, before Judge Sallie Kim. Court Reporter/Transcriber Echo Reporting, Inc., telephone number echoreporting@yahoo.com. Tape Number: 2:33 - 2:58. Per General Order No. 59 and Judicial Conference policy, this transcript may be viewed only at the Clerk's Office public terminal or may be purchased through the Court Reporter/Transcriber until the deadline for the Release of Transcript Restriction. After that date it may be obtained through PACER. Any Notice of Intent to Request Redaction, if required, is due no later than 5 business days from date of this filing. (Re 307 Transcript Order, 309 Transcript Order ) Redaction Request due 6/10/2026. Redacted Transcript Deadline set for 6/22/2026. Release of Transcript Restriction set for 8/18/2026. (Related documents(s) 307, 309 ) (Jauregui, Tara) (Filed on 5/20/2026) (Entered: 05/20/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/310/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #309 — 2026-05-19
-
-TRANSCRIPT ORDER for proceedings held on 05/18/2026 before Magistrate Judge Sallie Kim by NVIDIA Corporation, for Recorded Proceeding - San Francisco. (McCracken, Rachael) (Filed on 5/19/2026) (Entered: 05/19/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/309/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #308 — 2026-05-18
-
-Administrative Motion to File Under Seal Response Statement 304 filed by NVIDIA Corporation. (Attachments: # 1 Declaration of Ron Hagiz, # 2 Exhibit A (Under Seal), # 3 Exhibit A (Redacted), # 4 Proposed Order)(Hagiz, Ron) (Filed on 5/18/2026) (Entered: 05/18/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/308/4/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #306 — 2026-05-18
-
-Minute Entry for proceedings held by Zoom before Magistrate Judge Sallie Kim: Discovery Hearing held on 5/18/2026. Discovery Hearing set for 6/15/2026 at 2:30 PM in San Francisco - Videoconference Only before Magistrate Judge Sallie Kim. A joint list of names of counsel attending the hearing must be sent to the CRD at skcrd@cand.uscourts.gov no later than 2:00 pm on 6/12/2026. Zoom Recording Time: 2:33 - 2:58. Plaintiff Attorney: Diane Rice, William Castillo Guardado, Rohit Nath, Dylan Salzman, Mohammed Rathur. Defendant Attorney: Rachel McCracken, Brian Biddinger, Alyssa Olson, Ella Hallwass. (This is a text-only entry generated by the court. There is no document associated with this entry.) (spp, COURT STAFF) (Date Filed: 5/18/2026) Proceedings transcribed by Tara Jauregui of Echo Reporting (echoreporting@yahoo.com) Modified on 5/19/2026 (jaf, COURT STAFF). (Entered: 05/18/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/306/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #307 — 2026-05-18
-
-TRANSCRIPT ORDER for proceedings held on 5/18/2026 before Magistrate Judge Sallie Kim by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean, for Recorded Proceeding - San Francisco. (Castillo Guardado, William) (Filed on 5/18/2026) (Entered: 05/18/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/307/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #— — 2026-05-18
-
-Discovery Hearing AND ~Util - Set Deadlines/Hearings
-
-### 📄 Doc #304 — 2026-05-11
-
-Administrative Motion to Consider Whether Another Party's Material Should Be Sealed filed by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Attachments: # 1 Declaration of William W. Castillo Guardado ISO Admin Motion to Consider Whether Another Party's Material Should Be Sealed, # 2 Proposed Order, # 3 Joint Status Report)(Castillo Guardado, William) (Filed on 5/11/2026) (Entered: 05/11/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/304/2/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #305 — 2026-05-11
-
-STATUS REPORT Joint Status Report re May 18, 2026 Discovery Hearing by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean. (Rice, Diane) (Filed on 5/11/2026) (Entered: 05/11/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/305/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #303 — 2026-05-05
-
-ORDER GRANTING IN PART AND DENYING IN PART DEFENDANT'S MOTION TO DISMISS by Judge Jon S. Tigar granting in part and denying in part 240 Motion to Dismiss. Amended Complaint due by 5/26/2026. (dms, COURT STAFF) (Filed on 5/5/2026) (Entered: 05/05/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/303/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #302 — 2026-04-27
-
-TRANSCRIPT ORDER for proceedings held on 4/20/2026 before Magistrate Judge Sallie Kim for Recorded Proceeding - San Francisco. (mkl, COURT STAFF) (Filed on 4/27/2026) (Entered: 04/27/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/302/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #301 — 2026-04-22
-
-Transcript of Proceedings held on 04/20/26, before Judge Sallie Kim. Court Reporter/Transcriber Echo Reporting, Inc., telephone number echoreporting@yahoo.com. Tape Number: 2:31 - 3:19. Per General Order No. 59 and Judicial Conference policy, this transcript may be viewed only at the Clerk's Office public terminal or may be purchased through the Court Reporter/Transcriber until the deadline for the Release of Transcript Restriction. After that date it may be obtained through PACER. Any Notice of Intent to Request Redaction, if required, is due no later than 5 business days from date of this filing. (Re 299 Transcript Order, 298 Transcript Order, ) Redaction Request due 5/13/2026. Redacted Transcript Deadline set for 5/26/2026. Release of Transcript Restriction set for 7/21/2026. (Related documents(s) 299, 298 ) (Jauregui, Tara) (Filed on 4/22/2026) (Main Document 301 replaced on 4/22/2026) (mkl, COURT STAFF). (Entered: 04/22/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/301/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #300 — 2026-04-22
-
-Transcript of Proceedings held on 04/16/2026, before Judge Jon S. Tigar. Court Reporter/Transcriber Stephen W. Franklin, telephone number (561)313-8439. Per General Order No. 59 and Judicial Conference policy, this transcript may be viewed only at the Clerk's Office public terminal or may be purchased through the Court Reporter/Transcriber until the deadline for the Release of Transcript Restriction. After that date it may be obtained through PACER. Any Notice of Intent to Request Redaction, if required, is due no later than 5 business days from date of this filing. (Re 295 Transcript Order, 296 Transcript Order ) Release of Transcript Restriction set for 7/21/2026. (Related documents(s) 295, 296 ) (Franklin, Stephen) (Filed on 4/22/2026) (Entered: 04/22/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/300/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #299 — 2026-04-21
-
-TRANSCRIPT ORDER for proceedings held on 4/20/2026 before Magistrate Judge Sallie Kim by NVIDIA Corporation, for Recorded Proceeding - San Francisco. (McCracken, Rachael) (Filed on 4/21/2026) (Entered: 04/21/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/299/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #298 — 2026-04-21
-
-TRANSCRIPT ORDER for proceedings held on 4/20/2026 before Magistrate Judge Sallie Kim by Andre Dubus, III, Brian Keene, Abdi Nazemian, Stewart ONan, Susan Orlean, for Recorded Proceeding - San Francisco. (Castillo Guardado, William) (Filed on 4/21/2026) (Entered: 04/21/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68325563/298/nazemian-v-nvidia-corporation/)
-
-### 📄 Doc #— — 2026-04-21
-
-Discovery Hearing AND ~Util - Set Deadlines/Hearings
-
 <details>
-<summary>已過濾的 12 筆程序性 entries（點擊展開）</summary>
+<summary>已過濾的 13 筆程序性 entries（點擊展開）</summary>
 
+- **Doc #504** (2026-11-30): NOTICE of Appearance filed by Kristopher Anthony Kaya on behalf of Brian Keene, Abdi Nazemian, Stewart ONan (Kaya, Kristopher) (Filed on 11/30/2026) (Entered: 11/30/2026)
 - **Doc #467** (2026-10-30): NOTICE of Appearance filed by Nima Hefazi on behalf of Nvidia Corporation (Hefazi, Nima) (Filed on 10/30/2026) (Entered: 10/30/2026)
 - **Doc #452** (2026-10-20): NOTICE of Appearance filed by Todd Michael Briggs on behalf of Nvidia Corporation (Briggs, Todd) (Filed on 10/20/2026) (Entered: 10/20/2026)
 - **Doc #451** (2026-10-20): NOTICE of Appearance filed by Sara Louise Pollock on behalf of Nvidia Corporation (Pollock, Sara) (Filed on 10/20/2026) (Entered: 10/20/2026)
@@ -1136,4 +1131,4 @@ Discovery Hearing AND ~Util - Set Deadlines/Hearings
 
 ---
 
-*產生時間：2026-11-01 01:21 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:29 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

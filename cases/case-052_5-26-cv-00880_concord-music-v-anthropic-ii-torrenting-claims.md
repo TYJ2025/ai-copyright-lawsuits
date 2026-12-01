@@ -1,6 +1,6 @@
 # Case 52 — Concord Music Group, Inc. v. Anthropic PBC
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:28 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:38 UTC
 
 ---
 
@@ -14,7 +14,7 @@
 | Judge Assigned | Eumi K. Lee |
 | Judge Referred | Susan Van Keulen |
 | Date Filed | 2026-01-28 |
-| Date Last Filing | 2026-10-16 |
+| Date Last Filing | 2026-11-30 |
 | Cause | 17:101 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Both |
@@ -34,17 +34,93 @@
 
 - ⚠️ Court 可能不一致：dashboard 寫「N.D. Cal. (5:26-cv-00880)」，CourtListener 為「N.D. California」
 - ✅ Judge 一致：dashboard 寫「Eumi K. Lee」，CourtListener 為「Eumi K. Lee」
-- ⚠️ Dashboard progress **落後 37 天**：dashboard 最新日期 2026-09-09，CourtListener 最後 entry 2026-10-16——建議查看新近 entries 並補充 progress
+- ⚠️ Dashboard progress **落後 82 天**：dashboard 最新日期 2026-09-09，CourtListener 最後 entry 2026-11-30——建議查看新近 entries 並補充 progress
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：94 筆／**已過濾程序性 entries**：64 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：107 筆／**已過濾程序性 entries**：64 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #146 — 2026-11-30
+
+Notice of Change of Address
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72199828/146/concord-music-group-inc-v-anthropic-pbc/)
+
+### 📄 Doc #145 — 2026-11-22
+
+Transcript Order
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72199828/145/concord-music-group-inc-v-anthropic-pbc/)
+
+### 📄 Doc #144 — 2026-11-16
+
+Joint Status Report and Order re: Schedule for amending Publishers' complaint and briefing any subsequent motions to dismiss. Signed by Judge Eumi K. Lee on 11/16/2026. (lrt, COURT STAFF) (Filed on 11/16/2026) (Entered: 11/16/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72199828/144/concord-music-group-inc-v-anthropic-pbc/)
+
+### 📄 Doc #143 — 2026-11-13
+
+STATUS REPORT Joint Status Report Pursuant to ECF No. 141 by ABKCO Legs Music, Inc., ABKCO Music, Inc., Capitol CMG, Inc., Concord Music Group, Inc., Polygram Publishing, Inc., Songs of Universal, Inc., Universal Music MGB NA LLC, Universal Music Z Tunes LLC, Universal Music Corp., Universal Music Publishing AB, Universal Music Publishing BL Ltd., Universal Music Publishing International Ltd., Universal Music Publishing International MGB Ltd., Universal Music Publishing Ltd., Universal Music Publishing MGB Ltd., Universal Musica, Inc., Universal/Dick James Music Limited, Universal/Island Music Ltd., Universal/MCA Music Ltd.. (Hailey, Nicholas) (Filed on 11/13/2026) Modified on 11/16/2026 (lrt, COURT STAFF). (Entered: 11/13/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72199828/143/concord-music-group-inc-v-anthropic-pbc/)
+
+### 📄 Doc #142 — 2026-11-12
+
+Transcript of Proceedings held on November 4, 2026, before Judge Eumi K. Lee. Stenographic Court Reporter Marla F. Knox, CSR, RMR, CRR, telephone number marla_knox@cand.uscourts.gov/(602)391-6990. Per General Order No. 59 and Judicial Conference policy, this transcript may be viewed only at the Clerk's Office public terminal or may be purchased through the Court Reporter/Transcriber until the deadline for the Release of Transcript Restriction. After that date it may be obtained through PACER. Any Notice of Intent to Request Redaction, if required, is due no later than 5 business days from date of this filing. (Re 138 Transcript Order,, ) Release of Transcript Restriction set for 2/10/2027. (Related documents(s) 138 ) (Knox, Marla) (Filed on 11/12/2026) (Entered: 11/12/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72199828/142/concord-music-group-inc-v-anthropic-pbc/)
+
+### 📄 Doc #141 — 2026-11-06
+
+ORDER REGARDING MOTION TO DISMISS HEARING AND MEET AND CONFER RE: 137 signed by Judge Eumi K. Lee on 11/6/2026. (akw, COURT STAFF) (Filed on 11/6/2026) (Entered: 11/06/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72199828/141/concord-music-group-inc-v-anthropic-pbc/)
+
+### 📄 Doc #140 — 2026-11-05
+
+TRANSCRIPT ORDER for proceedings held on 11/04/2026 before Judge Eumi K. Lee by GFP Co-Invest, LP, RH Carlin Holdings LLC, Round Hill Music LP, Round Hill Music Royalty Fund II, LP, Round Hill Music Royalty Fund III Plus, LP, Round Hill Music Royalty Fund III, LP, for Court Reporter Marla Knox. (Busch, Richard) (Filed on 11/5/2026) (Entered: 11/05/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72199828/140/concord-music-group-inc-v-anthropic-pbc/)
+
+### 📄 Doc #139 — 2026-11-04
+
+TRANSCRIPT ORDER for proceedings held on 11/04/2026 before Judge Eumi K. Lee by Anthropic PBC, for Court Reporter Marla Knox. (Mehta, Sonal) (Filed on 11/4/2026) (Entered: 11/04/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72199828/139/concord-music-group-inc-v-anthropic-pbc/)
+
+### 📄 Doc #138 — 2026-11-04
+
+TRANSCRIPT ORDER for proceedings held on 11/04/2026 before Judge Eumi K. Lee by ABKCO Legs Music, Inc., ABKCO Music, Inc., Capitol CMG, Inc., Concord Music Group, Inc., Polygram Publishing, Inc., Songs of Universal, Inc., Universal Music MGB NA LLC, Universal Music Z Tunes LLC, Universal Music Corp., Universal Music Publishing AB, Universal Music Publishing BL Ltd., Universal Music Publishing International Ltd., Universal Music Publishing International MGB Ltd., Universal Music Publishing Ltd., Universal Music Publishing MGB Ltd., Universal Musica, Inc., Universal/Dick James Music Limited, Universal/Island Music Ltd., Universal/MCA Music Ltd., for Court Reporter Marla Knox. (Chung, Timothy) (Filed on 11/4/2026) (Entered: 11/04/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72199828/138/concord-music-group-inc-v-anthropic-pbc/)
+
+### 📄 Doc #137 — 2026-11-04
+
+Minute Entry for proceedings held before Judge Eumi K. Lee: Motion Hearing held on 11/4/2026 re 103 Motion to Dismiss (Partial) filed by Anthropic PBC and 104 Motion to Dismiss (Partial) filed by Dario Amodei. Argument of counsel heard. The Court granted 104 Amodei's motion to dismiss with leave to amend for the reasons stated on the record. As to Anthropic's motion to dismiss, the Court ordered the parties to meet and confer on the need for additional briefing vs. amending the complaint and to file a joint status report by 11/11/2026. Plaintiff Attorney: Nick Haley. Defendant Attorney: Sonal Mehta, Louis Tompros (for Anthropic); Grace Yang (for Dario Amodei). Total Time in Court: 10:58 AM - 12:15 PM (1:17). Court Reporter: Marla Knox (Remote). (This is a text-only entry generated by the court. There is no document associated with this entry.) (lrt, COURT STAFF) (Date Filed: 11/4/2026) (Entered: 11/04/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72199828/137/concord-music-group-inc-v-anthropic-pbc/)
+
+### 📄 Doc #— — 2026-11-04
+
+Motion Hearing AND Order on Motion to Dismiss AND ~Util - Set Deadlines AND ~Util - Terminate Motions
+
+### 📄 Doc #136 — 2026-11-03
+
+NOTICE by Anthropic PBC of Administrative Motion to Consider Whether Cases Should Be Related (Attachments: # 1 Exhibit A - Administrative Motion to Consider Whether Cases Should Be Related Pursuant to Civil Local Rules 3-12 and 7-11)(Mehta, Sonal) (Filed on 11/3/2026) (Entered: 11/03/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72199828/136/1/concord-music-group-inc-v-anthropic-pbc/)
+
+### 📄 Doc #135 — 2026-11-02
+
+Letter from Malaika Djungu-Sungu. (Attachments: # 1 Envelope)(slh, COURT STAFF) (Filed on 11/2/2026) (Entered: 11/03/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72199828/135/1/concord-music-group-inc-v-anthropic-pbc/)
 
 ### 📄 Doc #134 — 2026-10-16
 
 NOTICE by GFP Co-Invest, LP, RH Carlin Holdings LLC, Round Hill Music LP, Round Hill Music Royalty Fund II, LP, Round Hill Music Royalty Fund III Plus, LP, Round Hill Music Royalty Fund III, LP of Filing Objection to Joint Case Management Statement Filed in Related Cases (Attachments: # 1 Exhibit A)(Busch, Richard) (Filed on 10/16/2026) (Entered: 10/16/2026)
 
-[CourtListener 連結](https://www.courtlistener.com/docket/72199828/134/concord-music-group-inc-v-anthropic-pbc/)
+[CourtListener 連結](https://www.courtlistener.com/docket/72199828/134/1/concord-music-group-inc-v-anthropic-pbc/)
 
 ### 📄 Doc #133 — 2026-09-30
 
@@ -626,4 +702,4 @@ Proposed Summons. (Knowles, Jeffrey) (Filed on 1/28/2026) (Entered: 01/28/2026)
 
 ---
 
-*產生時間：2026-11-01 01:28 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:38 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

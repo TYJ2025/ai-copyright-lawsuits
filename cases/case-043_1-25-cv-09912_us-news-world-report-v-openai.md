@@ -1,6 +1,6 @@
 # Case 43 — U.S. News & World Report, L.P. v. OpenAI, Inc.
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:24 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:33 UTC
 
 ---
 
@@ -13,7 +13,7 @@
 | Court | District Court, S.D. New York (`nysd`) |
 | Judge Assigned | Sidney H. Stein |
 | Date Filed | 2025-11-26 |
-| Date Last Filing | 2026-10-30 |
+| Date Last Filing | 2026-11-23 |
 | Cause | 17:501 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -33,11 +33,111 @@
 
 - ✅ Court 一致：dashboard 寫「S.D.N.Y.」，CourtListener 為「S.D. New York」
 - ✅ Judge 一致：dashboard 寫「Sidney H. Stein」，CourtListener 為「Sidney H. Stein」
-- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-10-30
+- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-11-23
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：178 筆／**已過濾程序性 entries**：22 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：179 筆／**已過濾程序性 entries**：21 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #185 — 2026-11-23
+
+Stipulation and Order
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71970530/185/us-news-world-report-lp-v-openai-inc/)
+
+### 📄 Doc #184 — 2026-11-20
+
+Exhibit A - Declaration of Lucky Vidmar in Support
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71970530/184/1/us-news-world-report-lp-v-openai-inc/)
+
+### 📄 Doc #183 — 2026-11-13
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71970530/183/us-news-world-report-lp-v-openai-inc/)
+
+### 📄 Doc #180 — 2026-11-12
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71970530/180/us-news-world-report-lp-v-openai-inc/)
+
+### 📄 Doc #181 — 2026-11-12
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71970530/181/us-news-world-report-lp-v-openai-inc/)
+
+### 📄 Doc #182 — 2026-11-12
+
+Order on Motion to File Amicus Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71970530/182/us-news-world-report-lp-v-openai-inc/)
+
+### 📄 Doc #178 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71970530/178/us-news-world-report-lp-v-openai-inc/)
+
+### 📄 Doc #179 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71970530/179/us-news-world-report-lp-v-openai-inc/)
+
+### 📄 Doc #177 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71970530/177/us-news-world-report-lp-v-openai-inc/)
+
+### 📄 Doc #176 — 2026-11-06
+
+Order on Motion to File Amicus Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71970530/176/us-news-world-report-lp-v-openai-inc/)
+
+### 📄 Doc #175 — 2026-11-06
+
+Order on Motion for Extension of Time AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to F …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71970530/175/us-news-world-report-lp-v-openai-inc/)
+
+### 📄 Doc #174 — 2026-11-03
+
+Add Party(ies)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71970530/174/us-news-world-report-lp-v-openai-inc/)
+
+### 📄 Doc #172 — 2026-11-02
+
+Exhibit B
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71970530/172/2/us-news-world-report-lp-v-openai-inc/)
+
+### 📄 Doc #170 — 2026-11-02
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71970530/170/us-news-world-report-lp-v-openai-inc/)
+
+### 📄 Doc #171 — 2026-11-02
+
+File Amicus Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71970530/171/us-news-world-report-lp-v-openai-inc/)
+
+### 📄 Doc #173 — 2026-11-02
+
+Remark
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71970530/173/us-news-world-report-lp-v-openai-inc/)
+
+### 📄 Doc #— — 2026-11-02
+
+Notice Regarding Pro Hac Vice Motion
 
 ### 📄 Doc #169 — 2026-10-30
 
@@ -935,100 +1035,8 @@ FILING ERROR - SUMMONS REQUEST PDF ERROR - REQUEST FOR ISSUANCE OF SUMMONS as to
 
 [CourtListener 連結](https://www.courtlistener.com/docket/71970530/28/us-news-world-report-lp-v-openai-inc/)
 
-### 📄 Doc #26 — 2025-12-12
-
-TRANSCRIPT of Proceedings re: CONFERENCE held on 12/4/2025 before Magistrate Judge Ona T. Wang. Court Reporter/Transcriber: Amy Walker, (212) 805-0300. Transcript may be viewed at the court public terminal or purchased through the Court Reporter/Transcriber before the deadline for Release of Transcript Restriction. After that date it may be obtained through PACER. Redaction Request due 1/2/2026. Redacted Transcript Deadline set for 1/12/2026. Release of Transcript Restriction set for 3/12/2026.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Moya, Goretti) (Entered: 12/12/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71970530/26/us-news-world-report-lp-v-openai-inc/)
-
-### 📄 Doc #27 — 2025-12-12
-
-NOTICE OF FILING OF OFFICIAL TRANSCRIPT Notice is hereby given that an official transcript of a CONFERENCE proceeding held on 12/4/2025 has been filed by the court reporter/transcriber in the above-captioned matter. The parties have seven (7) calendar days to file with the court a Notice of Intent to Request Redaction of this transcript. If no such Notice is filed, the transcript may be made remotely electronically available to the public without redaction after 90 calendar days...Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Moya, Goretti) (Entered: 12/12/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71970530/27/us-news-world-report-lp-v-openai-inc/)
-
-### 📄 Doc #24 — 2025-12-11
-
-ORDER: Plaintiff is ordered to show cause in writing on or before December 22, 2025, why this action should not be stayed pending resolution of summary judgment motions in Case Nos. 23-cv-11195, 24-cv-4872, 24-cv-3285, and 24-cv-1515. Defendants' response, if any, shall be filed by January 2, 2026. SO ORDERED. Show Cause Response due by 12/22/2025. (Signed by Judge Sidney H. Stein on 12/11/2025) Filed In Associated Cases: 1:25-md-03143-SHS-OTW, 1:25-cv-09912-SHS (jca) (Entered: 12/11/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71970530/24/us-news-world-report-lp-v-openai-inc/)
-
-### 📄 Doc #23 — 2025-12-10
-
-MOTION to Seal Attachment to Joint Status Letter. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Holdings, LLC, OpenAI LP, OpenAI OpCo, L.L.C., OpenAI, Inc., OpenAI, LLC.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Yue, Herman) (Entered: 12/10/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71970530/23/us-news-world-report-lp-v-openai-inc/)
-
-### 📄 Doc #22 — 2025-12-10
-
-DECLARATION of Edward Bayley in Support re: (934 in 1:25-md-03143-SHS-OTW) Objection (non-motion),,,,,,,, (840 in 1:25-md-03143-SHS-OTW) Objection (non-motion),. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Holdings, LLC, OpenAI OpCo LLC, OpenAI, Inc., OpenAI, LLC. (Attachments: # 1 Exhibit W - Class Plaintiffs' Third Set of RFPs, # 2 Exhibit X - Email Correspondence re Class Plaintiffs' Third Set of RFPs, # 3 Exhibit Y - Notice of Electronic Filing)Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Graham, Margaret) (Entered: 12/10/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71970530/22/3/us-news-world-report-lp-v-openai-inc/)
-
-### 📄 Doc #20 — 2025-12-10
-
-Objection re: (910 in 1:25-md-03143-SHS-OTW, 910 in 1:25-md-03143-SHS-OTW, 910 in 1:25-md-03143-SHS-OTW, 910 in 1:25-md-03143-SHS-OTW, 910 in 1:25-md-03143-SHS-OTW, 910 in 1:25-md-03143-SHS-OTW, 910 in 1:25-md-03143-SHS-OTW, 910 in 1:25-md-03143-SHS-OTW, 910 in 1:25-md-03143-SHS-OTW, 910 in 1:25-md-03143-SHS-OTW, 910 in 1:25-md-03143-SHS-OTW, 910 in 1:25-md-03143-SHS-OTW, 910 in 1:25-md-03143-SHS-OTW, 910 in 1:25-md-03143-SHS-OTW, 910 in 1:25-md-03143-SHS-OTW, 910 in 1:25-md-03143-SHS-OTW, 910 in 1:25-md-03143-SHS-OTW, 910 in 1:25-md-03143-SHS-OTW, 910 in 1:25-md-03143-SHS-OTW, 910 in 1:25-md-03143-SHS-OTW, 910 in 1:25-md-03143-SHS-OTW) Order on Motion to Compel,,, Order on Motion for Discovery,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71970530/20/us-news-world-report-lp-v-openai-inc/)
-
-### 📄 Doc #21 — 2025-12-10
-
-MEMORANDUM OF LAW in Support re: (934 in 1:25-md-03143-SHS-OTW) Objection (non-motion),,,,,,,, (840 in 1:25-md-03143-SHS-OTW) Objection (non-motion), // Updated Memorandum of Law in Support of OpenAI's Rule 72(a) Objections to the Orders Compelling Production of ChatGPT Conversation Logs at MDL ECF 734, MDL ECF 896, and MDL ECF 910. Document filed by OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Holdings, LLC, OpenAI OpCo LLC, OpenAI, Inc., OpenAI, LLC. Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Graham, Margaret) (Entered: 12/10/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71970530/21/us-news-world-report-lp-v-openai-inc/)
-
-### 📄 Doc #18 — 2025-12-08
-
-AO 121 FORM COPYRIGHT - CASE OPENING - SUBMITTED. In compliance with the provisions of 17 U.S.C. 508, the Register of Copyrights is hereby advised that a court action has been filed on the following copyright(s) in the U.S. District Court Southern District of New York. Form e-mailed to Register of Copyrights. (Attachments: # 1 Exhibit, # 2 Exhibit, # 3 Exhibit, # 4 Exhibit) (vf) (Entered: 12/08/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71970530/18/4/us-news-world-report-lp-v-openai-inc/)
-
-### 📄 Doc #19 — 2025-12-08
-
-ORDER: OpenAI's request (Dkt. No. 884) for a temporary stay of Magistrate Judge Wang's November 24, 2025 Opinion and Order (Dkt. No. 846) is denied in light of Judge Wang's December 5, 2025 Order (Dkt. No. 910) staying the deadline for OpenAI to produce documents previously withheld on the basis of attorney-client privilege and extending the deadline for OpenAI to make its attorneys available for depositions. If OpenAI files an objection to Judge Wang's November 24, 2025 Opinion and Order (Dkt. No. 846) on December 8, 2025, plaintiffs' opposition shall be filed by December 19, 2025. SO ORDERED. (Signed by Judge Sidney H. Stein on 12/8/2025) Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al. (ar) (Entered: 12/08/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71970530/19/us-news-world-report-lp-v-openai-inc/)
-
-### 📄 Doc #17 — 2025-12-08
-
-AO 120 FORM TRADEMARK - CASE OPENING - SUBMITTED. In compliance with the provisions of 15 U.S.C. 1116, the Director of the U.S. Patent and Trademark Office is hereby advised that a court action has been filed on the following trademark(s) in the U.S. District Court Southern District of New York. Director of the U.S. Patent and Trademark Office electronically notified via Notice of Electronic Filing (NEF)..(vf) (Entered: 12/08/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71970530/17/us-news-world-report-lp-v-openai-inc/)
-
-### 📄 Doc #11 — 2025-12-05
-
-AO 121 FORM COPYRIGHT - NOTICE OF SUBMISSION BY ATTORNEY. AO 121 Form Copyright for case opening submitted to court for review. (Attachments: # 1 Exhibit A - US News & World Report Copyright Registrations 1978-present, # 2 Exhibit B - US News & World Report Copyright Registrations 1948-1954, # 3 Exhibit C - US News & World Report Copyright Registrations 1955-1977, # 4 Exhibit D - US News & World Report Copyright Registrations 1909-1977).(Lieberman, Steven) (Entered: 12/05/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71970530/11/4/us-news-world-report-lp-v-openai-inc/)
-
-### 📄 Doc #12 — 2025-12-05
-
-AO 120 FORM TRADEMARK - NOTICE OF SUBMISSION BY ATTORNEY. AO 120 Form Patent/Trademark for case opening submitted to court for review. (Attachments: # 1 Exhibit E - US News & World Report Trademarks).(Lieberman, Steven) (Entered: 12/05/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71970530/12/1/us-news-world-report-lp-v-openai-inc/)
-
-### 📄 Doc #— — 2025-12-05
-
-Set/Reset Deadlines
-
-### 📄 Doc #— — 2025-12-05
-
-Set/Reset Deadlines: Motions due by 1/5/2026. Responses due by 1/8/2026 Replies due by 1/9/2026. Associated Cases: 1:25-md-03143-SHS-OTW et al.(sgz)
-
-### 📄 Doc #16 — 2025-12-05
-
-ORDER denying (746) Letter Motion for Discovery; denying (747) Letter Motion for Discovery; denying as moot (749) Letter Motion to Compel; denying as moot (751) Letter Motion to Compel; granting in part and denying in part (757) Letter Motion to Compel; denying as moot (760) Letter Motion to Compel; granting in part and denying in part (786) Letter Motion for Discovery; granting in part and denying in part (795) Letter Motion for Discovery in case 1:23-cv-08292-SHS-OTW; denying (311) Letter Motion to Compel; denying (553) Letter Motion for Discovery; denying (554) Letter Motion for Discovery; denying as moot (555) Letter Motion to Compel; granting in part and denying in part (572) Letter Motion for Discovery in case 1:23-cv-10211-SHS-OTW; denying as moot (775) Letter Motion to Compel; granting in part and denying in part (875) Letter Motion to Compel; denying (999) Letter Motion for Discovery; denying (1001) Letter Motion to Compel; denying as moot (1003) Letter Motion to Compel; denyi …(truncated)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71970530/16/us-news-world-report-lp-v-openai-inc/)
-
-### 📄 Doc #14 — 2025-12-05
-
-TRANSCRIPT of Proceedings re: ORAL ARGUMENT held on 11/13/2025 before Judge Sidney H. Stein. Court Reporter/Transcriber: Martha Martin, (212) 805-0300. Transcript may be viewed at the court public terminal or purchased through the Court Reporter/Transcriber before the deadline for Release of Transcript Restriction. After that date it may be obtained through PACER. Redaction Request due 12/26/2025. Redacted Transcript Deadline set for 1/5/2026. Release of Transcript Restriction set for 3/5/2026.Filed In Associated Cases: 1:25-md-03143-SHS-OTW et al..(Moya, Goretti) (Entered: 12/05/2025)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71970530/14/us-news-world-report-lp-v-openai-inc/)
-
 <details>
-<summary>已過濾的 22 筆程序性 entries（點擊展開）</summary>
+<summary>已過濾的 21 筆程序性 entries（點擊展開）</summary>
 
 - **Doc #—** (2026-07-13): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. (615 in 1:24-cv-04872-SHS-OTW, 43 in 1:26-cv-02097-SHS, 440 in 1:24-cv-01514-SHS-OTW, 306 in 1:25-cv-03483-SHS-OTW, 144 in 1:25-cv-06286…
 - **Doc #114** (2026-07-10): MOTION for Johnathan J. Vaknin to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number NYSDC-33120648. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Micro…
@@ -1051,10 +1059,9 @@ TRANSCRIPT of Proceedings re: ORAL ARGUMENT held on 11/13/2025 before Judge Sidn
 - **Doc #49** (2026-01-15): SUMMONS RETURNED EXECUTED. OpenAI Foundation served on 12/24/2025, answer due 1/14/2026. Service was accepted by April Ransburg - Intake Specialist. Document filed by U.S. News & World Report, L.P...(…
 - **Doc #36** (2026-01-07): NOTICE OF APPEARANCE by Zachary Scott Newman on behalf of OAI Corporation, LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Holdings, LLC, OpenAI LP, OpenAI OpCo LLC(a Delaware limited liability corpora…
 - **Doc #31** (2025-12-21): REQUEST FOR ISSUANCE OF SUMMONS as to OAI Corporation LLC, OpenAI GP, LLC, OpenAI Global LLC, OpenAI Holdings LLC, OpenAI LLC, OpenAI LP, OpenAI OpCo LLC,, OpenAI, Inc., OpenAI Group PBC, OpenAI Found…
-- **Doc #25** (2025-12-11): ORDER: It has come to the Court's attention that there are multiple outstanding motions in the above-captioned cases that have already been addressed at the Court's periodic discovery status conferenc…
 
 </details>
 
 ---
 
-*產生時間：2026-11-01 01:24 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:33 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

@@ -1,6 +1,6 @@
 # Case 150 — Hachette Book Group, Inc. v. Google LLC
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:51 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 02:12 UTC
 
 ---
 
@@ -13,7 +13,7 @@
 | Court | District Court, S.D. New York (`nysd`) |
 | Judge Assigned | Loretta A. Preska |
 | Date Filed | 2026-07-10 |
-| Date Last Filing | 2026-10-29 |
+| Date Last Filing | 2026-11-30 |
 | Cause | 17:101 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -33,21 +33,51 @@
 
 - ✅ Court 一致：dashboard 寫「S.D.N.Y.」，CourtListener 為「S.D. New York」
 - ⚠️ Judge 可能不一致：dashboard 寫「待分派」，CourtListener 為「Loretta A. Preska」
-- ℹ️ Dashboard progress 略落後 29 天：dashboard 最新日期 2026-09-30，CourtListener 最後 entry 2026-10-29
+- ⚠️ Dashboard progress **落後 61 天**：dashboard 最新日期 2026-09-30，CourtListener 最後 entry 2026-11-30——建議查看新近 entries 並補充 progress
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：46 筆／**已過濾程序性 entries**：33 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：51 筆／**已過濾程序性 entries**：33 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #55 — 2026-11-30
+
+Memorandum of Law in Opposition to Motion
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73603888/55/hachette-book-group-inc-v-google-llc/)
+
+### 📄 Doc #54 — 2026-11-23
+
+PROTECTIVE ORDER...regarding procedures to be followed that shall govern the handling of confidential material...  (Signed by Judge Loretta A. Preska on 11/23/2026)   (rro)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73603888/54/hachette-book-group-inc-v-google-llc/)
+
+### 📄 Doc #53 — 2026-11-20
+
+Proposed Protective Order
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73603888/53/hachette-book-group-inc-v-google-llc/)
+
+### 📄 Doc #52 — 2026-11-04
+
+ORDER granting 51 Letter Motion for Extension of Time to File Response/Reply. SO ORDERED. Responses due by 11/30/2026 Replies due by 12/14/2026.. (Signed by Judge Loretta A. Preska on 11/4/2026) (rro) (Entered: 11/04/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73603888/52/hachette-book-group-inc-v-google-llc/)
+
+### 📄 Doc #51 — 2026-11-03
+
+CONSENT LETTER MOTION for Extension of Time to File Response/Reply as to 49 MOTION to Dismiss Plaintiffs' Class Action Complaint. addressed to Judge Loretta A. Preska from Derek Loeser dated November 3, 2026. Document filed by Cengage Learning, Inc., Elsevier Inc., Hachette Book Group, Inc., S.C.R.I.B.E., Inc., Scott Turow..(Loeser, Derek) (Entered: 11/03/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73603888/51/hachette-book-group-inc-v-google-llc/)
 
 ### 📄 Doc #49 — 2026-10-29
 
-Dismiss
+MOTION to Dismiss Plaintiffs' Class Action Complaint. Document filed by Google LLC..(Tuttle, Eric) (Entered: 10/29/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/73603888/49/hachette-book-group-inc-v-google-llc/)
 
 ### 📄 Doc #50 — 2026-10-29
 
-Memorandum of Law in Support of Motion
+MEMORANDUM OF LAW in Support re: 49 MOTION to Dismiss Plaintiffs' Class Action Complaint. . Document filed by Google LLC..(Tuttle, Eric) (Entered: 10/29/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/73603888/50/hachette-book-group-inc-v-google-llc/)
 
@@ -320,4 +350,4 @@ RULE 7.1 CORPORATE DISCLOSURE STATEMENT. Identifying Corporate Parent Louis Hach
 
 ---
 
-*產生時間：2026-11-01 01:51 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 02:12 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

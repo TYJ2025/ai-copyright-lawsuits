@@ -1,6 +1,6 @@
 # Case 165 — Sullivan v. OpenAI Foundation
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:52 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 02:13 UTC
 
 ---
 
@@ -13,7 +13,7 @@
 | Court | District Court, S.D. New York (`nysd`) |
 | Judge Assigned | Sidney H. Stein |
 | Date Filed | 2026-08-14 |
-| Date Last Filing | 2026-10-30 |
+| Date Last Filing | 2026-11-23 |
 | Cause | 17:501 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -33,11 +33,111 @@
 
 - ⚠️ Court 可能不一致：dashboard 寫「S.D.N.Y. 1:26-cv-06966」，CourtListener 為「S.D. New York」
 - ⚠️ Judge 可能不一致：dashboard 寫「待分派」，CourtListener 為「Sidney H. Stein」
-- ⚠️ Dashboard progress **落後 77 天**：dashboard 最新日期 2026-08-14，CourtListener 最後 entry 2026-10-30——建議查看新近 entries 並補充 progress
+- ⚠️ Dashboard progress **落後 101 天**：dashboard 最新日期 2026-08-14，CourtListener 最後 entry 2026-11-23——建議查看新近 entries 並補充 progress
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：73 筆／**已過濾程序性 entries**：14 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：90 筆／**已過濾程序性 entries**：14 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #81 — 2026-11-23
+
+Stipulation and Order
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74652896/81/sullivan-v-openai-foundation/)
+
+### 📄 Doc #80 — 2026-11-20
+
+Exhibit A - Declaration of Lucky Vidmar in Support
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74652896/80/1/sullivan-v-openai-foundation/)
+
+### 📄 Doc #79 — 2026-11-13
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74652896/79/sullivan-v-openai-foundation/)
+
+### 📄 Doc #76 — 2026-11-12
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74652896/76/sullivan-v-openai-foundation/)
+
+### 📄 Doc #77 — 2026-11-12
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74652896/77/sullivan-v-openai-foundation/)
+
+### 📄 Doc #78 — 2026-11-12
+
+Order on Motion to File Amicus Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74652896/78/sullivan-v-openai-foundation/)
+
+### 📄 Doc #74 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74652896/74/sullivan-v-openai-foundation/)
+
+### 📄 Doc #75 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74652896/75/sullivan-v-openai-foundation/)
+
+### 📄 Doc #73 — 2026-11-10
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74652896/73/sullivan-v-openai-foundation/)
+
+### 📄 Doc #72 — 2026-11-06
+
+Order on Motion to File Amicus Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74652896/72/sullivan-v-openai-foundation/)
+
+### 📄 Doc #71 — 2026-11-06
+
+Order on Motion for Extension of Time AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion for Leave to File Document AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to File Amicus Brief AND Order on Motion to F …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74652896/71/sullivan-v-openai-foundation/)
+
+### 📄 Doc #70 — 2026-11-03
+
+Add Party(ies)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74652896/70/sullivan-v-openai-foundation/)
+
+### 📄 Doc #68 — 2026-11-02
+
+Exhibit B
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74652896/68/2/sullivan-v-openai-foundation/)
+
+### 📄 Doc #66 — 2026-11-02
+
+Order on Motion to Appear Pro Hac Vice
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74652896/66/sullivan-v-openai-foundation/)
+
+### 📄 Doc #67 — 2026-11-02
+
+File Amicus Brief
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74652896/67/sullivan-v-openai-foundation/)
+
+### 📄 Doc #69 — 2026-11-02
+
+Remark
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74652896/69/sullivan-v-openai-foundation/)
+
+### 📄 Doc #— — 2026-11-02
+
+Notice Regarding Pro Hac Vice Motion
 
 ### 📄 Doc #65 — 2026-10-30
 
@@ -461,4 +561,4 @@ STATEMENT OF RELATEDNESS re: that this action be filed as related to 1:25-md-031
 
 ---
 
-*產生時間：2026-11-01 01:52 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 02:13 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

@@ -1,6 +1,6 @@
 # Case 142 — Gilbert v. Anthropic PBC
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:49 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 02:09 UTC
 
 ---
 
@@ -14,7 +14,7 @@
 | Judge Assigned | Mark G. Mastroianni |
 | Judge Referred | Christopher L. Morgan |
 | Date Filed | 2026-05-26 |
-| Date Last Filing | 2026-10-26 |
+| Date Last Filing | 2026-11-19 |
 | Cause | 17:501 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Both |
@@ -28,31 +28,37 @@
 > - Court=D. Mass. (3:26-cv-30081)
 > - Judge=Christopher L. Morgan
 > - Status=active
-> - Progress=2026/5/26 立案。原告同日聲請 pro se 電子提交許可。案件在 D. Mass.（而非多數 Anthropic 訴訟集中之 N.D. Cal.），管轄與移轉動向值得觀察。 【2026/9/11】Anthropic 具狀反對 Gilbert 撤銷其合理使用反訴（counterclaim）之聲請；Gilbert 曾提議訴訟範圍限於「盜版來源」訓練複本。
+> - Progress=2026/5/26 立案。原告同日聲請 pro se 電子提交許可。案件在 D. Mass.（而非多數 Anthropic 訴訟集中之 N.D. Cal.），管轄與移轉動向值得觀察。 【2026/9/11】Anthropic 具狀反對 Gilbert 撤銷其合理使用反訴（counterclaim）之聲請；Gilbert 曾提議訴訟範圍限於「盜版來源」訓練複本。 【2026/11/19】原告 Gilbert 與 Anthropic 就使用 LibGen 盜版資料庫及相關掃描計畫事實提交共同事實陳述書（stipulation），內容未見意外爭點。
 
 **自動比對結果：**
 
 - ⚠️ Court 可能不一致：dashboard 寫「D. Mass. (3:26-cv-30081)」，CourtListener 為「D. Massachusetts」
 - ⚠️ Judge 可能不一致：dashboard 寫「Christopher L. Morgan」，CourtListener 為「Mark G. Mastroianni」
-- ⚠️ Dashboard progress **落後 45 天**：dashboard 最新日期 2026-09-11，CourtListener 最後 entry 2026-10-26——建議查看新近 entries 並補充 progress
+- ✅ Dashboard progress 同步：dashboard 最新日期 2026-11-19，CourtListener 最後 entry 2026-11-19（dashboard 不落後）
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：57 筆／**已過濾程序性 entries**：16 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：58 筆／**已過濾程序性 entries**：16 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #56 — 2026-11-19
+
+STIPULATION of Facts (Joint) by Daniel Benjamin Gilbert. (Gilbert, Daniel) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/73391700/56/gilbert-v-anthropic-pbc/)
 
 ### 📄 Doc #— — 2026-10-26
 
 Notice of Filing of Official Transcript
 
-### 📄 Doc #54 — 2026-10-26
+### 📄 Doc #54 — 2026-10-23
 
-Transcript of Scheduling Conference (Digital Recording) held on October 1, 2026, before Magistrate Judge Christopher L. Morgan. The Transcript may be purchased through the Court Reporter, viewed at the public terminal, or viewed through PACER after it is released. Court Reporter Name and Contact Information: Kristin Kelley at kmob929@gmail.com. Redaction Request due 11/13/2026. Redacted Transcript Deadline set for 11/23/2026. Release of Transcript Restriction set for 1/21/2027. (DRK)
+Transcript of Scheduling Conference (Digital Recording) held on October 1, 2026, before Magistrate Judge Christopher L. Morgan. The Transcript may be purchased through the Court Reporter, viewed at the public terminal, or viewed through PACER after it is released. Court Reporter Name and Contact Information: Kristin Kelley at kmob929@gmail.com. Redaction Request due 11/13/2026. Redacted Transcript Deadline set for 11/23/2026. Release of Transcript Restriction set for 1/21/2027. (DRK) (Entered: 10/26/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/73391700/54/gilbert-v-anthropic-pbc/)
 
 ### 📄 Doc #55 — 2026-10-23
 
-NOTICE is hereby given that an official transcript of a proceeding has been filed by the court reporter in the above-captioned matter. Counsel are referred to the Court's Transcript Redaction Policy, available on the court website at https://www.mad.uscourts.gov/caseinfo/transcripts.htm (DRK)
+NOTICE is hereby given that an official transcript of a proceeding has been filed by the court reporter in the above-captioned matter. Counsel are referred to the Court's Transcript Redaction Policy, available on the court website at https://www.mad.uscourts.gov/caseinfo/transcripts.htm (DRK) (Entered: 10/26/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/73391700/55/gilbert-v-anthropic-pbc/)
 
@@ -370,4 +376,4 @@ REPORT on the filing/termination of copyright case. (TRL) (Entered: 05/26/2026)
 
 ---
 
-*產生時間：2026-11-01 01:49 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 02:09 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

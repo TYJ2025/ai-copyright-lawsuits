@@ -1,6 +1,6 @@
 # Case 136 — Wixen Music Publishing, Inc v. Meta Platforms, Inc.
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:48 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 02:07 UTC
 
 ---
 
@@ -14,7 +14,7 @@
 | Judge Assigned | John F. Walter |
 | Judge Referred | Alka Sagar |
 | Date Filed | 2026-01-23 |
-| Date Last Filing | 2026-10-09 |
+| Date Last Filing | 2026-11-19 |
 | Cause | 17:101 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -34,87 +34,117 @@
 
 - ⚠️ Court 可能不一致：dashboard 寫「C.D. Cal. 2:26-cv-00752」，CourtListener 為「C.D. California」
 - ✅ Judge 一致：dashboard 寫「John F. Walter（District Judge）／Alka Sagar（Magistrate）」，CourtListener 為「John F. Walter」
-- ⚠️ Dashboard progress **落後 143 天**：dashboard 最新日期 2026-05-19，CourtListener 最後 entry 2026-10-09——建議查看新近 entries 並補充 progress
+- ⚠️ Dashboard progress **落後 184 天**：dashboard 最新日期 2026-05-19，CourtListener 最後 entry 2026-11-19——建議查看新近 entries 並補充 progress
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：44 筆／**已過濾程序性 entries**：9 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：49 筆／**已過濾程序性 entries**：9 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #55 — 2026-11-19
+
+(IN CHAMBERS) ORDER GRANTING IN PART, DENYING IN PART DEFENDANT META PLATFORMS, INC.'S MOTION TO DISMISS PLAINTIFF'S SECOND AMENDED COMPLAINT 50 by Judge John F. Walter: Meta's Motion to Dismiss Plaintiff's Second Amended Complaint is GRANTED in part, DENIED in part. Because Wixen cannot cure its lack of standing through amended allegations (without joining the copyright owners), Wixen's copyright infringement claims as to all Works registered prior to 1978 and not owned by Wixen are DISMISSED without leave to amend. In all other respects, Meta's Motion to Dismiss Plaintiff's Second Amended Complaint is DENIED. (jloz) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72184965/55/wixen-music-publishing-inc-v-meta-platforms-inc/)
+
+### 📄 Doc #54 — 2026-11-11
+
+NOTICE OF LODGING filed (Notice of Lodging of Defendant Meta Platforms, Inc.'s [Proposed] Statement of Decision Granting Defendant's Motion to Dismiss Plaintiff's Second Amended Complaint with Prejudice) re NOTICE OF MOTION AND MOTION to Dismiss Plaintiff's Second Amended Complaint 50 (Attachments: # 1 Exhibit A - Proposed Statement of Decision)(Ingber, Matthew) (Entered: 11/11/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72184965/54/wixen-music-publishing-inc-v-meta-platforms-inc/)
+
+### 📄 Doc #53 — 2026-11-10
+
+STATEMENT [PROPOSED] STATEMENT OF DECISION filed by Plaintiff Wixen Music Publishing Inc re: NOTICE OF MOTION AND MOTION to Dismiss Plaintiff's Second Amended Complaint 50 . (Schacht, Daniel) (Entered: 11/10/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72184965/53/wixen-music-publishing-inc-v-meta-platforms-inc/)
+
+### 📄 Doc #52 — 2026-11-09
+
+REPLY in Support of NOTICE OF MOTION AND MOTION to Dismiss Plaintiff's Second Amended Complaint 50 filed by Defendant Meta Platforms, Inc. (Ingber, Matthew) (Entered: 11/09/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72184965/52/wixen-music-publishing-inc-v-meta-platforms-inc/)
+
+### 📄 Doc #51 — 2026-11-02
+
+OPPOSITION TO DEFENDANT META PLATFORMS, INC.S MOTION TO DISMISS PLAINTIFFS SECOND AMENDED COMPLAINT OPPOSITION re: NOTICE OF MOTION AND MOTION to Dismiss Plaintiff's Second Amended Complaint 50 filed by Plaintiff Wixen Music Publishing Inc. (Schacht, Daniel) (Entered: 11/02/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72184965/51/wixen-music-publishing-inc-v-meta-platforms-inc/)
 
 ### 📄 Doc #50 — 2026-10-09
 
-Proposed Order Granting Defendant Meta Platforms, Inc.'s Motion to Dismiss
+NOTICE OF MOTION AND MOTION to Dismiss Plaintiff's Second Amended Complaint filed by Defendant Meta Platforms, Inc. Motion set for hearing on 11/23/2026 at 01:30 PM before Judge John F. Walter. (Attachments: # 1 Declaration of Michael A. Calvanico in Support of Defendant's Motion to Dismiss Plaintiff's Second Amended Complaint, # 2 Exhibit A - Wixen v. Pandora Media, Inc. Dkt. 68 Order Granting Motion to Dismiss, # 3 Exhibit B - Wixen v. Triller, Inc. Dkt. 33 Order Regarding Motion to Dismiss, # 4 Exhibit C - Wixen v. Pandora Media, Inc. Dkt. 74 Second Amended Complaint, # 5 Exhibit D - Wixen v. Triller, Inc. Dkt. 1, 1-1 Initial Complaint, # 6 Exhibit E - Detailed Copyright Record PAu000019682, # 7 Proposed Order Granting Defendant Meta Platforms, Inc.'s Motion to Dismiss Plaintiff's Second Amended Complaint) (Ingber, Matthew) (Entered: 10/09/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72184965/50/7/wixen-music-publishing-inc-v-meta-platforms-inc/)
 
 ### 📄 Doc #49 — 2026-10-02
 
-Statement
+STATEMENT Joint Statement re: Local Rule 7-3 Conference re: Defendant's Motion to Dismiss Second Amended Complaint filed by Defendant Meta Platforms, Inc (Ingber, Matthew) (Entered: 10/02/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72184965/49/wixen-music-publishing-inc-v-meta-platforms-inc/)
 
 ### 📄 Doc #48 — 2026-09-25
 
-Extending Answer Due Deadline
+ORDER GRANTING JOINT STIPULATION EXTENDING TIME TO RESPOND TO THE SECOND AMENDED COMPLAINT 47 by Judge John F. Walter. The time for Defendant to respond to the Second Amended Complaint in the above-captioned action shall be extended up to and including October 9, 2026. (iv) (Entered: 09/25/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72184965/48/wixen-music-publishing-inc-v-meta-platforms-inc/)
 
 ### 📄 Doc #47 — 2026-09-23
 
-Extending Time to Answer (More than 30 days)
+Joint STIPULATION for Extension of Time to File Answer to 10/9/26 re Amended Complaint/Petition, 45 filed by Defendant Meta Platforms, Inc. (Attachments: # 1 Proposed Order)(Calvanico, Michael) (Entered: 09/23/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72184965/47/wixen-music-publishing-inc-v-meta-platforms-inc/)
 
 ### 📄 Doc #46 — 2026-09-18
 
-Amended Complaint/Petition
+REDLINE SECOND AMENDED COMPLAINT against Defendants META PLATFORMS, INC. and DOES 1 to 20 All Defendants amending Amended Complaint/Petition, 45, filed by Plaintiff Wixen Music Publishing Inc (Attachments: # 1 Exhibit Redline Exhibit 1 to SAC: List of Infringed Works)(Schacht, Daniel) (Entered: 09/18/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72184965/46/wixen-music-publishing-inc-v-meta-platforms-inc/)
 
 ### 📄 Doc #45 — 2026-09-18
 
-Amended Complaint/Petition
+SECOND AMENDED COMPLAINT against Defendants META PLATFORMS, INC. and DOES 1 to 20 All Defendants amending Amended Complaint/Petition, 27, filed by Plaintiff Wixen Music Publishing Inc (Attachments: # 1 Exhibit Exhibit 1 to SAC: List of Infringed Works, # 2 Exhibit Exhibit 2 to SAC: Screenshots of Infringement)(Schacht, Daniel) (Entered: 09/18/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72184965/45/wixen-music-publishing-inc-v-meta-platforms-inc/)
 
 ### 📄 Doc #44 — 2026-09-04
 
-Dismiss
+MINUTES (IN CHAMBERS) ORDER GRANTING IN PART DEFENDANT META PLATFORMS, INC.'S MOTION TO DISMISS PLAINTIFF'S FIRST AMENDED COMPLAINT [filed 6/15/2026; Docket No. 32 ] by Judge John F. Walter. For the foregoing reasons, Meta's Motion to Dismiss Plaintiff's First Amended Complaint is GRANTED in part, with leave to amend. Wixen shall file its Second Amended Complaint on or before September 18, 2026. (iv) (Entered: 09/04/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72184965/44/wixen-music-publishing-inc-v-meta-platforms-inc/)
 
 ### 📄 Doc #43 — 2026-08-14
 
-Order AND ~Util - Terminate Hearings
+(IN CHAMBERS) ORDER TAKING UNDER SUBMISSION DEFENDANT META PLATFORMS, INC.'S MOTION TO DISMISS PLAINTIFF'S FIRST AMENDED COMPLAINT 32 by Judge John F. Walter. Defendant Meta Platforms, Inc.'s Motion to Dismiss Plaintiff's First Amended Complaint is currently on calendar for August 17, 2026 at 1:30 p.m. Pursuant to Rule 78 of the Federal Rules of Civil Procedure and Local Rule 7-15, the Court finds that this matter is appropriate for decision without oral argument. The hearing calendared for August 17, 2026 is hereby vacated and the matter is taken off calendar. The matter will be deemed submitted on the vacated hearing date and the clerk will notify the parties when the Court has reached a decision. (jloz) (Entered: 08/14/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72184965/43/wixen-music-publishing-inc-v-meta-platforms-inc/)
 
 ### 📄 Doc #42 — 2026-08-05
 
-Notice of Lodging
+NOTICE OF LODGING filed (Notice of Lodging of Defendant Meta Platforms, Inc.'s [Proposed] Statement of Decision Granting Defendant's Motion to Dismiss with Prejudice) re NOTICE OF MOTION AND MOTION to Dismiss Plaintiff's First Amended Complaint 32 (Attachments: # 1 Exhibit A - Proposed Statement of Decision)(Ingber, Matthew) (Entered: 08/05/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72184965/42/wixen-music-publishing-inc-v-meta-platforms-inc/)
 
 ### 📄 Doc #41 — 2026-08-05
 
-Statement (Motion related)
+STATEMENT of Decision by Plaintiff re Defs.' NOTICE OF MOTION AND MOTION to Dismiss Plaintiff's First Amended Complaint 32 filed by Plaintiff Wixen Music Publishing Inc. (Schacht, Daniel) (Entered: 08/05/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72184965/41/wixen-music-publishing-inc-v-meta-platforms-inc/)
 
 ### 📄 Doc #40 — 2026-08-03
 
-Reply (Motion related)
+REPLY in Support of NOTICE OF MOTION AND MOTION to Dismiss Plaintiff's First Amended Complaint 32 filed by Defendant Meta Platforms, Inc. (Attachments: # 1 Declaration of Michael A. Calvanico in Support, # 2 Exhibit A - Wixen v.Triller, Inc.- First Amended Complaint)(Ingber, Matthew) (Entered: 08/03/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72184965/40/wixen-music-publishing-inc-v-meta-platforms-inc/)
 
 ### 📄 Doc #39 — 2026-07-20
 
-Objection/Opposition (Motion related)
+META PLATFORMS, INC.S MOTION TO DISMISS PLAINTIFFS FIRST AMENDED COMPLAINT OPPOSITION re: NOTICE OF MOTION AND MOTION to Dismiss Plaintiff's First Amended Complaint 32 filed by Plaintiff Wixen Music Publishing Inc. (Schacht, Daniel) (Entered: 07/20/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72184965/39/wixen-music-publishing-inc-v-meta-platforms-inc/)
 
-### 📄 Doc #38 — 2026-07-07
+### 📄 Doc #38 — 2026-07-06
 
-Order AND ~Util - Set/Reset Motion Hearing and R&R Deadlines
+ORDER TO CONTINUE HEARING ON DEFENDANT'S MOTION TO DISMISS 37 by Judge John F. Walter. Defendant's Motion to Dismiss Plaintiff's First Amended Complaint is continued to August 17, 2026, at 1:30 p.m. SEE ORDER FOR DETAILS. (iv) (Entered: 07/07/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72184965/38/wixen-music-publishing-inc-v-meta-platforms-inc/)
 
@@ -315,4 +345,4 @@ REPORT ON THE FILING OF AN ACTION regarding a copyright (Initial Notification) f
 
 ---
 
-*產生時間：2026-11-01 01:48 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 02:07 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

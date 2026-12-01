@@ -1,6 +1,6 @@
 # Case 90 — Kadrey v. Meta Platforms, Inc.
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:41 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:55 UTC
 
 ---
 
@@ -14,7 +14,7 @@
 | Judge Assigned | Vince Chhabria |
 | Judge Referred | Thomas S. Hixson |
 | Date Filed | 2023-07-07 |
-| Date Last Filing | 2026-10-30 |
+| Date Last Filing | 2026-11-25 |
 | Cause | 17:504 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Both |
@@ -34,23 +34,75 @@
 
 - ✅ Court 一致：dashboard 寫「N.D. Cal.」，CourtListener 為「N.D. California」
 - ✅ Judge 一致：dashboard 寫「Vince Chhabria」，CourtListener 為「Vince Chhabria」
-- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-10-30
+- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-11-25
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
 **實質性 entries**：183 筆／**已過濾程序性 entries**：17 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
 
+### 📄 Doc #889 — 2026-11-25
+
+Exhibit A
+
+[CourtListener 連結](https://www.courtlistener.com/docket/67569326/889/25/kadrey-v-meta-platforms-inc/)
+
+### 📄 Doc #890 — 2026-11-25
+
+Proposed Order
+
+[CourtListener 連結](https://www.courtlistener.com/docket/67569326/890/20/kadrey-v-meta-platforms-inc/)
+
+### 📄 Doc #888 — 2026-11-22
+
+Transcript of Proceedings held on October 29, 2026, before Judge Vince Chhabria. Court Reporter/Transcriber Marla F. Knox, CSR, RMR, CRR, telephone number marla_knox@cand.uscourts.gov/(602)391-6990. Per General Order No. 59 and Judicial Conference policy, this transcript may be viewed only at the Clerk's Office public terminal or may be purchased through the Court Reporter/Transcriber until the deadline for the Release of Transcript Restriction. After that date it may be obtained through PACER. Any Notice of Intent to Request Redaction, if required, is due no later than 5 business days from date of this filing. (Re 881 Transcript Order, ) Release of Transcript Restriction set for 2/22/2027. (Related documents(s) 881 ) (Knox, Marla) (Filed on 11/22/2026) (Entered: 11/22/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/67569326/888/kadrey-v-meta-platforms-inc/)
+
+### 📄 Doc #887 — 2026-11-20
+
+Order by Judge Vince Chhabria granting (886) Stipulation Concerning Expert Deposition Dates in cases 3:23-cv-03417-VC, 3:26-cv-02333-VC, 3:26-cv-03725-VC, 3:26-cv-04053-VC. (bxs, COURT STAFF) (Filed on 11/20/2026)Any non-CM/ECF Participants have been served by First Class Mail to the addresses of record listed on the Notice of Electronic Filing (NEF) (Entered: 11/20/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/67569326/887/kadrey-v-meta-platforms-inc/)
+
+### 📄 Doc #886 — 2026-11-19
+
+STIPULATION WITH PROPOSED ORDER Concerning Expert Deposition Dates filed by Meta Platforms, Inc.. (Phillips, Jessica) (Filed on 11/19/2026) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/67569326/886/kadrey-v-meta-platforms-inc/)
+
+### 📄 Doc #885 — 2026-11-03
+
+Administrative Motion to File Under Seal Supporting Evidence Submitted with the Joint Letter Brief Re Privilege [Dkt. No, 884] filed by Meta Platforms, Inc.. (Attachments: # 1 Declaration Kyanna Sabanoglu, # 2 Exhibit A, # 3 Exhibit B, # 4 Exhibit C, # 5 Exhibit D, # 6 Exhibit E, # 7 Exhibit F, # 8 Exhibit G, # 9 Exhibit H, # 10 Exhibit I, # 11 Exhibit J, # 12 Exhibit K, # 13 Exhibit L, # 14 Exhibit M, # 15 Exhibit N, # 16 Exhibit O, # 17 Exhibit P, # 18 Exhibit Q, # 19 Exhibit R, # 20 Exhibit S, # 21 Exhibit T, # 22 Exhibit U, # 23 Exhibit V, # 24 Proposed Order)(Morton, Phillip) (Filed on 11/3/2026) (Entered: 11/03/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/67569326/885/24/kadrey-v-meta-platforms-inc/)
+
+### 📄 Doc #884 — 2026-11-03
+
+Joint Discovery Letter Briefre: Privilege Disputes filed by BCP Literary, Inc., Ta-Nehisi Coates, Daring Greatly Corporation, Junot Diaz, Eleven Eleven O' Clock Corporation, Christopher Golden, Andrew Sean Greer, David Henry Hwang, Richard Kadrey, Matthew Klam, Laura Lippman, Sarah Silverman, Rachel Louise Snyder, Lysa TerKeurst, Jacqueline Woodson. (Attachments: # 1 Exhibit 1, # 2 Exhibit 2, # 3 Exhibit 3, # 4 Exhibit 4, # 5 Exhibit 5, # 6 Exhibit 6, # 7 Exhibit 7, # 8 Exhibit 8, # 9 Exhibit 9, # 10 Exhibit 10, # 11 Exhibit 11, # 12 Exhibit 12, # 13 Exhibit 13, # 14 Exhibit 14, # 15 Exhibit 15, # 16 Exhibit 16, # 17 Exhibit 17, # 18 Exhibit 18, # 19 Exhibit 19, # 20 Exhibit 20, # 21 Exhibit 21, # 22 Exhibit 22, # 23 Exhibit 23, # 24 Exhibit 24, # 25 Exhibit 25, # 26 Exhibit 26, # 27 Exhibit 27, # 28 Exhibit 28, # 29 Exhibit 29, # 30 Exhibit A)(Pritt, Maxwell) (Filed on 11/3/2026) (Entered: 11/03/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/67569326/884/30/kadrey-v-meta-platforms-inc/)
+
+### 📄 Doc #— — 2026-11-02
+
+Case Management Conference - Further AND Case Management Conference - Initial AND ~Util - Set Deadlines/Hearings AND ~Util - Teleconference Zoom
+
 ### 📄 Doc #882 — 2026-10-30
 
-Order
+Judicial Referral for Purpose of Determining Relationship of Cases re 26-cv-12137-BLF. Signed by Judge Beth Labson Freeman on October 30, 2026. (blflc2, COURT STAFF) (Filed on 10/30/2026)Any non-CM/ECF Participants have been served by First Class Mail to the addresses of record listed on the Notice of Electronic Filing (NEF) (Entered: 10/30/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/67569326/882/kadrey-v-meta-platforms-inc/)
 
 ### 📄 Doc #881 — 2026-10-30
 
-Transcript Order
+TRANSCRIPT ORDER for proceedings held on 10/29/2026 before Judge Vince Chhabria by BCP Literary, Inc., Ta-Nehisi Coates, Daring Greatly Corporation, Junot Diaz, Eleven Eleven O' Clock Corporation, Christopher Farnsworth, Christopher Golden, Andrew Sean Greer, David Henry Hwang, Richard Kadrey, Matthew Klam, Laura Lippman, Sarah Silverman, Rachel Louise Snyder, Lysa TerKeurst, Jacqueline Woodson, for Court Reporter Marla Knox. (Stein, Joshua) (Filed on 10/30/2026) (Entered: 10/30/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/67569326/881/kadrey-v-meta-platforms-inc/)
+
+### 📄 Doc #883 — 2026-10-29
+
+Minute Entry for proceedings held before Judge Vince Chhabria: Further Case Management Conference held via Zoom on 10/29/2026 in case 3:23-cv-03417-VC; 3:25-cv-09579-VC; 3:26-cv-02333-VC; 3:26-cv-03725-VC; :26-cv-04053-VC; 3:26-cv-06793-VC. Initial Case Management Conference held via Zoom on 10/29/2026 in case 3:26-cv-11415-VC; 3:26-cv-11420-VC; 3:26-cv-12126-VC; 3:26-cv-12115-VC. Court denies without prejudice Sullivan plaintiffs' motion to appoint interim lead counsel. Court revokes Boies Schiller's status as interim class counsel in the Kadrey case. Court will revisit appointment of interim class counsel. Court deems the parties to have requested that the cases be related: 3:26-cv-12100-LJC Winspear et al. v. Meta Platforms, Inc., 3:26-cv-12131-CRB Reno et al v. Meta Platforms, Inc., and 5:26-cv-12137-BLF Levine et al v. Meta Platforms, Inc. Court orders the cases related. Court issues an Order to Show Cause as to why the five recently filed individual cases should not be dismissed  …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/67569326/883/kadrey-v-meta-platforms-inc/)
 
 ### 📄 Doc #880 — 2026-10-28
 
@@ -218,7 +270,7 @@ TRANSCRIPT ORDER for proceedings held on 09/25/2026 before Judge Vince Chhabria 
 
 NOTICE by Meta Platforms, Inc. of Transfer Order (Attachments: # 1 Exhibit A - SDNY Order Granting Motion to Transfer)(Smith, Kyle) (Filed on 9/25/2026) (Entered: 09/25/2026)
 
-[CourtListener 連結](https://www.courtlistener.com/docket/67569326/844/kadrey-v-meta-platforms-inc/)
+[CourtListener 連結](https://www.courtlistener.com/docket/67569326/844/1/kadrey-v-meta-platforms-inc/)
 
 ### 📄 Doc #843 — 2026-09-25
 
@@ -1026,58 +1078,6 @@ Administrative Motion to File Under Seal re Dkt. 721 filed by Meta Platforms, In
 
 [CourtListener 連結](https://www.courtlistener.com/docket/67569326/722/3/kadrey-v-meta-platforms-inc/)
 
-### 📄 Doc #720 — 2026-05-01
-
-STIPULATION WITH PROPOSED ORDER to Enlarge Page Limit for Parties Joint Letter Brief filed by BCP Literary, Inc., Ta-Nehisi Coates, Daring Greatly Corporation, Junot Diaz, Eleven Eleven O' Clock Corporation, Christopher Farnsworth, Christopher Golden, Andrew Sean Greer, David Henry Hwang, Richard Kadrey, Matthew Klam, Laura Lippman, Sarah Silverman, Rachel Louise Snyder, Lysa TerKeurst, Jacqueline Woodson. (Stein, Joshua) (Filed on 5/1/2026) (Entered: 05/01/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/67569326/720/kadrey-v-meta-platforms-inc/)
-
-### 📄 Doc #719 — 2026-04-21
-
-Order by Judge Vince Chhabria granting AS MODIFIED 715 Stipulation to Continue Case Management Conference. Joint Case Management Statement due by 5/15/2026. Further Case Management Conference set for 5/22/2026 at 10:00 AM by Videoconference Only. (bxs, COURT STAFF) (Filed on 4/21/2026) (Entered: 04/21/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/67569326/719/kadrey-v-meta-platforms-inc/)
-
-### 📄 Doc #716 — 2026-04-20
-
-Brief re Public Refiling of Dkt. 673 per Dkt. 713 filed byBCP Literary, Inc., Ta-Nehisi Coates, Daring Greatly Corporation, Junot Diaz, Eleven Eleven O' Clock Corporation, Christopher Farnsworth, Christopher Golden, Andrew Sean Greer, David Henry Hwang, Richard Kadrey, Matthew Klam, Laura Lippman, Sarah Silverman, Rachel Louise Snyder, Lysa TerKeurst, Jacqueline Woodson. (Attachments: # 1 Declaration of David R. Choffnes)(Pritt, Maxwell) (Filed on 4/20/2026) (Entered: 04/20/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/67569326/716/1/kadrey-v-meta-platforms-inc/)
-
-### 📄 Doc #717 — 2026-04-20
-
-Brief re Public Refiling of Dkt. 687 per Dkt. 713 filed byBCP Literary, Inc., Ta-Nehisi Coates, Daring Greatly Corporation, Junot Diaz, Eleven Eleven O' Clock Corporation, Christopher Farnsworth, Christopher Golden, Andrew Sean Greer, David Henry Hwang, Richard Kadrey, Matthew Klam, Laura Lippman, Sarah Silverman, Rachel Louise Snyder, Lysa TerKeurst, Jacqueline Woodson. (Attachments: # 1 Appendix A)(Pritt, Maxwell) (Filed on 4/20/2026) (Entered: 04/20/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/67569326/717/1/kadrey-v-meta-platforms-inc/)
-
-### 📄 Doc #718 — 2026-04-20
-
-Brief re Public Refiling of Dkt. 690 per Dkt. 713 filed byBCP Literary, Inc., Ta-Nehisi Coates, Daring Greatly Corporation, Junot Diaz, Eleven Eleven O' Clock Corporation, Christopher Farnsworth, Christopher Golden, Andrew Sean Greer, David Henry Hwang, Richard Kadrey, Matthew Klam, Laura Lippman, Sarah Silverman, Rachel Louise Snyder, Lysa TerKeurst, Jacqueline Woodson. (Attachments: # 1 Exhibit B, # 2 Exhibit C)(Pritt, Maxwell) (Filed on 4/20/2026) (Entered: 04/20/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/67569326/718/2/kadrey-v-meta-platforms-inc/)
-
-### 📄 Doc #715 — 2026-04-20
-
-STIPULATION WITH PROPOSED ORDER re 711 Clerk's Notice,,,,,,, Util - Teleconference Zoom,,,,,, to Continue Case Management Conference to May 15, 2026 filed by Meta Platforms, Inc.. (Attachments: # 1 Proposed Order)(Dunn, Karen) (Filed on 4/20/2026) (Entered: 04/20/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/67569326/715/1/kadrey-v-meta-platforms-inc/)
-
-### 📄 Doc #714 — 2026-04-15
-
-ANSWER to Amended Complaint by Meta Platforms, Inc.. (Dunn, Karen) (Filed on 4/15/2026) (Entered: 04/15/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/67569326/714/kadrey-v-meta-platforms-inc/)
-
-### 📄 Doc #713 — 2026-04-13
-
-ADDITIONAL ORDER RE SEALING.The plaintiffs are also ordered to refile unredacted versions of the filings at Dkt. Nos. 690, 687, and 673, including attachments. These filings are due 7 days from the date of this Order. Signed by Judge Vince Chhabria on 4/13/26. (This is a text-only entry generated by the court. There is no document associated with this entry.) (vclc2, COURT STAFF) (Filed on 4/13/2026) (Entered: 04/13/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/67569326/713/kadrey-v-meta-platforms-inc/)
-
-### 📄 Doc #— — 2026-04-13
-
-Order
-
 <details>
 <summary>已過濾的 17 筆程序性 entries（點擊展開）</summary>
 
@@ -1103,4 +1103,4 @@ Order
 
 ---
 
-*產生時間：2026-11-01 01:41 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:55 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

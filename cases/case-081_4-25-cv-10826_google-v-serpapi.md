@@ -1,6 +1,6 @@
 # Case 81 — Google LLC v. SerpApi, LLC
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:38 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:51 UTC
 
 ---
 
@@ -13,7 +13,7 @@
 | Court | District Court, N.D. California (`cand`) |
 | Judge Assigned | Yvonne Gonzalez Rogers |
 | Date Filed | 2025-12-19 |
-| Date Last Filing | 2026-10-12 |
+| Date Last Filing | 2026-11-18 |
 | Cause | 28:1338 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -27,21 +27,39 @@
 > - Court=N.D. Cal.
 > - Judge=Yvonne Gonzalez Rogers
 > - Status=active
-> - Progress=Gonzalez Rogers 法官審理中。本案具有重要的市場競爭與技術規避交叉的意義。Google 作為訴訟人在此案中尋求 DMCA 保護其搜尋結果。2026 年進行中。
+> - Progress=Gonzalez Rogers 法官審理中。本案具有重要的市場競爭與技術規避交叉的意義。Google 作為訴訟人在此案中尋求 DMCA 保護其搜尋結果。2026 年進行中。 【2026/11/9】Gonzalez Rogers 法官裁定駁回 Google 第一次修正訴狀之 DMCA 反規避主張：不受著作權保護之搜尋結果部分不准再修正；涉及 Knowledge Panel 受著作權保護內容部分，准 21 日內再提修正訴狀證明已獲授權。
 
 **自動比對結果：**
 
 - ✅ Court 一致：dashboard 寫「N.D. Cal.」，CourtListener 為「N.D. California」
 - ✅ Judge 一致：dashboard 寫「Yvonne Gonzalez Rogers」，CourtListener 為「Yvonne Gonzalez Rogers」
-- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-10-12
+- ℹ️ Dashboard progress 略落後 9 天：dashboard 最新日期 2026-11-09，CourtListener 最後 entry 2026-11-18
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：66 筆／**已過濾程序性 entries**：17 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：69 筆／**已過濾程序性 entries**：17 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #64 — 2026-11-18
+
+Order by Chief Judge Yvonne Gonzalez Rogers Granting 63 Stipulation to Extend Time Regarding Second Amended Complaint. Plaintiff's Second Amended Complaint due by 12/10/2026. Defendant's Response due by 1/11/2027. (eac, COURT STAFF) (Filed on 11/18/2026) (Entered: 11/18/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72059948/64/google-llc-v-serpapi-llc/)
+
+### 📄 Doc #63 — 2026-11-17
+
+STIPULATION WITH PROPOSED ORDER to Extend Time Regarding Second Amended Complaint filed by Google LLC. (Yen, Lucy) (Filed on 11/17/2026) (Entered: 11/17/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72059948/63/google-llc-v-serpapi-llc/)
+
+### 📄 Doc #62 — 2026-11-09
+
+ORDER GRANTING MOTION TO DISMISS WITH LEAVE TO AMEND by Chief Judge Yvonne Gonzalez Rogers Granting 49 Motion to Dismiss. (eac, COURT STAFF) (Filed on 11/9/2026) (Entered: 11/09/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/72059948/62/google-llc-v-serpapi-llc/)
 
 ### 📄 Doc #61 — 2026-10-12
 
-STATEMENT OF RECENT DECISION pursuant to Civil Local Rule 7-3.d filed byGoogle LLC. (Attachments: # 1 Exhibit A)(Kramer, David) (Filed on 10/12/2026) (Entered: 10/12/2026)
+STATEMENT OF RECENT DECISION pursuant to Civil Local Rule 7-3.d filed by Google LLC. (Attachments: # 1 Exhibit A)(Kramer, David) (Filed on 10/12/2026) Modified on 10/19/2026 (kmg, COURT STAFF). (Entered: 10/12/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/72059948/61/1/google-llc-v-serpapi-llc/)
 
@@ -61,7 +79,7 @@ REPLY (re 49 MOTION to Dismiss the Amended Complaint ) filed bySerpApi, LLC. (Ka
 
 OPPOSITION/RESPONSE (re 49 MOTION to Dismiss the Amended Complaint ) filed byGoogle LLC. (Attachments: # 1 Proposed Order)(Kramer, David) (Filed on 9/15/2026) (Entered: 09/15/2026)
 
-[CourtListener 連結](https://www.courtlistener.com/docket/72059948/58/google-llc-v-serpapi-llc/)
+[CourtListener 連結](https://www.courtlistener.com/docket/72059948/58/1/google-llc-v-serpapi-llc/)
 
 ### 📄 Doc #57 — 2026-09-15
 
@@ -420,4 +438,4 @@ Proposed Summons. (Kramer, David) (Filed on 12/19/2025) (Entered: 12/19/2025)
 
 ---
 
-*產生時間：2026-11-01 01:38 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:51 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

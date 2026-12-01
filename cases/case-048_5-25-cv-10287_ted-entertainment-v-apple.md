@@ -1,6 +1,6 @@
 # Case 48 — Fisher v. Nvidia Corporation
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:26 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:37 UTC
 
 ---
 
@@ -14,7 +14,7 @@
 | Judge Assigned | Edward J. Davila |
 | Judge Referred | Susan Van Keulen |
 | Date Filed | 2025-11-26 |
-| Date Last Filing | 2026-10-27 |
+| Date Last Filing | 2026-11-23 |
 | Cause | 17:101 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -34,39 +34,57 @@
 
 - ✅ Court 一致：dashboard 寫「N.D. Cal.」，CourtListener 為「N.D. California」
 - ⚠️ Judge 可能不一致：dashboard 寫「Richard Seeborg」，CourtListener 為「Edward J. Davila」
-- ✅ Dashboard progress 同步：dashboard 最新日期 2026-10-29，CourtListener 最後 entry 2026-10-27（dashboard 不落後）
+- ℹ️ Dashboard progress 略落後 25 天：dashboard 最新日期 2026-10-29，CourtListener 最後 entry 2026-11-23
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：62 筆／**已過濾程序性 entries**：32 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：65 筆／**已過濾程序性 entries**：34 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #89 — 2026-11-23
+
+Administrative Motion per Civil Local Rule 7-11
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71972050/89/fisher-v-nvidia-corporation/)
+
+### 📄 Doc #87 — 2026-11-19
+
+ORDER GRANTING  62  MOTION TO STAY DISCOVERY. Signed by Judge Edward J. Davila on 11/19/2026. (ejdlc1, COURT STAFF) (Filed on 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71972050/87/fisher-v-nvidia-corporation/)
+
+### 📄 Doc #88 — 2026-11-19
+
+ORDER GRANTING 82 ADMINISTRATIVE MOTION FOR LEAVE TO FILE STATEMENT OF RECENT DECISION. Signed by Judge Edward J. Davila on 11/19/2026. (ejdlc1, COURT STAFF) (Filed on 11/19/2026) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71972050/88/fisher-v-nvidia-corporation/)
 
 ### 📄 Doc #84 — 2026-10-27
 
-Notice of Voluntary Dismissal
+NOTICE of Voluntary Dismissal by Ted Entertainment, Inc. (Bar-Nissim, Rom) (Filed on 10/27/2026) (Entered: 10/27/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/71972050/84/ted-entertainment-inc-v-nvidia-corporation/)
 
 ### 📄 Doc #83 — 2026-10-26
 
-Stipulation and Proposed Order
+STIPULATION WITH PROPOSED ORDER Re: Submission of Revised Case Schedule filed by Matt Fisher, Ted Entertainment, Inc.. (Nath, Rohit) (Filed on 10/26/2026) (Entered: 10/26/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/71972050/83/ted-entertainment-inc-v-nvidia-corporation/)
 
 ### 📄 Doc #82 — 2026-10-08
 
-Proposed Order
+ADMINISTRATIVE MOTION for Leave to File Statement of Recent Decisions After Noticed Hearing Date filed by Matt Fisher, Ted Entertainment, Inc.. Responses due by 10/13/2026. (Attachments: # 1 Declaration of Samantha Frazier, # 2 Exhibit A, # 3 Proposed Order)(Nath, Rohit) (Filed on 10/8/2026) (Entered: 10/08/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/71972050/82/3/ted-entertainment-inc-v-nvidia-corporation/)
 
 ### 📄 Doc #81 — 2026-10-01
 
-Order on Administrative Motion per Civil Local Rule 7-11
+ORDER GRANTING 74 PLAINTIFFS' UNOPPOSED ADMINISTRATIVE MOTION FOR LEAVE TO FILE STATEMENT OF RECENT DECISION. Signed by Judge Edward J. Davila on 10/1/2026. (ejdlc1, COURT STAFF) (Filed on 10/1/2026) (Entered: 10/01/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/71972050/81/ted-entertainment-inc-v-nvidia-corporation/)
 
 ### 📄 Doc #80 — 2026-09-23
 
-Notice of Voluntary Dismissal
+NOTICE of Voluntary Dismissal by Golfholics, Inc. (Nath, Rohit) (Filed on 9/23/2026) (Entered: 09/23/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/71972050/80/ted-entertainment-inc-v-nvidia-corporation/)
 
@@ -90,7 +108,7 @@ RESPONSE re 76 Judicial Referral for Purpose of Determining Relationship of Case
 
 ### 📄 Doc #76 — 2026-08-25
 
-REFERRAL FOR PURPOSE OF DETERMINING RELATIONSHIP.  Signed by Judge Jon S. Tigar on 08/25/2026.   (dms, COURT STAFF) (Filed on 8/25/2026)
+REFERRAL FOR PURPOSE OF DETERMINING RELATIONSHIP. Signed by Judge Jon S. Tigar on 08/25/2026. (dms, COURT STAFF) (Filed on 8/25/2026) (Entered: 08/25/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/71972050/76/ted-entertainment-inc-v-nvidia-corporation/)
 
@@ -100,17 +118,17 @@ ORDER GRANTING 72 MOTION FOR LEAVE TO FILE STATEMENT OF RECENT DECISION. Signed 
 
 [CourtListener 連結](https://www.courtlistener.com/docket/71972050/75/ted-entertainment-inc-v-nvidia-corporation/)
 
+### 📄 Doc #74 — 2026-08-24
+
+ADMINISTRATIVE MOTION FOR LEAVE TO FILE STATEMENT OF RECENT DECISIONS AFTER NOTICED HEARING DATE filed by Matt Fisher, Golfholics, Inc., Ted Entertainment, Inc.. Responses due by 8/28/2026. (Attachments: # 1 Declaration of Samantha Frazier, # 2 Exhibit A, # 3 Proposed Order)(Nath, Rohit) (Filed on 8/24/2026) (Entered: 08/24/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71972050/74/3/fisher-v-nvidia-corporation/)
+
 ### 📄 Doc #73 — 2026-08-24
 
 CLERKS NOTICE TAKING MOTION UNDER SUBMISSION WITHOUT ORAL ARGUMENT. The Motion to Stay Discovery (ECF No. 62 ) before Judge Edward J. Davila previously noticed for 8/27/2026 has been taken under submission without oral argument pursuant to Civ. L.R. 7-1(b). The 8/26/2026 hearing is VACATED - NO APPEARANCE NECESSARY. The Court to issue further Order on the submitted motion. (This is a text-only entry generated by the court. There is no document associated with this entry.) (crr, COURT STAFF) (Filed on 8/24/2026) (Entered: 08/24/2026)
 
 [CourtListener 連結](https://www.courtlistener.com/docket/71972050/73/ted-entertainment-inc-v-nvidia-corporation/)
-
-### 📄 Doc #74 — 2026-08-24
-
-ADMINISTRATIVE MOTION FOR LEAVE TO FILE STATEMENT OF RECENT DECISIONS AFTER NOTICED HEARING DATE filed by Matt Fisher, Golfholics, Inc., Ted Entertainment, Inc.. Responses due by 8/28/2026. (Attachments: # 1 Declaration of Samantha Frazier, # 2 Exhibit A, # 3 Proposed Order)(Nath, Rohit) (Filed on 8/24/2026) (Entered: 08/24/2026)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/71972050/74/ted-entertainment-inc-v-nvidia-corporation/)
 
 ### 📄 Doc #— — 2026-08-24
 
@@ -120,7 +138,7 @@ Clerk's Notice
 
 MOTION for Leave to File Statement of Recent Decision after Noticed Hearing Date filed by Matt Fisher, Golfholics, Inc., Ted Entertainment, Inc.. (Attachments: # 1 Declaration of Samantha Frazier, # 2 Exhibit 1, # 3 Proposed Order)(Nath, Rohit) (Filed on 8/5/2026) (Entered: 08/05/2026)
 
-[CourtListener 連結](https://www.courtlistener.com/docket/71972050/72/ted-entertainment-inc-v-nvidia-corporation/)
+[CourtListener 連結](https://www.courtlistener.com/docket/71972050/72/3/fisher-v-nvidia-corporation/)
 
 ### 📄 Doc #70 — 2026-07-28
 
@@ -160,13 +178,13 @@ Case Management Conference - Initial AND Motion Hearing AND ~Util - Set Deadline
 
 REPLY (re 62 MOTION to Stay Discovery Pending Resolution of Motion to Dismiss First Amended Complaint ) filed by Nvidia Corporation. (Attachments: # 1 Declaration of Lauren Cury, # 2 Exhibit A, # 3 Exhibit B, # 4 Exhibit C)(Cury, Lauren) (Filed on 7/20/2026) Modified on 7/21/2026 (anj, COURT STAFF). (Entered: 07/20/2026)
 
-[CourtListener 連結](https://www.courtlistener.com/docket/71972050/66/ted-entertainment-inc-v-nvidia-corporation/)
+[CourtListener 連結](https://www.courtlistener.com/docket/71972050/66/4/fisher-v-nvidia-corporation/)
 
 ### 📄 Doc #65 — 2026-07-17
 
 OPPOSITION/RESPONSE (re 62 MOTION to Stay Discovery Pending Resolution of Motion to Dismiss First Amended Complaint ) filed by Matt Fisher, Golfholics, Inc., Ted Entertainment, Inc.. (Attachments: # 1 Declaration of Samantha Frazier, # 2 Exhibit A)(Frazier, Samantha) (Filed on 7/17/2026) Modified on 7/21/2026 (anj, COURT STAFF). (Entered: 07/17/2026)
 
-[CourtListener 連結](https://www.courtlistener.com/docket/71972050/65/ted-entertainment-inc-v-nvidia-corporation/)
+[CourtListener 連結](https://www.courtlistener.com/docket/71972050/65/2/fisher-v-nvidia-corporation/)
 
 ### 📄 Doc #64 — 2026-07-13
 
@@ -393,8 +411,10 @@ Proposed Summons. (Bar-Nissim, Rom) (Filed on 11/26/2025) (Entered: 11/26/2025)
 [CourtListener 連結](https://www.courtlistener.com/docket/71972050/2/ted-entertainment-inc-v-nvidia-corporation/)
 
 <details>
-<summary>已過濾的 32 筆程序性 entries（點擊展開）</summary>
+<summary>已過濾的 34 筆程序性 entries（點擊展開）</summary>
 
+- **Doc #85** (2026-11-04): MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22684329.) filed by Matt Fisher, Golfholics, Inc., Ted Entertainment, Inc.. (Attachments: # 1 Certificate of Good S…
+- **Doc #86** (2026-11-04): ORDER Granting 85 Motion for Pro Hac Vice as to Alexander Aiken. Signed by Judge Edward J. Davila on 11/4/2026. (crr, COURT STAFF) (Filed on 11/4/2026) (Entered: 11/04/2026)
 - **Doc #63** (2026-07-07): Certificate of Interested Entities by Matt Fisher, Golfholics, Inc., Ted Entertainment, Inc.,Certification of Conflicts (Ellzey, Jarrett) (Filed on 7/7/2026) (Entered: 07/07/2026)
 - **Doc #57** (2026-05-22): MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22015874.) filed by Nvidia Corporation. (Attachments: # 1 Certificate of Good Standing)(Magersupp, Casey) (Filed on…
 - **Doc #58** (2026-05-22): ORDER Granting 57 Motion for Pro Hac Vice as to Casey Magersupp. Signed by Judge Edward J. Davila on 5/22/2026. (crr, COURT STAFF) (Filed on 5/22/2026) (Entered: 05/22/2026)
@@ -413,8 +433,8 @@ Proposed Summons. (Bar-Nissim, Rom) (Filed on 11/26/2025) (Entered: 11/26/2025)
 - **Doc #37** (2026-04-24): NOTICE of Appearance filed by Samantha Frazier on behalf of Matt Fisher, Golfholics, Inc., Ted Entertainment, Inc. (Frazier, Samantha) (Filed on 4/24/2026) (Entered: 04/24/2026)
 - **Doc #44** (2026-04-24): EXHIBITS re 43 MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21911189.) filed byMatt Fisher, Golfholics, Inc., Ted Entertainment, Inc.. (Related document(s) 43 )…
 - **Doc #43** (2026-04-24): MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21911189.) filed by Matt Fisher, Golfholics, Inc., Ted Entertainment, Inc.. (Nelson, Justin) (Filed on 4/24/2026) (…
-- **Doc #20** (2025-12-22): ORDER Granting 19 Motion for Pro Hac Vice as to Jarrett Ellzey. Signed by Judge Edward J. Davila on 12/22/2025. (crr, COURT STAFF) (Filed on 12/22/2025) (Entered: 12/22/2025)
 - **Doc #19** (2025-12-22): MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21476229.) filed by Ted Entertainment, Inc.. (Attachments: # 1 Exhibit Certificate of Good Standing)(Ellzey, Jarret…
+- **Doc #20** (2025-12-22): ORDER Granting 19 Motion for Pro Hac Vice as to Jarrett Ellzey. Signed by Judge Edward J. Davila on 12/22/2025. (crr, COURT STAFF) (Filed on 12/22/2025) (Entered: 12/22/2025)
 - **Doc #12** (2025-12-18): MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21465945.) filed by Nvidia Corporation. (Attachments: # 1 Certificate of Good Standing)(Shaw, Anna) (Filed on 12/18…
 - **Doc #13** (2025-12-18): MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21465890.) Filing fee previously paid on 12/18/2025 filed by Nvidia Corporation. (Attachments: # 1 Certificate of G…
 - **Doc #11** (2025-12-18): NOTICE of Appearance filed by Vassi Iliadis on behalf of Nvidia Corporation (Iliadis, Vassi) (Filed on 12/18/2025) (Entered: 12/18/2025)
@@ -432,4 +452,4 @@ Proposed Summons. (Bar-Nissim, Rom) (Filed on 11/26/2025) (Entered: 11/26/2025)
 
 ---
 
-*產生時間：2026-11-01 01:26 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:37 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

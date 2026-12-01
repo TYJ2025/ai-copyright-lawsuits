@@ -1,6 +1,6 @@
 # Case 46 — UMG Recordings, Inc. v. Uncharted Labs, Inc.
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:26 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:36 UTC
 
 ---
 
@@ -11,9 +11,9 @@
 | Case Name | UMG Recordings, Inc. v. Uncharted Labs, Inc. |
 | Docket Number | `1:24-cv-04777` |
 | Court | District Court, S.D. New York (`nysd`) |
-| Judge Assigned | Alvin K. Hellerstein |
+| Judge Assigned | Jeannette A. Vargas |
 | Date Filed | 2024-06-24 |
-| Date Last Filing | 2026-10-20 |
+| Date Last Filing | 2026-11-30 |
 | Cause | 17:101 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -32,12 +32,40 @@
 **自動比對結果：**
 
 - ✅ Court 一致：dashboard 寫「S.D.N.Y.」，CourtListener 為「S.D. New York」
-- ✅ Judge 一致：dashboard 寫「Alvin K. Hellerstein」，CourtListener 為「Alvin K. Hellerstein」
-- ⚠️ Dashboard progress **落後 113 天**：dashboard 最新日期 2026-06-29，CourtListener 最後 entry 2026-10-20——建議查看新近 entries 並補充 progress
+- ⚠️ Judge 可能不一致：dashboard 寫「Alvin K. Hellerstein」，CourtListener 為「Jeannette A. Vargas」
+- ⚠️ Dashboard progress **落後 154 天**：dashboard 最新日期 2026-06-29，CourtListener 最後 entry 2026-11-30——建議查看新近 entries 並補充 progress
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：157 筆／**已過濾程序性 entries**：43 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：161 筆／**已過濾程序性 entries**：39 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #192 — 2026-11-30
+
+Order
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68878697/192/umg-recordings-inc-v-uncharted-labs-inc/)
+
+### 📄 Doc #— — 2026-11-24
+
+Notice of Case Assignment/Reassignment
+
+### 📄 Doc #191 — 2026-11-18
+
+JOINT LETTER MOTION for Extension of Time to Produce Prompt and Output Logs Sample addressed to Judge Alvin K. Hellerstein from Moez M. Kaba dated November 18, 2026. Document filed by Arista Music, Arista Records LLC, Sony Music Entertainment..(Perry, Alexander) (Entered: 11/18/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/68878697/191/umg-recordings-inc-v-uncharted-labs-inc/)
+
+### 📄 Doc #— — 2026-11-05
+
+Notice (Other)
+
+### 📄 Doc #— — 2026-11-05
+
+NOTICE: A Notice of Case Reassignment to another judge will soon be entered in this case. All conferences with the Court are adjourned until further notice. Parties may continue to file in this case as needed. For emergency matters, filers should review ECF Rule 13.19, How do I file an application for emergency relief. (tro)
+
+### 📄 Doc #— — 2026-11-05
+
+A Notice of Case Reassignment to another judge will soon be entered in this case. All conferences with the Court are adjourned until further notice. Parties may continue to file in this case as needed. For emergency matters, filers should review ECF Rule 13.19, How do I file an application for emergency relief. (laq)
 
 ### 📄 Doc #190 — 2026-10-20
 
@@ -919,18 +947,8 @@ Notice Regarding Pro Hac Vice Motion
 
 Notice Regarding Deficient Motion to Appear Pro Hac vice
 
-### 📄 Doc #— — 2024-08-14
-
-Notice Regarding Deficient Motion to Appear Pro Hac Vice
-
-### 📄 Doc #29 — 2024-08-07
-
-SCHEDULING ORDER : The parties are hereby ordered to appear for an initial pretrial conference on August 21, 2024 at 11 a.m. in Courtroom 14D at 500 Pearl Street. The parties shall jointly submit a proposed case management plan by August 19, 2024. Finally, no later than August 19, 2021, at 12:00 p.m., the parties shall jointly submit to the court (via the email address HellersteinNYSDChambers@nysd.uscourts.gov) a list of all counsel expected to appear on the record, along with their contact information. SO ORDERED. (Initial Conference set for 8/21/2024 at 11:00 AM before Judge Alvin K. Hellerstein.) (Signed by Judge Alvin K. Hellerstein on 8/7/24) (yv) (Entered: 08/07/2024)
-
-[CourtListener 連結](https://www.courtlistener.com/docket/68878697/29/umg-recordings-inc-v-uncharted-labs-inc/)
-
 <details>
-<summary>已過濾的 43 筆程序性 entries（點擊展開）</summary>
+<summary>已過濾的 39 筆程序性 entries（點擊展開）</summary>
 
 - **Doc #150** (2026-01-07): ORDER GRANTING MOTION TO ADMIT COUNSEL PRO HAC VICE granting 149 Motion for Christopher Campbell to Appear Pro Hac Vice. IT IS HEREBY ORDERED that Applicant is admitted to practice pro hac vice in the…
 - **Doc #—** (2026-01-07): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 149 MOTION for Christopher Campbell to Appear Pro Hac Vice . Motion and supporting papers to be reviewed by Clerk's Office staff.. The d…
@@ -971,13 +989,9 @@ SCHEDULING ORDER : The parties are hereby ordered to appear for an initial pretr
 - **Doc #—** (2024-08-14): >>>NOTICE REGARDING PRO HAC VICE MOTION. Regarding Document No. 33 MOTION for Rajan S. Trehan to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-29751521. Motion and supporting papers…
 - **Doc #—** (2024-08-14): >>>NOTICE REGARDING DEFICIENT MOTION TO APPEAR PRO HAC VICE. Notice to RE-FILE Document No. 30 MOTION for Robert N. Klieger to Appear Pro Hac Vice . Motion and supporting papers to be reviewed by Cler…
 - **Doc #32** (2024-08-14): NOTICE OF APPEARANCE by Jonathan Zachary King on behalf of Arista Music, Arista Records LLC, Atlantic Recording Corporation, Capitol Records, LLC, Rhino Entertainment Company, Sony Music Entertainment…
-- **Doc #31** (2024-08-14): ORDER GRANTING MOTION TO ADMIT COUNSEL PRO HAC VICE. The motion of Robert N. Klieger, for admission to practice pro hac vice in the above-captioned matter is granted. IT IS HEREBY ORDERED that Applica…
-- **Doc #30** (2024-08-13): FILING ERROR - DEFICIENT DOCKET ENTRY - MOTION for Robert N. Klieger to Appear Pro Hac Vice . Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Arista Music, Arist…
-- **Doc #28** (2024-08-07): ORDER GRANTING MOTION TO ADMIT COUNSEL PRO HAC VICE granting 20 Motion for Brittany N. Lovejoy to Appear Pro Hac Vice. The motion of Brittany N. Lovejoy for admission to practice pro hac vice in the a…
-- **Doc #27** (2024-08-07): ORDER GRANTING MOTION TO ADMIT COUNSEL PRO HAC VICE granting 19 Motion for Andrew M. Gass to Appear Pro Hac Vice. The motion of Andrew M. Gass for admission to practice pro hac vice in the above-capti…
 
 </details>
 
 ---
 
-*產生時間：2026-11-01 01:26 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:36 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

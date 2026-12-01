@@ -79,7 +79,7 @@
   "status": "active",
   "primary_docket_id": 67810584,
   "secondary_docket_ids": [],
-  "progress_excerpt": "【集體訴訟認定】2026 年 2 月 20 日，集體訴訟資格認定聽證會在聖荷西舉行。法院目前正在審議是否准許集體訴訟資格。\n\n【Basbanes v. Microsoft】已因應 Authors Guild 案的集體訴訟認定進度而暫停審理。\n\n本案集體訴訟資格的認定將是關鍵——若獲准許，將使數千名作者得以共同主張權利，對 OpenAI 形成巨大賠償壓力。\n\n【2026/9/5】原告具狀聲請即決判決，主張 OpenAI 建立於「mass piracy」之上、GPT 模型對作家出版業構成「existential threat」，訴請認定被告下載盜版書籍及訓練模型不構成合理使用"
+  "progress_excerpt": "【集體訴訟認定】2026 年 2 月 20 日，集體訴訟資格認定聽證會在聖荷西舉行。法院目前正在審議是否准許集體訴訟資格。\n\n【Basbanes v. Microsoft】已因應 Authors Guild 案的集體訴訟認定進度而暫停審理。\n\n本案集體訴訟資格的認定將是關鍵——若獲准許，將使數千名作者得以共同主張權利，對 OpenAI 形成巨大賠償壓力。\n\n【2026/9/5】原告具狀聲請即決判決，主張 OpenAI 建立於「mass piracy」之上、GPT 模型對作家出版業構成「existential threat」，訴請認定被告下載盜版書籍及訓練模型不構成合理使用\n\n【2026/11/12】原即決判決案（9/4 具狀、10/23 答辯）之答辯回覆期訂 11/20，Stein 法官預計 2027 年初開庭審理。"
  },
  {
   "case_id": 9,
@@ -189,7 +189,7 @@
   "status": "active",
   "primary_docket_id": 71720563,
   "secondary_docket_ids": [],
-  "progress_excerpt": "2026 年 1 月，Perplexity 提出駁回動議，主張其位於資料蒐集的「下游」，不應承擔 DMCA 反規避責任。案件審理中。\n\n【2026/7/31】S.D.N.Y. Engelmayer 法官裁定准許 Reddit 對 Perplexity、SerpAPI 之 DMCA § 1201(a) 反規避主張續行（認定 Google SearchGuard 屬受保護接觸控制措施），但駁回 SerpAPI 之 trafficking 主張及不正競爭、不當得利州法請求，案件進入證據開示階段。\n\n【2026/10/9】Reddit 具狀聲請不准 Proskauer Rose 代理 Perplexity 應訴，主張該所代理 Reddit 處理告發人案件時取得與 Google、OpenAI 授權協議之機密資訊且曾承諾退場後不代理 Perplexity，聲請尚待 Engelmayer 法官裁定\n\n【2026/10/10】承辦 Perplexity 應訴之 Proskauer 律所具狀聲請准其代理，惟該所先前曾於另件告發人案件代理原告 Reddit，Reddit 尚未同意拋棄利益衝突異議。"
+  "progress_excerpt": "2026 年 1 月，Perplexity 提出駁回動議，主張其位於資料蒐集的「下游」，不應承擔 DMCA 反規避責任。案件審理中。\n\n【2026/7/31】S.D.N.Y. Engelmayer 法官裁定准許 Reddit 對 Perplexity、SerpAPI 之 DMCA § 1201(a) 反規避主張續行（認定 Google SearchGuard 屬受保護接觸控制措施），但駁回 SerpAPI 之 trafficking 主張及不正競爭、不當得利州法請求，案件進入證據開示階段。\n\n【2026/10/9】Reddit 具狀聲請不准 Proskauer Rose 代理 Perplexity 應訴，主張該所代理 Reddit 處理告發人案件時取得與 Google、OpenAI 授權協議之機密資訊且曾承諾退場後不代理 Perplexity，聲請尚待 Engelmayer 法官裁定\n\n【2026/10/10】承辦 Perplexity 應訴之 Proskauer 律所具狀聲請准其代理，惟該所先前曾於另件告發人案件代理原告 Reddit，Reddit 尚未同意拋棄利益衝突異議。\n\n【2026/11/10】Perplexity 撤回聲請由 Proskauer Rose 代理應訴之動議，法院未就先前代理 Reddit 之利益衝突爭議作出裁定；Engelmayer 法官轉而要求釐清原代理"
  },
  {
   "case_id": 20,
@@ -269,7 +269,7 @@
   "status": "active",
   "primary_docket_id": 71883091,
   "secondary_docket_ids": [],
-  "progress_excerpt": "案件由 Chhabria 法官審理中。"
+  "progress_excerpt": "案件由 Chhabria 法官審理中。\n\n【2026/11/9】原告提出修正訴狀，指控 Zuckerberg 等 Meta 高層指示透過影子圖書館大規模侵權訓練 Llama，新增逾 400 本書籍與 140 期雜誌主張，審判定於 2027/5/3。"
  },
  {
   "case_id": 28,
@@ -279,7 +279,7 @@
   "status": "active",
   "primary_docket_id": 71279155,
   "secondary_docket_ids": [],
-  "progress_excerpt": "三件案件均由 Gonzalez Rogers 法官審理。案件處於初步程序階段。"
+  "progress_excerpt": "三件案件均由 Gonzalez Rogers 法官審理。案件處於初步程序階段。\n\n【2026/11/3】作者方提出第一次修正後合併集體訴訟訴狀，指控 Apple 以 Books3 影子圖書館資料訓練 OpenELM 及 Apple Intelligence 基礎模型"
  },
  {
   "case_id": 29,
@@ -389,7 +389,7 @@
   "status": "active",
   "primary_docket_id": 71271014,
   "secondary_docket_ids": [],
-  "progress_excerpt": "案件於 2023 年 11 月在加州中區提起，Kronstadt 法官主持。經過訴訟律師會議，預計於 2026 年 7 月進行第一次駁回動議聽證會。原告已提交修正訴狀，擴大索賠範圍至商品化權侵害。\n\n【2026/7/21】Midjourney 7/21 就 Disney 與 Warner Bros. 之著作權主張提出即決判決聲請，主張線上服務提供者不因部分使用者生成侵權內容而當然負間接侵權責任，並指「引誘侵權」要件未經舉證。\n\n【2026/8/12】Disney/Warner Bros./NBCUniversal 具狀反對 Midjourney 縮減訴訟之聲請，主張 Midjourney 誤讀最高法院 3 月間接侵權判決、未排除故意助長侵權主張\n\n【2026/8/25】Midjourney 就 Disney/Warner Bros. 之即決判決聲請提出答辯回覆狀，稱片廠對代位侵權理論之主張為「答辯狀未載之曲解」，未能舉證引誘侵權之積極鼓勵要件\n\n【2026/10/6】雙方以 stipulation 達成協議，Midjourney 同意向原告交付其影片訓練資料集，discovery 階段重要進展。"
+  "progress_excerpt": "案件於 2023 年 11 月在加州中區提起，Kronstadt 法官主持。經過訴訟律師會議，預計於 2026 年 7 月進行第一次駁回動議聽證會。原告已提交修正訴狀，擴大索賠範圍至商品化權侵害。\n\n【2026/7/21】Midjourney 7/21 就 Disney 與 Warner Bros. 之著作權主張提出即決判決聲請，主張線上服務提供者不因部分使用者生成侵權內容而當然負間接侵權責任，並指「引誘侵權」要件未經舉證。\n\n【2026/8/12】Disney/Warner Bros./NBCUniversal 具狀反對 Midjourney 縮減訴訟之聲請，主張 Midjourney 誤讀最高法院 3 月間接侵權判決、未排除故意助長侵權主張\n\n【2026/8/25】Midjourney 就 Disney/Warner Bros. 之即決判決聲請提出答辯回覆狀，稱片廠對代位侵權理論之主張為「答辯狀未載之曲解」，未能舉證引誘侵權之積極鼓勵要件\n\n【2026/10/6】雙方以 stipulation 達成協議，Midjourney 同意向原告交付其影片訓練資料集，discovery 階段重要進展。\n\n【2026/11/9】專家 discovery 11/9 截止，即決判決聽證由 10/26 延至 11/23；Midjourney 要求片廠揭露自身 AI 訓練資料與模型權重以佐合理使用"
  },
  {
   "case_id": 41,
@@ -549,7 +549,7 @@
   "status": "active",
   "primary_docket_id": 72069211,
   "secondary_docket_ids": [],
-  "progress_excerpt": "【2026/7/1、7/9 最新】Pitts 法官正式將 Bartz 後陸續起訴的書籍作者及出版社訴訟（含 Shakespeare v. Anthropic）認定為本案之關聯案件，統一由其審理；音樂類案件（Concord I、II、BMG）則由 Lee 法官審理。本案成為 N.D. Cal. Anthropic 書籍作者案件群的錨定案件。\n\n【2026/9/25】Anthropic 對退出 Bartz 和解之作者（含 John Carreyrou、Angie Cruz、R.O. Kwon）另提之個別訴訟聲請駁回，主張已罹三年時效；原告 Kimberly Kay Hoang 已自願撤回告訴。\n\n【2026/10/2】選擇退出 Bartz 和解之作者與 Anthropic 選定調解（mediation）履行當地規則 ADR 要求，期限訂 2027/6/14"
+  "progress_excerpt": "【2026/7/1、7/9 最新】Pitts 法官正式將 Bartz 後陸續起訴的書籍作者及出版社訴訟（含 Shakespeare v. Anthropic）認定為本案之關聯案件，統一由其審理；音樂類案件（Concord I、II、BMG）則由 Lee 法官審理。本案成為 N.D. Cal. Anthropic 書籍作者案件群的錨定案件。\n\n【2026/9/25】Anthropic 對退出 Bartz 和解之作者（含 John Carreyrou、Angie Cruz、R.O. Kwon）另提之個別訴訟聲請駁回，主張已罹三年時效；原告 Kimberly Kay Hoang 已自願撤回告訴。\n\n【2026/10/2】選擇退出 Bartz 和解之作者與 Anthropic 選定調解（mediation）履行當地規則 ADR 要求，期限訂 2027/6/14\n\n【2026/11/16】Anthropic 2026/9/24 對 opt-out 作者（Cambronne/Carreyrou 等）提出之駁回動議，原告 Cambronne 11/16 提交反對意見書，爭執 Anthropic 所提多項法律異議（含時效抗辯）；案件現由 Pitts 法官審理，裁定尚待作出。"
  },
  {
   "case_id": 58,
@@ -789,7 +789,7 @@
   "status": "active",
   "primary_docket_id": 72059948,
   "secondary_docket_ids": [],
-  "progress_excerpt": "Gonzalez Rogers 法官審理中。本案具有重要的市場競爭與技術規避交叉的意義。Google 作為訴訟人在此案中尋求 DMCA 保護其搜尋結果。2026 年進行中。"
+  "progress_excerpt": "Gonzalez Rogers 法官審理中。本案具有重要的市場競爭與技術規避交叉的意義。Google 作為訴訟人在此案中尋求 DMCA 保護其搜尋結果。2026 年進行中。\n\n【2026/11/9】Gonzalez Rogers 法官裁定駁回 Google 第一次修正訴狀之 DMCA 反規避主張：不受著作權保護之搜尋結果部分不准再修正；涉及 Knowledge Panel 受著作權保護內容部分，准 21 日內再提修正訴狀證明已獲授權。"
  },
  {
   "case_id": 82,
@@ -1059,7 +1059,7 @@
   "status": "active",
   "primary_docket_id": 73384790,
   "secondary_docket_ids": [],
-  "progress_excerpt": "【2026/5/22】Jeff Hobbs、A. Douglas Stone 於 S.D.N.Y. 提起集體訴訟（1:26-cv-04314）。Nature of Suit 820（著作權）。截至立案時法官尚未指派（Unassigned）。\n\n本案為追蹤站 ChatGPT Is Eating the World 所列之第 113 件美國 AI 著作權訴訟。與同期出版商聯盟 + Scott Turow v. Meta（1:26-cv-03689，2026/5/5）同屬「出版界對 Meta／Llama」之訴訟波，惟本案獨以「點名 AI 科學家個人」為特色。\n\n【2026/9/11】原告撤回對前 Meta FAIR 副總 Joelle Pineau、前研究員 Guillaume Lample 兩名個人被告之請求，因兩人居於法國、加拿大境外送達成本過高不符效益；Meta 公司及 Zuckerberg 部分不受影響。"
+  "progress_excerpt": "【2026/5/22】Jeff Hobbs、A. Douglas Stone 於 S.D.N.Y. 提起集體訴訟（1:26-cv-04314）。Nature of Suit 820（著作權）。截至立案時法官尚未指派（Unassigned）。\n\n本案為追蹤站 ChatGPT Is Eating the World 所列之第 113 件美國 AI 著作權訴訟。與同期出版商聯盟 + Scott Turow v. Meta（1:26-cv-03689，2026/5/5）同屬「出版界對 Meta／Llama」之訴訟波，惟本案獨以「點名 AI 科學家個人」為特色。\n\n【2026/9/11】原告撤回對前 Meta FAIR 副總 Joelle Pineau、前研究員 Guillaume Lample 兩名個人被告之請求，因兩人居於法國、加拿大境外送達成本過高不符效益；Meta 公司及 Zuckerberg 部分不受影響。\n\n【2026/10/29】Chhabria 法官裁定本案與 Kadrey v. Meta MDL 關連併案，與 Older v. Meta、Sheard v. Meta 同列入 Meta 書籍作者訴訟統合審理"
  },
  {
   "case_id": 141,
@@ -1079,7 +1079,7 @@
   "status": "active",
   "primary_docket_id": 73391700,
   "secondary_docket_ids": [],
-  "progress_excerpt": "2026/5/26 立案。原告同日聲請 pro se 電子提交許可。案件在 D. Mass.（而非多數 Anthropic 訴訟集中之 N.D. Cal.），管轄與移轉動向值得觀察。\n\n【2026/9/11】Anthropic 具狀反對 Gilbert 撤銷其合理使用反訴（counterclaim）之聲請；Gilbert 曾提議訴訟範圍限於「盜版來源」訓練複本。"
+  "progress_excerpt": "2026/5/26 立案。原告同日聲請 pro se 電子提交許可。案件在 D. Mass.（而非多數 Anthropic 訴訟集中之 N.D. Cal.），管轄與移轉動向值得觀察。\n\n【2026/9/11】Anthropic 具狀反對 Gilbert 撤銷其合理使用反訴（counterclaim）之聲請；Gilbert 曾提議訴訟範圍限於「盜版來源」訓練複本。\n\n【2026/11/19】原告 Gilbert 與 Anthropic 就使用 LibGen 盜版資料庫及相關掃描計畫事實提交共同事實陳述書（stipulation），內容未見意外爭點。"
  },
  {
   "case_id": 143,
@@ -1199,7 +1199,7 @@
   "status": "active",
   "primary_docket_id": "73488419",
   "secondary_docket_ids": [],
-  "progress_excerpt": "【2026/6/16】13 家出版商經 AAP 統籌於紐約南區聯邦地院對 WeLib 提起著作權侵權訴訟，指控其複製 Anna's Archive 原始碼與內容營運營利型盜版平台、託管逾 4,300 萬本書與 9,800 萬篇論文，並向 AI 公司募款換取供訓練之高速存取；請求對逾 20 家域名註冊商與 ISP 核發全球域名下架永久禁制令。"
+  "progress_excerpt": "【2026/6/16】13 家出版商經 AAP 統籌於紐約南區聯邦地院對 WeLib 提起著作權侵權訴訟，指控其複製 Anna's Archive 原始碼與內容營運營利型盜版平台、託管逾 4,300 萬本書與 9,800 萬篇論文，並向 AI 公司募款換取供訓練之高速存取；請求對逾 20 家域名註冊商與 ISP 核發全球域名下架永久禁制令。\n\n【2026/11/9】Marrero 法官就缺席應訊之 WeLib 裁定預設判決，判賠 1,950 萬美元並發永久禁制令，命登記機構／ISP 全面封鎖其網域。"
  },
  {
   "case_id": 163,
@@ -1249,7 +1249,7 @@
   "status": "active",
   "primary_docket_id": 74812464,
   "secondary_docket_ids": [],
-  "progress_excerpt": "2026-09-18 起訴，繫屬中。"
+  "progress_excerpt": "2026-09-18 起訴，繫屬中。\n\n【2026/11/14】UMG／Sony 具狀反對 Suno 全案停審請求，主張停審恐使案件凍結至 2028 年，提出折衷方案容許就新模型與授權談判先行證據開示。"
  },
  {
   "case_id": 169,

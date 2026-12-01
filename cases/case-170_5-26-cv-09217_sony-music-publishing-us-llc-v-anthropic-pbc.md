@@ -1,6 +1,6 @@
 # Case 170 — Sony Music Publishing (US) LLC v. Anthropic PBC
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:52 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 02:14 UTC
 
 ---
 
@@ -13,7 +13,7 @@
 | Court | District Court, N.D. California (`cand`) |
 | Judge Assigned | Eumi K. Lee |
 | Date Filed | 2026-08-28 |
-| Date Last Filing | 2026-10-27 |
+| Date Last Filing | 2026-11-30 |
 | Cause | 17:101 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Plaintiff |
@@ -33,11 +33,59 @@
 
 - ✅ Court 一致：dashboard 寫「N.D. Cal.」，CourtListener 為「N.D. California」
 - ✅ Judge 一致：dashboard 寫「Eumi K. Lee」，CourtListener 為「Eumi K. Lee」
-- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-10-27
+- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-11-30
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：21 筆／**已過濾程序性 entries**：31 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：29 筆／**已過濾程序性 entries**：31 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #54 — 2026-11-30
+
+Notice of Change of Address
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74720572/54/sony-music-publishing-us-llc-v-anthropic-pbc/)
+
+### 📄 Doc #52 — 2026-11-24
+
+ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74720572/52/sony-music-publishing-us-llc-v-anthropic-pbc/)
+
+### 📄 Doc #53 — 2026-11-24
+
+ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74720572/53/sony-music-publishing-us-llc-v-anthropic-pbc/)
+
+### 📄 Doc #50 — 2026-11-24
+
+ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74720572/50/sony-music-publishing-us-llc-v-anthropic-pbc/)
+
+### 📄 Doc #51 — 2026-11-24
+
+ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74720572/51/sony-music-publishing-us-llc-v-anthropic-pbc/)
+
+### 📄 Doc #49 — 2026-11-12
+
+ORDER Granting AS MODIFIED (48), (67) Joint Stipulations Regarding Deadlines for Briefing Schedule for Motions to Dismiss in Case Nos. 5:26-cv-2334-EKL and 5:26-cv-09217-EKL. Signed by Judge Eumi K. Lee.(lrt, COURT STAFF) (Filed on 11/12/2026) (Entered: 11/12/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74720572/49/sony-music-publishing-us-llc-v-anthropic-pbc/)
+
+### 📄 Doc #48 — 2026-11-11
+
+STIPULATION WITH PROPOSED ORDER Regarding Deadlines for Amended Complaint and Briefing Schedule for Motion to Dismiss filed by EMI Consortium Music Publishing, Inc., EMI Robbins Catalog Inc., Colgems-EMI Music Inc., Combine Music Corp., Cotillion Music, Inc., EMI April Music Inc., EMI Blackwood Music Inc., EMI Consortium Songs, Inc., EMI Entertainment World Inc. d/b/a EMI Pop Music Publishing, EMI Feist Catalog Inc., EMI Gold Horizon Music Corp., EMI U Catalog, Inc., EMI UNART Catalog, Inc., Entertainment World Music Inc., Famous Music LLC, Gene Autrys Western Music Publishing Co., Hipgnosis SC I (Delaware) L.P., Hipgnosis SC II (Delaware) L.P., Hipgnosis Songs Group LLC, Intersong U.S.A., Inc., Jobete Music Co., Inc., Lyra SA (Delaware) L.P., Lyra SC III (Delaware) L.P., Ridgeway Music Co., Inc., Rightsong Music Inc., SMG-Three LLC, Screen Gems-EMI Music Inc., Sony Music Publishing (US) LLC, Stone Diamond Music Corp, Unichappell Music Inc., W Chappell Music Corp. d/b/a WC Music Corp., …(truncated)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74720572/48/1/sony-music-publishing-us-llc-v-anthropic-pbc/)
+
+### 📄 Doc #47 — 2026-11-03
+
+NOTICE by Anthropic PBC of Administrative Motion to Consider Whether Cases Should Be Related (Attachments: # 1 Exhibit A - Administrative Motion to Consider Whether Cases Should Be Related Pursuant to Civil Local Rules 3-12 and 7-11)(Mehta, Sonal) (Filed on 11/3/2026) (Entered: 11/03/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/74720572/47/1/sony-music-publishing-us-llc-v-anthropic-pbc/)
 
 ### 📄 Doc #46 — 2026-10-27
 
@@ -192,4 +240,4 @@ Proposed Summons. (Akley, Benjamin) (Filed on 8/28/2026) (Entered: 08/28/2026)
 
 ---
 
-*產生時間：2026-11-01 01:52 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 02:14 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

@@ -1,6 +1,6 @@
 # Case 28 — Hendrix v. Apple Inc
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:17 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 01:23 UTC
 
 ---
 
@@ -14,7 +14,7 @@
 | Judge Assigned | Yvonne Gonzalez Rogers |
 | Judge Referred | Ajay S. Krishnan |
 | Date Filed | 2025-09-05 |
-| Date Last Filing | 2026-09-08 |
+| Date Last Filing | 2026-11-24 |
 | Cause | 17:501 Copyright Infringement |
 | Nature of Suit | 820 Copyright |
 | Jury Demand | Both |
@@ -28,17 +28,83 @@
 > - Court=N.D. Cal.
 > - Judge=Yvonne Gonzalez Rogers
 > - Status=active
-> - Progress=三件案件均由 Gonzalez Rogers 法官審理。案件處於初步程序階段。
+> - Progress=三件案件均由 Gonzalez Rogers 法官審理。案件處於初步程序階段。 【2026/11/3】作者方提出第一次修正後合併集體訴訟訴狀，指控 Apple 以 Books3 影子圖書館資料訓練 OpenELM 及 Apple Intelligence 基礎模型
 
 **自動比對結果：**
 
 - ✅ Court 一致：dashboard 寫「N.D. Cal.」，CourtListener 為「N.D. California」
 - ✅ Judge 一致：dashboard 寫「Yvonne Gonzalez Rogers」，CourtListener 為「Yvonne Gonzalez Rogers」
-- ℹ️ Dashboard progress 內找不到【YYYY/M/D】格式日期；CourtListener 最後 entry: 2026-09-08
+- ℹ️ Dashboard progress 略落後 21 天：dashboard 最新日期 2026-11-03，CourtListener 最後 entry 2026-11-24
 
 ## 3. Docket Entries（最新優先，已過濾程序性 entries）
 
-**實質性 entries**：105 筆／**已過濾程序性 entries**：49 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+**實質性 entries**：116 筆／**已過濾程序性 entries**：49 筆（pro hac vice、certificate of service、notice of appearance/change of address、disclosure statement 等）
+
+### 📄 Doc #140 — 2026-11-24
+
+Order on Stipulation
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71279155/140/hendrix-v-apple-inc/)
+
+### 📄 Doc #139 — 2026-11-23
+
+STIPULATION WITH PROPOSED ORDER to Extend Defendant's Time to Respond to Administrative Motion (Dkt. 136) filed by Apple Inc. (Attachments: # 1 Declaration of Nicole C. Valco)(Valco, Nicole) (Filed on 11/23/2026) (Entered: 11/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71279155/139/1/hendrix-v-apple-inc/)
+
+### 📄 Doc #138 — 2026-11-23
+
+ORDER RE: DISCOVERY DISPUTE LETTER (Re: Dkt. No. 135 ) Signed by Magistrate Judge Ajay Krishnan on 11/23/2026.(kmm2, COURT STAFF) (Filed on 11/23/2026) (Entered: 11/23/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71279155/138/hendrix-v-apple-inc/)
+
+### 📄 Doc #135 — 2026-11-19
+
+Joint Discovery Letter Brief on Custodians filed by Grady Hendrix, John Hornor Jacobs, Eboni McKinnon, Jennifer Roberson. (Attachments: # 1 Declaration of C. Ryder Filed Under Seal, # 2 Exhibit 1 Filed Under Seal, # 3 Exhibit 2 Filed Under Seal, # 4 Exhibit 3 Filed Under Seal, # 5 Exhibit 4 Filed Under Seal, # 6 Exhibit 5 Filed Under Seal, # 7 Exhibit 6 Filed Under Seal, # 8 Exhibit 7 Filed Under Seal, # 9 Exhibit 8 Filed Under Seal, # 10 Exhibit 9 Filed Under Seal, # 11 Exhibit 10 Filed Under Seal, # 12 Exhibit 11 Filed Under Seal)(Dreher, William) (Filed on 11/19/2026) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71279155/135/12/hendrix-v-apple-inc/)
+
+### 📄 Doc #137 — 2026-11-19
+
+Proposed Order re 136 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed by Grady Hendrix, John Hornor Jacobs, Eboni McKinnon, Jennifer Roberson. (Dreher, William) (Filed on 11/19/2026) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71279155/137/hendrix-v-apple-inc/)
+
+### 📄 Doc #136 — 2026-11-19
+
+Administrative Motion to Consider Whether Another Party's Material Should Be Sealed filed by Grady Hendrix, John Hornor Jacobs, Eboni McKinnon, Jennifer Roberson. (Attachments: # 1 Redacted Discovery Letter Brief, # 2 Unredacted Discovery Letter Brief, # 3 Redacted Ryder Declaration, # 4 Unredacted Ryder Declaration, # 5 Exhibit 1 (Fully Sealed), # 6 Exhibit 2, # 7 Exhibit 3 (Unredacted), # 8 Exhibit 3 (Redacted), # 9 Exhibit 4 (Unredacted), # 10 Exhibit 4 (Redacted), # 11 Exhibit 5 (Unredacted), # 12 Exhibit 5 (Redacted), # 13 Exhibit 6 (Unredacted), # 14 Exhibit 6 (Redacted), # 15 Exhibit 7 (Unredacted), # 16 Exhibit 7 (Redacted), # 17 Exhibit 8 (Unredacted), # 18 Exhibit 8 (Redacted), # 19 Exhibit 9 (Fully Sealed), # 20 Exhibit 10 (Unredacted), # 21 Exhibit 10 (Redacted), # 22 Exhibit 11 (Fully Sealed))(Dreher, William) (Filed on 11/19/2026) (Entered: 11/19/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71279155/136/hendrix-v-apple-inc/)
+
+### 📄 Doc #134 — 2026-11-13
+
+STIPULATION (Joint Stipulation to Extend Defendant Apple Inc.'s Time to Respond to First Amended Consolidated Class Action Complaint) filed by Apple Inc. (Valco, Nicole) (Filed on 11/13/2026) (Entered: 11/13/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71279155/134/hendrix-v-apple-inc/)
+
+### 📄 Doc #133 — 2026-11-09
+
+Statement re 132 Administrative Motion to Consider Whether Another Party's Material Should Be Sealed (First Amended Consolidated Complaint) by Apple Inc. (Attachments: # 1 Declaration of Benoit Dupin, # 2 Proposed Order)(Valco, Nicole) (Filed on 11/9/2026) (Entered: 11/09/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71279155/133/2/hendrix-v-apple-inc/)
+
+### 📄 Doc #132 — 2026-11-02
+
+Administrative Motion to Consider Whether Another Party's Material Should Be Sealed filed by Grady Hendrix, John Hornor Jacobs, Eboni McKinnon, Jennifer Roberson. (Attachments: # 1 Proposed Order Granting Admin Motion to File Under Seal, # 2 Exhibit Unredacted First Amended Complaint (w/ Exhibit))(Dreher, William) (Filed on 11/2/2026) (Entered: 11/02/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71279155/132/1/hendrix-v-apple-inc/)
+
+### 📄 Doc #130 — 2026-11-02
+
+FIRST AMENDED CONSOLIDATED CLASS ACTION COMPLAINT against Apple Inc. Filed by Eboni McKinnon, Jennifer Roberson, Grady Hendrix, John Hornor Jacobs. (Attachments: # 1 Exhibit A, # 2 Supplement Redline)(Dreher, William) (Filed on 11/2/2026) (Entered: 11/02/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71279155/130/2/hendrix-v-apple-inc/)
+
+### 📄 Doc #131 — 2026-11-02
+
+NOTICE by Grady Hendrix, John Hornor Jacobs, Eboni McKinnon, Jennifer Roberson re 130 Amended Complaint Consent to File (Dreher, William) (Filed on 11/2/2026) (Entered: 11/02/2026)
+
+[CourtListener 連結](https://www.courtlistener.com/docket/71279155/131/hendrix-v-apple-inc/)
 
 ### 📄 Doc #129 — 2026-09-08
 
@@ -683,4 +749,4 @@ Proposed Summons. (Gould, Benjamin) (Filed on 9/5/2025) (Entered: 09/05/2025)
 
 ---
 
-*產生時間：2026-11-01 01:17 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 01:23 UTC | Script: `scripts/fetch_courtlistener_docket.py`*

@@ -1,6 +1,6 @@
 # Case 141 — Kwon v. Anthropic PBC
 
-> 最後更新（CourtListener fetch）：2026-11-01 01:49 UTC
+> 最後更新（CourtListener fetch）：2026-12-01 02:09 UTC
 
 ---
 
@@ -288,4 +288,4 @@ Proposed Summons. (Brannen, Elizabeth) (Filed on 5/15/2026) (Entered: 05/15/2026
 
 ---
 
-*產生時間：2026-11-01 01:49 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
+*產生時間：2026-12-01 02:09 UTC | Script: `scripts/fetch_courtlistener_docket.py`*
